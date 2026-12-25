@@ -1,0 +1,847 @@
+{
+  "license": "CC0-1.0",
+  "units": "meters",
+  "people": [
+    {
+      "name": "broad",
+      "kind": "body",
+      "model": "bodies/broad.glb",
+      "meta": "bodies/broad.json"
+    },
+    {
+      "name": "head-cloth",
+      "kind": "piece",
+      "model": "pieces/broad/head-cloth.glb",
+      "meta": "pieces/broad/head-cloth.json",
+      "body": "broad",
+      "slot": "head",
+      "type": "cloth"
+    },
+    {
+      "name": "head-leather",
+      "kind": "piece",
+      "model": "pieces/broad/head-leather.glb",
+      "meta": "pieces/broad/head-leather.json",
+      "body": "broad",
+      "slot": "head",
+      "type": "leather"
+    },
+    {
+      "name": "head-chain",
+      "kind": "piece",
+      "model": "pieces/broad/head-chain.glb",
+      "meta": "pieces/broad/head-chain.json",
+      "body": "broad",
+      "slot": "head",
+      "type": "chain"
+    },
+    {
+      "name": "head-plate",
+      "kind": "piece",
+      "model": "pieces/broad/head-plate.glb",
+      "meta": "pieces/broad/head-plate.json",
+      "body": "broad",
+      "slot": "head",
+      "type": "plate"
+    },
+    {
+      "name": "shoulders-cloth",
+      "kind": "piece",
+      "model": "pieces/broad/shoulders-cloth.glb",
+      "meta": "pieces/broad/shoulders-cloth.json",
+      "body": "broad",
+      "slot": "shoulders",
+      "type": "cloth"
+    },
+    {
+      "name": "shoulders-leather",
+      "kind": "piece",
+      "model": "pieces/broad/shoulders-leather.glb",
+      "meta": "pieces/broad/shoulders-leather.json",
+      "body": "broad",
+      "slot": "shoulders",
+      "type": "leather"
+    },
+    {
+      "name": "shoulders-chain",
+      "kind": "piece",
+      "model": "pieces/broad/shoulders-chain.glb",
+      "meta": "pieces/broad/shoulders-chain.json",
+      "body": "broad",
+      "slot": "shoulders",
+      "type": "chain"
+    },
+    {
+      "name": "shoulders-plate",
+      "kind": "piece",
+      "model": "pieces/broad/shoulders-plate.glb",
+      "meta": "pieces/broad/shoulders-plate.json",
+      "body": "broad",
+      "slot": "shoulders",
+      "type": "plate"
+    },
+    {
+      "name": "chest-cloth",
+      "kind": "piece",
+      "model": "pieces/broad/chest-cloth.glb",
+      "meta": "pieces/broad/chest-cloth.json",
+      "body": "broad",
+      "slot": "chest",
+      "type": "cloth"
+    },
+    {
+      "name": "chest-leather",
+      "kind": "piece",
+      "model": "pieces/broad/chest-leather.glb",
+      "meta": "pieces/broad/chest-leather.json",
+      "body": "broad",
+      "slot": "chest",
+      "type": "leather"
+    },
+    {
+      "name": "chest-chain",
+      "kind": "piece",
+      "model": "pieces/broad/chest-chain.glb",
+      "meta": "pieces/broad/chest-chain.json",
+      "body": "broad",
+      "slot": "chest",
+      "type": "chain"
+    },
+    {
+      "name": "chest-plate",
+      "kind": "piece",
+      "model": "pieces/broad/chest-plate.glb",
+      "meta": "pieces/broad/chest-plate.json",
+      "body": "broad",
+      "slot": "chest",
+      "type": "plate"
+    },
+    {
+      "name": "hands-cloth",
+      "kind": "piece",
+      "model": "pieces/broad/hands-cloth.glb",
+      "meta": "pieces/broad/hands-cloth.json",
+      "body": "broad",
+      "slot": "hands",
+      "type": "cloth"
+    },
+    {
+      "name": "hands-leather",
+      "kind": "piece",
+      "model": "pieces/broad/hands-leather.glb",
+      "meta": "pieces/broad/hands-leather.json",
+      "body": "broad",
+      "slot": "hands",
+      "type": "leather"
+    },
+    {
+      "name": "hands-chain",
+      "kind": "piece",
+      "model": "pieces/broad/hands-chain.glb",
+      "meta": "pieces/broad/hands-chain.json",
+      "body": "broad",
+      "slot": "hands",
+      "type": "chain"
+    },
+    {
+      "name": "hands-plate",
+      "kind": "piece",
+      "model": "pieces/broad/hands-plate.glb",
+      "meta": "pieces/broad/hands-plate.json",
+      "body": "broad",
+      "slot": "hands",
+      "type": "plate"
+    },
+    {
+      "name": "legs-cloth",
+      "kind": "piece",
+      "model": "pieces/broad/legs-cloth.glb",
+      "meta": "pieces/broad/legs-cloth.json",
+      "body": "broad",
+      "slot": "legs",
+      "type": "cloth"
+    },
+    {
+      "name": "legs-leather",
+      "kind": "piece",
+      "model": "pieces/broad/legs-leather.glb",
+      "meta": "pieces/broad/legs-leather.json",
+      "body": "broad",
+      "slot": "legs",
+      "type": "leather"
+    },
+    {
+      "name": "legs-chain",
+      "kind": "piece",
+      "model": "pieces/broad/legs-chain.glb",
+      "meta": "pieces/broad/legs-chain.json",
+      "body": "broad",
+      "slot": "legs",
+      "type": "chain"
+    },
+    {
+      "name": "legs-plate",
+      "kind": "piece",
+      "model": "pieces/broad/legs-plate.glb",
+      "meta": "pieces/broad/legs-plate.json",
+      "body": "broad",
+      "slot": "legs",
+      "type": "plate"
+    },
+    {
+      "name": "feet-cloth",
+      "kind": "piece",
+      "model": "pieces/broad/feet-cloth.glb",
+      "meta": "pieces/broad/feet-cloth.json",
+      "body": "broad",
+      "slot": "feet",
+      "type": "cloth"
+    },
+    {
+      "name": "feet-leather",
+      "kind": "piece",
+      "model": "pieces/broad/feet-leather.glb",
+      "meta": "pieces/broad/feet-leather.json",
+      "body": "broad",
+      "slot": "feet",
+      "type": "leather"
+    },
+    {
+      "name": "feet-chain",
+      "kind": "piece",
+      "model": "pieces/broad/feet-chain.glb",
+      "meta": "pieces/broad/feet-chain.json",
+      "body": "broad",
+      "slot": "feet",
+      "type": "chain"
+    },
+    {
+      "name": "feet-plate",
+      "kind": "piece",
+      "model": "pieces/broad/feet-plate.glb",
+      "meta": "pieces/broad/feet-plate.json",
+      "body": "broad",
+      "slot": "feet",
+      "type": "plate"
+    },
+    {
+      "name": "even",
+      "kind": "body",
+      "model": "bodies/even.glb",
+      "meta": "bodies/even.json"
+    },
+    {
+      "name": "head-cloth",
+      "kind": "piece",
+      "model": "pieces/even/head-cloth.glb",
+      "meta": "pieces/even/head-cloth.json",
+      "body": "even",
+      "slot": "head",
+      "type": "cloth"
+    },
+    {
+      "name": "head-leather",
+      "kind": "piece",
+      "model": "pieces/even/head-leather.glb",
+      "meta": "pieces/even/head-leather.json",
+      "body": "even",
+      "slot": "head",
+      "type": "leather"
+    },
+    {
+      "name": "head-chain",
+      "kind": "piece",
+      "model": "pieces/even/head-chain.glb",
+      "meta": "pieces/even/head-chain.json",
+      "body": "even",
+      "slot": "head",
+      "type": "chain"
+    },
+    {
+      "name": "head-plate",
+      "kind": "piece",
+      "model": "pieces/even/head-plate.glb",
+      "meta": "pieces/even/head-plate.json",
+      "body": "even",
+      "slot": "head",
+      "type": "plate"
+    },
+    {
+      "name": "shoulders-cloth",
+      "kind": "piece",
+      "model": "pieces/even/shoulders-cloth.glb",
+      "meta": "pieces/even/shoulders-cloth.json",
+      "body": "even",
+      "slot": "shoulders",
+      "type": "cloth"
+    },
+    {
+      "name": "shoulders-leather",
+      "kind": "piece",
+      "model": "pieces/even/shoulders-leather.glb",
+      "meta": "pieces/even/shoulders-leather.json",
+      "body": "even",
+      "slot": "shoulders",
+      "type": "leather"
+    },
+    {
+      "name": "shoulders-chain",
+      "kind": "piece",
+      "model": "pieces/even/shoulders-chain.glb",
+      "meta": "pieces/even/shoulders-chain.json",
+      "body": "even",
+      "slot": "shoulders",
+      "type": "chain"
+    },
+    {
+      "name": "shoulders-plate",
+      "kind": "piece",
+      "model": "pieces/even/shoulders-plate.glb",
+      "meta": "pieces/even/shoulders-plate.json",
+      "body": "even",
+      "slot": "shoulders",
+      "type": "plate"
+    },
+    {
+      "name": "chest-cloth",
+      "kind": "piece",
+      "model": "pieces/even/chest-cloth.glb",
+      "meta": "pieces/even/chest-cloth.json",
+      "body": "even",
+      "slot": "chest",
+      "type": "cloth"
+    },
+    {
+      "name": "chest-leather",
+      "kind": "piece",
+      "model": "pieces/even/chest-leather.glb",
+      "meta": "pieces/even/chest-leather.json",
+      "body": "even",
+      "slot": "chest",
+      "type": "leather"
+    },
+    {
+      "name": "chest-chain",
+      "kind": "piece",
+      "model": "pieces/even/chest-chain.glb",
+      "meta": "pieces/even/chest-chain.json",
+      "body": "even",
+      "slot": "chest",
+      "type": "chain"
+    },
+    {
+      "name": "chest-plate",
+      "kind": "piece",
+      "model": "pieces/even/chest-plate.glb",
+      "meta": "pieces/even/chest-plate.json",
+      "body": "even",
+      "slot": "chest",
+      "type": "plate"
+    },
+    {
+      "name": "hands-cloth",
+      "kind": "piece",
+      "model": "pieces/even/hands-cloth.glb",
+      "meta": "pieces/even/hands-cloth.json",
+      "body": "even",
+      "slot": "hands",
+      "type": "cloth"
+    },
+    {
+      "name": "hands-leather",
+      "kind": "piece",
+      "model": "pieces/even/hands-leather.glb",
+      "meta": "pieces/even/hands-leather.json",
+      "body": "even",
+      "slot": "hands",
+      "type": "leather"
+    },
+    {
+      "name": "hands-chain",
+      "kind": "piece",
+      "model": "pieces/even/hands-chain.glb",
+      "meta": "pieces/even/hands-chain.json",
+      "body": "even",
+      "slot": "hands",
+      "type": "chain"
+    },
+    {
+      "name": "hands-plate",
+      "kind": "piece",
+      "model": "pieces/even/hands-plate.glb",
+      "meta": "pieces/even/hands-plate.json",
+      "body": "even",
+      "slot": "hands",
+      "type": "plate"
+    },
+    {
+      "name": "legs-cloth",
+      "kind": "piece",
+      "model": "pieces/even/legs-cloth.glb",
+      "meta": "pieces/even/legs-cloth.json",
+      "body": "even",
+      "slot": "legs",
+      "type": "cloth"
+    },
+    {
+      "name": "legs-leather",
+      "kind": "piece",
+      "model": "pieces/even/legs-leather.glb",
+      "meta": "pieces/even/legs-leather.json",
+      "body": "even",
+      "slot": "legs",
+      "type": "leather"
+    },
+    {
+      "name": "legs-chain",
+      "kind": "piece",
+      "model": "pieces/even/legs-chain.glb",
+      "meta": "pieces/even/legs-chain.json",
+      "body": "even",
+      "slot": "legs",
+      "type": "chain"
+    },
+    {
+      "name": "legs-plate",
+      "kind": "piece",
+      "model": "pieces/even/legs-plate.glb",
+      "meta": "pieces/even/legs-plate.json",
+      "body": "even",
+      "slot": "legs",
+      "type": "plate"
+    },
+    {
+      "name": "feet-cloth",
+      "kind": "piece",
+      "model": "pieces/even/feet-cloth.glb",
+      "meta": "pieces/even/feet-cloth.json",
+      "body": "even",
+      "slot": "feet",
+      "type": "cloth"
+    },
+    {
+      "name": "feet-leather",
+      "kind": "piece",
+      "model": "pieces/even/feet-leather.glb",
+      "meta": "pieces/even/feet-leather.json",
+      "body": "even",
+      "slot": "feet",
+      "type": "leather"
+    },
+    {
+      "name": "feet-chain",
+      "kind": "piece",
+      "model": "pieces/even/feet-chain.glb",
+      "meta": "pieces/even/feet-chain.json",
+      "body": "even",
+      "slot": "feet",
+      "type": "chain"
+    },
+    {
+      "name": "feet-plate",
+      "kind": "piece",
+      "model": "pieces/even/feet-plate.glb",
+      "meta": "pieces/even/feet-plate.json",
+      "body": "even",
+      "slot": "feet",
+      "type": "plate"
+    },
+    {
+      "name": "curved",
+      "kind": "body",
+      "model": "bodies/curved.glb",
+      "meta": "bodies/curved.json"
+    },
+    {
+      "name": "head-cloth",
+      "kind": "piece",
+      "model": "pieces/curved/head-cloth.glb",
+      "meta": "pieces/curved/head-cloth.json",
+      "body": "curved",
+      "slot": "head",
+      "type": "cloth"
+    },
+    {
+      "name": "head-leather",
+      "kind": "piece",
+      "model": "pieces/curved/head-leather.glb",
+      "meta": "pieces/curved/head-leather.json",
+      "body": "curved",
+      "slot": "head",
+      "type": "leather"
+    },
+    {
+      "name": "head-chain",
+      "kind": "piece",
+      "model": "pieces/curved/head-chain.glb",
+      "meta": "pieces/curved/head-chain.json",
+      "body": "curved",
+      "slot": "head",
+      "type": "chain"
+    },
+    {
+      "name": "head-plate",
+      "kind": "piece",
+      "model": "pieces/curved/head-plate.glb",
+      "meta": "pieces/curved/head-plate.json",
+      "body": "curved",
+      "slot": "head",
+      "type": "plate"
+    },
+    {
+      "name": "shoulders-cloth",
+      "kind": "piece",
+      "model": "pieces/curved/shoulders-cloth.glb",
+      "meta": "pieces/curved/shoulders-cloth.json",
+      "body": "curved",
+      "slot": "shoulders",
+      "type": "cloth"
+    },
+    {
+      "name": "shoulders-leather",
+      "kind": "piece",
+      "model": "pieces/curved/shoulders-leather.glb",
+      "meta": "pieces/curved/shoulders-leather.json",
+      "body": "curved",
+      "slot": "shoulders",
+      "type": "leather"
+    },
+    {
+      "name": "shoulders-chain",
+      "kind": "piece",
+      "model": "pieces/curved/shoulders-chain.glb",
+      "meta": "pieces/curved/shoulders-chain.json",
+      "body": "curved",
+      "slot": "shoulders",
+      "type": "chain"
+    },
+    {
+      "name": "shoulders-plate",
+      "kind": "piece",
+      "model": "pieces/curved/shoulders-plate.glb",
+      "meta": "pieces/curved/shoulders-plate.json",
+      "body": "curved",
+      "slot": "shoulders",
+      "type": "plate"
+    },
+    {
+      "name": "chest-cloth",
+      "kind": "piece",
+      "model": "pieces/curved/chest-cloth.glb",
+      "meta": "pieces/curved/chest-cloth.json",
+      "body": "curved",
+      "slot": "chest",
+      "type": "cloth"
+    },
+    {
+      "name": "chest-leather",
+      "kind": "piece",
+      "model": "pieces/curved/chest-leather.glb",
+      "meta": "pieces/curved/chest-leather.json",
+      "body": "curved",
+      "slot": "chest",
+      "type": "leather"
+    },
+    {
+      "name": "chest-chain",
+      "kind": "piece",
+      "model": "pieces/curved/chest-chain.glb",
+      "meta": "pieces/curved/chest-chain.json",
+      "body": "curved",
+      "slot": "chest",
+      "type": "chain"
+    },
+    {
+      "name": "chest-plate",
+      "kind": "piece",
+      "model": "pieces/curved/chest-plate.glb",
+      "meta": "pieces/curved/chest-plate.json",
+      "body": "curved",
+      "slot": "chest",
+      "type": "plate"
+    },
+    {
+      "name": "hands-cloth",
+      "kind": "piece",
+      "model": "pieces/curved/hands-cloth.glb",
+      "meta": "pieces/curved/hands-cloth.json",
+      "body": "curved",
+      "slot": "hands",
+      "type": "cloth"
+    },
+    {
+      "name": "hands-leather",
+      "kind": "piece",
+      "model": "pieces/curved/hands-leather.glb",
+      "meta": "pieces/curved/hands-leather.json",
+      "body": "curved",
+      "slot": "hands",
+      "type": "leather"
+    },
+    {
+      "name": "hands-chain",
+      "kind": "piece",
+      "model": "pieces/curved/hands-chain.glb",
+      "meta": "pieces/curved/hands-chain.json",
+      "body": "curved",
+      "slot": "hands",
+      "type": "chain"
+    },
+    {
+      "name": "hands-plate",
+      "kind": "piece",
+      "model": "pieces/curved/hands-plate.glb",
+      "meta": "pieces/curved/hands-plate.json",
+      "body": "curved",
+      "slot": "hands",
+      "type": "plate"
+    },
+    {
+      "name": "legs-cloth",
+      "kind": "piece",
+      "model": "pieces/curved/legs-cloth.glb",
+      "meta": "pieces/curved/legs-cloth.json",
+      "body": "curved",
+      "slot": "legs",
+      "type": "cloth"
+    },
+    {
+      "name": "legs-leather",
+      "kind": "piece",
+      "model": "pieces/curved/legs-leather.glb",
+      "meta": "pieces/curved/legs-leather.json",
+      "body": "curved",
+      "slot": "legs",
+      "type": "leather"
+    },
+    {
+      "name": "legs-chain",
+      "kind": "piece",
+      "model": "pieces/curved/legs-chain.glb",
+      "meta": "pieces/curved/legs-chain.json",
+      "body": "curved",
+      "slot": "legs",
+      "type": "chain"
+    },
+    {
+      "name": "legs-plate",
+      "kind": "piece",
+      "model": "pieces/curved/legs-plate.glb",
+      "meta": "pieces/curved/legs-plate.json",
+      "body": "curved",
+      "slot": "legs",
+      "type": "plate"
+    },
+    {
+      "name": "feet-cloth",
+      "kind": "piece",
+      "model": "pieces/curved/feet-cloth.glb",
+      "meta": "pieces/curved/feet-cloth.json",
+      "body": "curved",
+      "slot": "feet",
+      "type": "cloth"
+    },
+    {
+      "name": "feet-leather",
+      "kind": "piece",
+      "model": "pieces/curved/feet-leather.glb",
+      "meta": "pieces/curved/feet-leather.json",
+      "body": "curved",
+      "slot": "feet",
+      "type": "leather"
+    },
+    {
+      "name": "feet-chain",
+      "kind": "piece",
+      "model": "pieces/curved/feet-chain.glb",
+      "meta": "pieces/curved/feet-chain.json",
+      "body": "curved",
+      "slot": "feet",
+      "type": "chain"
+    },
+    {
+      "name": "feet-plate",
+      "kind": "piece",
+      "model": "pieces/curved/feet-plate.glb",
+      "meta": "pieces/curved/feet-plate.json",
+      "body": "curved",
+      "slot": "feet",
+      "type": "plate"
+    },
+    {
+      "name": "sword",
+      "kind": "weapon",
+      "model": "weapons/sword.glb",
+      "meta": "weapons/sword.json",
+      "type": "sword",
+      "hands": [
+        "main",
+        "off"
+      ]
+    },
+    {
+      "name": "greatsword",
+      "kind": "weapon",
+      "model": "weapons/greatsword.glb",
+      "meta": "weapons/greatsword.json",
+      "type": "greatsword",
+      "hands": [
+        "main"
+      ]
+    },
+    {
+      "name": "axe",
+      "kind": "weapon",
+      "model": "weapons/axe.glb",
+      "meta": "weapons/axe.json",
+      "type": "axe",
+      "hands": [
+        "main",
+        "off"
+      ]
+    },
+    {
+      "name": "greataxe",
+      "kind": "weapon",
+      "model": "weapons/greataxe.glb",
+      "meta": "weapons/greataxe.json",
+      "type": "greataxe",
+      "hands": [
+        "main"
+      ]
+    },
+    {
+      "name": "mace",
+      "kind": "weapon",
+      "model": "weapons/mace.glb",
+      "meta": "weapons/mace.json",
+      "type": "mace",
+      "hands": [
+        "main",
+        "off"
+      ]
+    },
+    {
+      "name": "maul",
+      "kind": "weapon",
+      "model": "weapons/maul.glb",
+      "meta": "weapons/maul.json",
+      "type": "maul",
+      "hands": [
+        "main"
+      ]
+    },
+    {
+      "name": "dagger",
+      "kind": "weapon",
+      "model": "weapons/dagger.glb",
+      "meta": "weapons/dagger.json",
+      "type": "dagger",
+      "hands": [
+        "main",
+        "off"
+      ]
+    },
+    {
+      "name": "fist",
+      "kind": "weapon",
+      "model": "weapons/fist.glb",
+      "meta": "weapons/fist.json",
+      "type": "fist",
+      "hands": [
+        "main",
+        "off"
+      ]
+    },
+    {
+      "name": "polearm",
+      "kind": "weapon",
+      "model": "weapons/polearm.glb",
+      "meta": "weapons/polearm.json",
+      "type": "polearm",
+      "hands": [
+        "main"
+      ]
+    },
+    {
+      "name": "staff",
+      "kind": "weapon",
+      "model": "weapons/staff.glb",
+      "meta": "weapons/staff.json",
+      "type": "staff",
+      "hands": [
+        "main"
+      ]
+    },
+    {
+      "name": "bow",
+      "kind": "weapon",
+      "model": "weapons/bow.glb",
+      "meta": "weapons/bow.json",
+      "type": "bow",
+      "hands": [
+        "main"
+      ]
+    },
+    {
+      "name": "crossbow",
+      "kind": "weapon",
+      "model": "weapons/crossbow.glb",
+      "meta": "weapons/crossbow.json",
+      "type": "crossbow",
+      "hands": [
+        "main"
+      ]
+    },
+    {
+      "name": "gun",
+      "kind": "weapon",
+      "model": "weapons/gun.glb",
+      "meta": "weapons/gun.json",
+      "type": "gun",
+      "hands": [
+        "main"
+      ]
+    },
+    {
+      "name": "wand",
+      "kind": "weapon",
+      "model": "weapons/wand.glb",
+      "meta": "weapons/wand.json",
+      "type": "wand",
+      "hands": [
+        "main"
+      ]
+    },
+    {
+      "name": "thrown",
+      "kind": "weapon",
+      "model": "weapons/thrown.glb",
+      "meta": "weapons/thrown.json",
+      "type": "thrown",
+      "hands": [
+        "main"
+      ]
+    },
+    {
+      "name": "shield",
+      "kind": "weapon",
+      "model": "weapons/shield.glb",
+      "meta": "weapons/shield.json",
+      "type": "shield",
+      "hands": [
+        "off"
+      ]
+    },
+    {
+      "name": "orb",
+      "kind": "weapon",
+      "model": "weapons/orb.glb",
+      "meta": "weapons/orb.json",
+      "type": "orb",
+      "hands": [
+        "off"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,116 @@
+{
+  "name": "bow",
+  "family": "weapon",
+  "kind": "weapon",
+  "file": "bow.glb",
+  "license": "CC0-1.0",
+  "credits": [
+    {
+      "what": "shape and paint",
+      "by": "WanderDelve's character builder"
+    }
+  ],
+  "colorations": [
+    "plain"
+  ],
+  "styles": [
+    "fine",
+    "crude",
+    "savage"
+  ],
+  "hands": [
+    "main"
+  ],
+  "game": {
+    "paints": [
+      {
+        "area": "wood",
+        "tone": 1.0
+      },
+      {
+        "area": "metal",
+        "tone": 1.0
+      },
+      {
+        "rgb": [
+          0.85,
+          0.8,
+          0.64
+        ]
+      }
+    ],
+    "wears": [
+      {
+        "style": "crude",
+        "seed": 306275,
+        "jitter": 0.009,
+        "holes": 0.0,
+        "spikes": 0.0,
+        "only": null
+      },
+      {
+        "style": "savage",
+        "seed": 306275,
+        "jitter": 0.014,
+        "holes": 0.0,
+        "spikes": 0.0,
+        "only": null
+      }
+    ],
+    "options": [
+      {
+        "key": "style",
+        "value": "crude",
+        "parts": [
+          "bow|style=crude"
+        ],
+        "hides": [
+          "bow"
+        ]
+      },
+      {
+        "key": "style",
+        "value": "savage",
+        "parts": [
+          "bow|style=savage"
+        ],
+        "hides": [
+          "bow"
+        ]
+      }
+    ],
+    "places": {
+      "main": {
+        "inHand": {
+          "bone": "hand_l",
+          "at": [
+            0.0,
+            -0.09144000113010406,
+            0.006096000075340271
+          ],
+          "turn": [
+            0.31622776601683794,
+            0.0,
+            0.0,
+            0.9486832980505139
+          ]
+        },
+        "away": {
+          "bone": "spine_03",
+          "at": [
+            0.0,
+            -0.030480000376701358,
+            -0.1620012020021677
+          ],
+          "turn": [
+            -0.18578602264583202,
+            0.6822635515615957,
+            0.18578602264583202,
+            0.6822635515615959
+          ]
+        }
+      }
+    }
+  },
+  "type": "bow"
+}

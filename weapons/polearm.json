@@ -1,0 +1,116 @@
+{
+  "name": "polearm",
+  "family": "weapon",
+  "kind": "weapon",
+  "file": "polearm.glb",
+  "license": "CC0-1.0",
+  "credits": [
+    {
+      "what": "shape and paint",
+      "by": "WanderDelve's character builder"
+    }
+  ],
+  "colorations": [
+    "plain"
+  ],
+  "styles": [
+    "fine",
+    "crude",
+    "savage"
+  ],
+  "hands": [
+    "main"
+  ],
+  "game": {
+    "paints": [
+      {
+        "area": "wood",
+        "tone": 1.0
+      },
+      {
+        "area": "steel",
+        "tone": 1.0
+      },
+      {
+        "rgb": [
+          0.85,
+          0.8,
+          0.64
+        ]
+      }
+    ],
+    "wears": [
+      {
+        "style": "crude",
+        "seed": 295269392829,
+        "jitter": 0.009,
+        "holes": 0.0,
+        "spikes": 0.0,
+        "only": null
+      },
+      {
+        "style": "savage",
+        "seed": 295269392829,
+        "jitter": 0.014,
+        "holes": 0.0,
+        "spikes": 0.0,
+        "only": null
+      }
+    ],
+    "options": [
+      {
+        "key": "style",
+        "value": "crude",
+        "parts": [
+          "polearm|style=crude"
+        ],
+        "hides": [
+          "polearm"
+        ]
+      },
+      {
+        "key": "style",
+        "value": "savage",
+        "parts": [
+          "polearm|style=savage"
+        ],
+        "hides": [
+          "polearm"
+        ]
+      }
+    ],
+    "places": {
+      "main": {
+        "inHand": {
+          "bone": "hand_r",
+          "at": [
+            0.0,
+            -0.09144000113010406,
+            0.006096000075340271
+          ],
+          "turn": [
+            0.8212604212788531,
+            0.0,
+            -0.0,
+            0.5705535211011152
+          ]
+        },
+        "away": {
+          "bone": "spine_03",
+          "at": [
+            0.24292612397264843,
+            -0.5163322483219982,
+            -0.1620012020021677
+          ],
+          "turn": [
+            -0.16245984811645314,
+            0.6881909602355866,
+            0.16245984811645314,
+            0.6881909602355868
+          ]
+        }
+      }
+    }
+  },
+  "type": "polearm"
+}

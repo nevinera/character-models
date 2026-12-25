@@ -1,0 +1,147 @@
+{
+  "name": "axe",
+  "family": "weapon",
+  "kind": "weapon",
+  "file": "axe.glb",
+  "license": "CC0-1.0",
+  "credits": [
+    {
+      "what": "shape and paint",
+      "by": "WanderDelve's character builder"
+    }
+  ],
+  "colorations": [
+    "plain"
+  ],
+  "styles": [
+    "fine",
+    "crude",
+    "savage"
+  ],
+  "hands": [
+    "main",
+    "off"
+  ],
+  "game": {
+    "paints": [
+      {
+        "area": "wood",
+        "tone": 1.0
+      },
+      {
+        "area": "steel",
+        "tone": 1.0
+      },
+      {
+        "rgb": [
+          0.85,
+          0.8,
+          0.64
+        ]
+      }
+    ],
+    "wears": [
+      {
+        "style": "crude",
+        "seed": 305575,
+        "jitter": 0.009,
+        "holes": 0.0,
+        "spikes": 0.0,
+        "only": null
+      },
+      {
+        "style": "savage",
+        "seed": 305575,
+        "jitter": 0.014,
+        "holes": 0.0,
+        "spikes": 0.0,
+        "only": null
+      }
+    ],
+    "options": [
+      {
+        "key": "style",
+        "value": "crude",
+        "parts": [
+          "axe|style=crude"
+        ],
+        "hides": [
+          "axe"
+        ]
+      },
+      {
+        "key": "style",
+        "value": "savage",
+        "parts": [
+          "axe|style=savage"
+        ],
+        "hides": [
+          "axe"
+        ]
+      }
+    ],
+    "places": {
+      "main": {
+        "inHand": {
+          "bone": "hand_r",
+          "at": [
+            0.0,
+            -0.09144000113010406,
+            0.006096000075340271
+          ],
+          "turn": [
+            0.8311919617091449,
+            0.0,
+            -0.0,
+            0.5559855418894484
+          ]
+        },
+        "away": {
+          "bone": "pelvis",
+          "at": [
+            0.22006560271978381,
+            0.09144000113010406,
+            0.036576000452041624
+          ],
+          "turn": [
+            -0.01822758644596406,
+            -0.29605201062088926,
+            0.9531929485318826,
+            -0.05868700851789565
+          ]
+        }
+      },
+      "off": {
+        "inHand": {
+          "bone": "hand_l",
+          "at": [
+            0.0,
+            -0.09144000113010406,
+            0.006096000075340271
+          ],
+          "turn": [
+            0.8311919617091449,
+            0.0,
+            -0.0,
+            0.5559855418894484
+          ]
+        },
+        "away": {
+          "bone": "pelvis",
+          "at": [
+            -0.22006560271978381,
+            0.09144000113010406,
+            0.036576000452041624
+          ],
+          "turn": [
+            0.01822758644596406,
+            -0.29605201062088926,
+            0.9531929485318826,
+            0.05868700851789565
+          ]
+        }
+      }
+    }
+  },
+  "type": "axe"
+}
