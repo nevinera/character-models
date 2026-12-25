@@ -4,7 +4,7 @@ People, their armor and their weapons as plain glTF 2.0 models, free for anyone 
 anything. They're the player characters and townsfolk of
 [WanderDelve](https://github.com/wanderdelve/wander_delve), and this is where they're made from.
 
-- Three bodies, `broad`, `even` and `curved`, low-poly and flat-shaded, rigged on one skeleton
+- Three bodies, `broad`, `even` and `curved`, low-poly and flat-colored, rigged on one skeleton
   with 61 clips.
 - Each body has its features as options: 17 hairstyles, beards, expressions, ears, noses, tusks,
   muzzles, horns, tails, wings, face marks, jewelry, and bone, rotting, stitched or stone
