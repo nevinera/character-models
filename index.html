@@ -56,6 +56,7 @@
 <main>
   <header>
     <h1 id="name">Character models</h1>
+    <label>Faceted <input id="faceted" type="checkbox"></label>
     <label>Clip <select id="clip"></select></label>
   </header>
   <div id="stage"><canvas id="view"></canvas><div id="busy"></div></div>
@@ -111,7 +112,7 @@ const named = (names) => names.map((n) => [n, n]);
 const state = {
   body: "even", origin: "", sliders: {}, height: null, picks: {}, colors: { ...COLORS },
   armor: Object.fromEntries(SLOTS.map((s) => [s, { type: "", style: "fine" }])),
-  main: "", off: "", make: "fine", away: false, clip: "Idle_Loop",
+  main: "", off: "", faceted: false, make: "fine", away: false, clip: "Idle_Loop",
 };
 
 // A file, its sidecar, and every mesh it has, the options left out of its scene among them.
@@ -238,6 +239,18 @@ async function build() {
   $("download").href = bodyEntry.model;
   shape();
   paint();
+  shading();
+}
+
+// Faceted draws every face flat, as the game's option does; else the files' own normals shade
+// gentle curves smooth and keep sharp edges hard.
+function shading() {
+  if (!current) return;
+  figure.traverse((m) => {
+    if (!m.isMesh || m.material.flatShading === state.faceted) return;
+    m.material.flatShading = state.faceted;
+    m.material.needsUpdate = true;
+  });
 }
 
 // Sets the shape keys and bones for the sliders, and scales the figure to its height.
@@ -342,6 +355,7 @@ options($("off"), holdable("off"), state.off);
 options($("make"), named(["fine", "crude", "savage"]), state.make);
 for (const id of ["main", "off", "make"]) $(id).addEventListener("change", () => { state[id] = $(id).value; build(); });
 $("away").addEventListener("change", () => { state.away = $("away").checked; build(); });
+$("faceted").addEventListener("change", () => { state.faceted = $("faceted").checked; shading(); });
 
 for (const name of [...Object.keys(COLORS), ...Object.keys(ARMOR)]) {
   const input = document.createElement("input");
@@ -410,8 +424,9 @@ renderer.setAnimationLoop(() => {
   controls.update();
   renderer.render(scene, camera);
 });
-state.armor.chest = { type: "leather", style: "fine" };
-state.armor.feet = { type: "leather", style: "fine" };
+// It starts in a leather jerkin and boots.
+state.armor.chest.type = "leather";
+state.armor.feet.type = "leather";
 state.picks.hair = "short";
 featureInputs.hair.value = "short";
 $("chest-type").value = "leather";

@@ -45,6 +45,11 @@ An option whose key joins two, such as `expression+lips` `smile+full`, is picked
 It's a mouth with that expression and those lips, which a smile alone or full lips alone don't
 make together.
 
+## Shading
+
+Normals are the game's: smooth where faces meet at under 60°, hard at sharper edges. The game
+can also draw people faceted, every face flat; a tool's flat shading shows that look.
+
 ## Paint
 
 - **A material per area.** An area is a part of the coloring: `skin`, `hair`, `eyes`,
