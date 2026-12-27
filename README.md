@@ -5,7 +5,7 @@ anything. They're the player characters and townsfolk of
 [WanderDelve](https://github.com/wanderdelve/wander_delve), and this is where they're made from.
 
 - Three bodies, `broad`, `even` and `curved`, low-poly and flat-colored, rigged on one skeleton
-  with 61 clips.
+  with 76 clips.
 - Each body has its features as options: 17 hairstyles, beards, expressions, ears, noses, tusks,
   muzzles, horns, tails, wings, face marks, jewelry, and bone, rotting, stitched or stone
   flesh. Its shape keys cover height, build, limbs, face and more.

@@ -11511,6 +11511,10 @@
         "speed": 0.0,
         "breath": null
       },
+      "Dual_Spin": {
+        "speed": 0.0,
+        "breath": null
+      },
       "Farm_Harvest": {
         "speed": 0.0,
         "breath": null
@@ -11591,6 +11595,10 @@
         "speed": 0.0,
         "breath": null
       },
+      "Kick_Front": {
+        "speed": 0.0,
+        "breath": null
+      },
       "LayToIdle": {
         "speed": 0.0,
         "breath": null
@@ -11623,6 +11631,18 @@
         "speed": 0.0,
         "breath": null
       },
+      "Punch_Offhand": {
+        "speed": 0.0,
+        "breath": null
+      },
+      "Punch_Slam": {
+        "speed": 0.0,
+        "breath": null
+      },
+      "Punch_Spin": {
+        "speed": 0.0,
+        "breath": null
+      },
       "Push_Loop": {
         "speed": 0.0,
         "breath": null
@@ -11632,6 +11652,10 @@
         "breath": null
       },
       "Shield_OneShot": {
+        "speed": 0.0,
+        "breath": null
+      },
+      "Shield_Shove": {
         "speed": 0.0,
         "breath": null
       },
@@ -11675,6 +11699,10 @@
         "speed": 0.0,
         "breath": null
       },
+      "Sword_Pommel": {
+        "speed": 0.0,
+        "breath": null
+      },
       "Sword_Regular_A": {
         "speed": 0.0,
         "breath": null
@@ -11699,7 +11727,39 @@
         "speed": 0.0,
         "breath": null
       },
+      "Sword_Slam": {
+        "speed": 0.0,
+        "breath": null
+      },
+      "Sword_Spin": {
+        "speed": 0.0,
+        "breath": null
+      },
+      "Sword_Stab": {
+        "speed": 0.0,
+        "breath": null
+      },
       "TreeChopping_Loop": {
+        "speed": 0.0,
+        "breath": null
+      },
+      "TwoHand_Pommel": {
+        "speed": 0.0,
+        "breath": null
+      },
+      "TwoHand_Slam": {
+        "speed": 0.0,
+        "breath": null
+      },
+      "TwoHand_Spin": {
+        "speed": 0.0,
+        "breath": null
+      },
+      "TwoHand_Strike": {
+        "speed": 0.0,
+        "breath": null
+      },
+      "TwoHand_Thrust": {
         "speed": 0.0,
         "breath": null
       },
