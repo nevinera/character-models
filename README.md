@@ -63,3 +63,7 @@ cargo run --release -- <stock-models folder> <origins folder> ..
 
 The stock-models package gives the bodies and clips, and the origins folder the origin records,
 stock-gameplay's `records/origins`.
+
+`cargo test` in `builder/` checks that each body, feature, piece of armor and weapon is built as the old client built it, and its
+model files read back by `wanderdelve-models` put it together as built. The
+fixtures in `builder/testdata` are the old client's bodies and what it made of them.

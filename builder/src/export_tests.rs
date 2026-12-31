@@ -1,0 +1,523 @@
+use std::collections::BTreeMap;
+
+use serde_json::{Value, json};
+
+use super::export::{Choice, choices, export_person};
+use super::gltf::{read, write};
+use super::look::Look;
+use crate::testing::sample_bodies;
+
+#[test]
+fn an_exported_weapon_is_the_weapon_built_painted_by_area() {
+    let sword = read(&write(&super::export::export_weapon("sword", "fine").unwrap())).unwrap();
+    let plain = Look::default();
+    let colors = super::held::weapon_mesh_colors(&plain);
+    let (positions, rgb) = super::weapon_builder::weapon_mesh("sword", colors, "fine").unwrap();
+    let part = &sword.parts[0];
+    assert_eq!(
+        part.positions,
+        positions.iter().map(|&v| v as f32).collect::<Vec<_>>()
+    );
+    let srgb = |v: f32| {
+        if v <= 0.0031308 {
+            v * 12.92
+        } else {
+            1.055 * v.powf(1.0 / 2.4) - 0.055
+        }
+    };
+    let worst = part
+        .colors
+        .iter()
+        .zip(&rgb)
+        .map(|(a, b)| (srgb(*a) - *b as f32).abs())
+        .fold(0.0, f32::max);
+    // Colors are kept to a byte, for other viewers; ours paints by area.
+    assert!(worst < 0.02, "colors off by {worst}");
+    let areas: Vec<&str> = sword.extras["paints"]
+        .as_array()
+        .unwrap()
+        .iter()
+        .filter_map(|p| p["area"].as_str())
+        .collect();
+    assert_eq!(areas, ["wood", "metal", "steel"]);
+    assert_eq!(sword.extras["places"]["main"]["inHand"]["bone"], "hand_r");
+    assert_eq!(sword.extras["places"]["off"]["inHand"]["bone"], "hand_l");
+    assert!(sword.extras["places"]["main"]["away"]["bone"].is_string());
+    // A crude one notes its wear on its corners; a bow is never held in the off hand.
+    let crude = super::export::export_weapon("axe", "crude").unwrap();
+    assert!(crude.parts[0].wears.iter().all(|&w| w == 1));
+    let bow = super::export::export_weapon("bow", "fine").unwrap();
+    assert!(bow.extras["places"].get("off").is_none());
+    assert!(super::export::export_weapon("none", "fine").is_none());
+}
+
+#[test]
+fn a_man_put_back_together_from_his_model_is_the_man_built() {
+    put_back_together("male");
+}
+
+#[test]
+fn an_androgynous_person_put_back_together_from_their_model_is_the_person_built() {
+    put_back_together("andro");
+}
+
+#[test]
+fn a_woman_put_back_together_from_her_model_is_the_woman_built() {
+    put_back_together("female");
+}
+
+/// A person of `body_type` put back together from their model, worn and plain, is the person
+/// built, part by part.
+fn put_back_together(body_type: &str) {
+    let picked = [
+        ("hair", "long"),
+        ("ears", "pointed"),
+        ("armor:chest", "plate"),
+        ("armor:feet", "leather"),
+        ("armor:legs", "cloth-tattered"),
+        ("armor:hands", "chain-savage"),
+        ("armor:legs", "cloth"),
+        ("armor:hands", "chain"),
+        ("nose", "broad"),
+        ("jewelry", "crown"),
+        ("armor:head", "chain"),
+        ("expression", "smile"),
+        ("lips", "full"),
+        ("expression+lips", "smile+full"),
+    ];
+    let some: Vec<Choice> = choices()
+        .into_iter()
+        .chain(super::export::armor_choices(&["tattered", "savage"]))
+        .filter(|c| picked.contains(&(c.key.as_str(), c.value.as_str())))
+        .collect();
+    let bodies = sample_bodies();
+    let model = read(&write(&export_person(body_type, &some, None))).unwrap();
+    // Wear's picked by where a face is, so worn pieces come back as built where the model's
+    // corners are the builder's own: at its plain sliders.
+    for (sliders, worn) in [
+        (json!({}), true),
+        (json!({"build": 0.2, "legs": 0.9, "jaw": 0.0, "head": 0.7}), false),
+    ] {
+        let mut raw = json!({"body": "humanoid", "bodyType": body_type, "hair": "long", "ears": "pointed",
+            "nose": "broad", "jewelry": ["crown"], "expression": "smile", "lips": "full",
+            "colors": {"skin": "#c08060", "hair": "#402010", "primary": "#8080c0", "secondary": "#604020"},
+            "armor": {"chest": {"type": "plate", "colors": ["#808080", "#404040"]},
+                      "feet": {"type": "leather", "colors": ["#808080", "#404040"]},
+                      "legs": {"type": "cloth", "style": "tattered", "colors": ["#808080", "#404040"]},
+                      "hands": {"type": "chain", "style": "savage", "colors": ["#808080", "#404040"]}}});
+        // A coif, covering the hair and the crown.
+        if !worn {
+            for slot in ["legs", "hands"] {
+                raw["armor"][slot]["style"] = json!("fine");
+            }
+            raw["armor"]["head"] = json!({"type": "chain", "colors": ["#808080", "#404040"]});
+        }
+        for (k, v) in sliders.as_object().unwrap() {
+            raw[k] = v.clone();
+        }
+        let look = Look::from_value(&raw);
+        let got = super::assemble::put_together(&model, &look, &bodies);
+        let want = super::export::person_as(&raw, false, false);
+        // Each part's corners, where they are and their colors, by the part's name.
+        let by_part = |m: &super::body::BodyMesh| {
+            let mut out: BTreeMap<String, (Vec<f32>, Vec<f32>)> = BTreeMap::new();
+            for c in 0..m.parts.len() {
+                let e = out.entry(m.part_names[m.parts[c] as usize].clone()).or_default();
+                e.0.extend_from_slice(&m.positions[c * 3..c * 3 + 3]);
+                e.1.extend_from_slice(&m.colors[c * 3..c * 3 + 3]);
+            }
+            out
+        };
+        let (got, want) = (by_part(&got), by_part(&want));
+        assert_eq!(
+            got.keys().collect::<Vec<_>>(),
+            want.keys().collect::<Vec<_>>(),
+            "{body_type} {sliders}"
+        );
+        for (name, (at, colors)) in &want {
+            let (got_at, got_colors) = &got[name];
+            assert_eq!(got_at.len(), at.len(), "{body_type} {sliders} {name}");
+            let off = crate::testing::off_by(got_at, at);
+            assert!(off < 0.05, "{body_type} {sliders} {name}: off by {off} ft");
+            let colored = got_colors
+                .iter()
+                .zip(colors)
+                .map(|(a, b)| (a - b).abs())
+                .fold(0.0, f32::max);
+            assert!(
+                colored < 1e-3,
+                "{body_type} {sliders} {name}: colored off by {colored}"
+            );
+        }
+    }
+}
+
+#[test]
+fn a_person_put_together_at_any_slider_or_origin_fits_the_person_built() {
+    let bodies = sample_bodies();
+    // Each slider at either end, and the far corners of the origins' ranges: a dwarf, a gnome, an
+    // elf (past its sliders' ends) and a halfling, and heights from a gnome's to an elf's.
+    let mut cases: Vec<Value> = Vec::new();
+    for s in super::export::SLIDERS {
+        for v in [0.0, 1.0] {
+            cases.push(json!({s: v}));
+        }
+    }
+    for h in [2.8, 4.3, 7.0] {
+        cases.push(json!({"height": h}));
+    }
+    cases.push(json!({"height": 4.3, "build": 1.0, "limbs": 1.0, "shoulders": 1.0, "jaw": 1.0, "legs": 0.15, "head": 0.7, "faceLength": 0.0}));
+    cases.push(json!({"height": 2.8, "legs": 0.25, "head": 0.95, "faceLength": 0.4, "eyeSize": 1.0}));
+    cases.push(
+        json!({"height": 7.0, "build": -0.2, "limbs": -0.2, "shoulders": -0.2, "waist": -0.2, "hips": -0.2}),
+    );
+    cases.push(json!({"height": 3.2, "legs": 0.3, "head": 0.75, "eyeSize": 0.85, "feet": 1.0}));
+    let by_part = |m: &super::body::BodyMesh| {
+        let mut out: BTreeMap<String, Vec<f32>> = BTreeMap::new();
+        for c in 0..m.parts.len() {
+            out.entry(m.part_names[m.parts[c] as usize].clone())
+                .or_default()
+                .extend_from_slice(&m.positions[c * 3..c * 3 + 3]);
+        }
+        out
+    };
+    for body_type in ["male", "andro", "female"] {
+        let model = read(&write(&export_person(body_type, &[], None))).unwrap();
+        for case in &cases {
+            let mut raw = json!({"body": "humanoid", "bodyType": body_type, "hair": "bald"});
+            for (k, v) in case.as_object().unwrap() {
+                raw[k] = v.clone();
+            }
+            let got = by_part(&super::assemble::put_together(
+                &model,
+                &Look::from_value(&raw),
+                &bodies,
+            ));
+            let want = by_part(&super::export::person(&raw, false));
+            for (name, at) in &want {
+                let off = crate::testing::off_by(&got[name], at);
+                // One slider at a time fits exactly; sliders together a little less.
+                assert!(off < 0.075, "{body_type} {case} {name}: off by {off} ft");
+            }
+        }
+    }
+}
+
+#[test]
+fn an_exported_person_carries_the_clips_posed_by_hand_besides_those_baked() {
+    let baked = super::clips::Baked::parse(r#"{"fps": 30, "bones": [], "clips": {}}"#).unwrap();
+    let model = export_person("andro", &[], Some(&baked));
+    let names: Vec<&str> = model.clips.iter().map(|c| c.name.as_str()).collect();
+    for name in ["TwoHand_Sweep", "Run_Fwd_Carry_Loop", "Sneak_Fwd_Loop"] {
+        assert!(names.contains(&name), "{name}");
+    }
+    assert_eq!(names.len(), super::posed::POSED.len());
+}
+
+/// Void cultists as the stock bodies dress them: their trappings, their robe and bare hands.
+const CULT: [(&str, &[&str]); 5] = [
+    (
+        "hollowed",
+        &[
+            "habit",
+            "cowl",
+            "wrong-arm",
+            "stilt-leg",
+            "cut-scars",
+            "no-ears",
+            "no-nose",
+        ],
+    ),
+    (
+        "penitent",
+        &["habit", "bare", "cut-scars", "scourge", "carved-eye", "lidless"],
+    ),
+    (
+        "tongue-armed",
+        &[
+            "habit",
+            "cowl",
+            "tongue-arm",
+            "cut-scars",
+            "ritual-knife",
+            "no-nose",
+            "one-ear",
+        ],
+    ),
+    (
+        "seer",
+        &["habit", "cowl", "sewn-eyes", "brow-eye", "palm-eye", "eye-sigil"],
+    ),
+    (
+        "void-priest",
+        &[
+            "habit",
+            "tall-hood",
+            "stole",
+            "finger-chain",
+            "eye-staff",
+            "void-eye",
+            "no-ears",
+        ],
+    ),
+];
+
+#[test]
+fn cultists_put_together_from_a_model_of_their_trappings_are_shaped_and_painted_as_built() {
+    use super::export::{Choice, export_person_on};
+    let mut trappings: Vec<&str> = CULT.iter().flat_map(|(_, t)| t.iter().copied()).collect();
+    trappings.sort();
+    trappings.dedup();
+    let mut choices: Vec<Choice> = trappings
+        .iter()
+        .map(|t| Choice {
+            key: "trappings".into(),
+            value: (*t).into(),
+            patch: json!({"trappings": [t]}),
+        })
+        .collect();
+    choices.extend(super::export::choices().into_iter().filter(|c| {
+        c.key == "hands" || c.key == "eyeStyle" || (c.key == "armor:chest" && c.value == "cloth")
+    }));
+    // What each wears together, as the exporter's told: the pairs and threes of those that make
+    // something together are found from them.
+    let together: Vec<Vec<(String, String)>> = CULT
+        .iter()
+        .map(|(_, t)| {
+            let mut g: Vec<(String, String)> = t
+                .iter()
+                .map(|t| ("trappings".to_string(), t.to_string()))
+                .collect();
+            g.push(("armor:chest".into(), "cloth".into()));
+            g.push(("hands".into(), "bare".into()));
+            g.push(("eyeStyle".into(), "glare".into()));
+            g
+        })
+        .collect();
+    let model = read(&write(&export_person_on(
+        "male",
+        &choices,
+        &together,
+        &["build", "head"],
+        None,
+    )))
+    .unwrap();
+    // A robe hangs whole where a leg's gone, which the model says rather than holding the robe
+    // again for each that's worn with a stilt.
+    let options: Vec<&serde_json::Value> = model.extras["options"].as_array().unwrap().iter().collect();
+    let stilted = options
+        .iter()
+        .find(|o| o["value"] == "cloth+stilt-leg")
+        .expect("a robe worn with a stilt");
+    assert_eq!(stilted["keeps"], json!(["armor:chest"]));
+    assert_eq!(stilted["parts"], json!([]));
+    assert!(!options.iter().any(|o| o["value"] == "cloth+habit+stilt-leg"));
+    let bodies = crate::testing::sample_bodies();
+    for (name, trappings) in CULT {
+        for build in [0.5, 0.9] {
+            let raw = json!({
+                // A cultist's a creature on a person's body: a smaller head, its eyes a glare.
+                "body": "cultist", "bodyType": "male", "hair": "bald", "hands": "bare", "build": build,
+                "trappings": trappings,
+                "colors": {"skin": "#b08a70", "primary": "#241f1c", "secondary": "#2a2420", "eyes": "#305070"},
+                "armor": {"chest": {"type": "cloth", "style": "plain", "colors": ["#4d453b", "#4a3e30"]}},
+            });
+            let got = crate::testing::by_part(&super::assemble::put_together(
+                &model,
+                &Look::from_value(&raw),
+                &bodies,
+            ));
+            let want = crate::testing::by_part(&super::export::person_as(&raw, false, true));
+            assert_eq!(
+                got.keys().collect::<Vec<_>>(),
+                want.keys().collect::<Vec<_>>(),
+                "{name} {build}"
+            );
+            for (part, (at, rgb)) in &want {
+                let (got_at, got_rgb) = &got[part];
+                assert_eq!(at.len(), got_at.len(), "{part} of {name} at build {build}");
+                let off = crate::testing::off_by(at, got_at);
+                assert!(off < 0.05, "{part} of {name} at build {build} is off by {off} ft");
+                let off = rgb
+                    .iter()
+                    .zip(got_rgb)
+                    .map(|(a, b)| (a - b).abs())
+                    .fold(0.0, f32::max);
+                assert!(
+                    off < 1e-3,
+                    "{part} of {name} at build {build} is colored off by {off}"
+                );
+            }
+        }
+    }
+}
+
+#[test]
+fn muscled_fat_and_young_people_put_together_from_a_models_sliders_fit_them_as_built() {
+    use super::export::{Choice, export_person_on};
+    let mut choices: Vec<Choice> = ["muscle", "fat"]
+        .iter()
+        .map(|t| Choice {
+            key: "trappings".into(),
+            value: (*t).into(),
+            patch: json!({"trappings": [t]}),
+        })
+        .collect();
+    choices.extend(
+        super::export::choices()
+            .into_iter()
+            .filter(|c| c.key == "armor:chest" && c.value == "leather"),
+    );
+    let model = read(&write(&export_person_on(
+        "male",
+        &choices,
+        &[],
+        &["build", "muscle", "fat", "young"],
+        None,
+    )))
+    .unwrap();
+    // Fat reshapes only what's worn, so its option puts on nothing: it's a slider.
+    let options = model.extras["options"].as_array().unwrap();
+    assert!(options.iter().any(|o| o["value"] == "muscle"));
+    let fat = options.iter().find(|o| o["value"] == "fat").unwrap();
+    assert_eq!(fat["parts"], json!([]));
+    let bodies = crate::testing::sample_bodies();
+    for shape in ["muscle", "fat", "young"] {
+        let (trappings, young) = if shape == "young" {
+            (json!([]), true)
+        } else {
+            (json!([shape]), false)
+        };
+        for build in [0.5, 0.2, 0.9] {
+            let raw = json!({
+                "body": "humanoid", "bodyType": "male", "hair": "bald", "build": build,
+                "trappings": trappings, "young": young,
+                "armor": {"chest": {"type": "leather", "style": "plain", "colors": ["#4d453b", "#4a3e30"]}},
+            });
+            let got = crate::testing::by_part(&super::assemble::put_together(
+                &model,
+                &Look::from_value(&raw),
+                &bodies,
+            ));
+            let want = crate::testing::by_part(&super::export::person_as(&raw, false, true));
+            assert_eq!(got.keys().collect::<Vec<_>>(), want.keys().collect::<Vec<_>>());
+            // Exact at the middle build; blended with the build slider, within under an inch.
+            let most = if build == 0.5 { 1e-3 } else { 0.06 };
+            for (part, (at, _)) in &want {
+                let off = crate::testing::off_by(at, &got[part].0);
+                assert!(
+                    off < most,
+                    "{part} of a {shape} body at build {build} is off by {off} ft"
+                );
+            }
+        }
+    }
+}
+
+#[test]
+fn a_marked_skin_put_together_from_a_model_carries_the_marks_it_does_as_built() {
+    use super::bodies::{Bodies, BodyDef};
+    use super::export::export_person_on;
+    let mut bodies = Bodies::new();
+    bodies.insert(
+        "orc",
+        BodyDef::from_value(&json!({
+            "skeleton": "humanoid",
+            "patterns": {"standard": {"areas": {"skin": {"color": "skin", "marks": [
+                {"kind": "stripes", "style": "tattoo", "color": "ink", "width": 0.02, "gap": 0.06}
+            ]}}}},
+            "colorations": [{"name": "rust", "pattern": "standard", "colors": {"skin": "#8a4a38", "ink": "#101010"}}]
+        })),
+    );
+    let model = read(&write(&export_person_on("male", &[], &[], &["build"], None))).unwrap();
+    let look = super::toon::colored(
+        &Look::from_value(&json!({"body": "orc", "hair": "bald"})),
+        &bodies,
+    );
+    let got = super::assemble::put_together(&model, &look, &bodies);
+    let want = super::toon::marked_person_mesh(&look, &bodies);
+    // The same marks on the same skin: what's not skin is unmarked either way.
+    let marks = |m: &super::body::BodyMesh| {
+        let mut v: Vec<[[u32; 4]; 2]> = m.patterns.clone();
+        v.sort();
+        v.dedup();
+        v
+    };
+    assert_eq!(marks(&got), marks(&want));
+    assert_eq!(marks(&got).len(), 2);
+    let marked = |m: &super::body::BodyMesh| m.patterns.iter().filter(|p| p[0][0] != 0).count();
+    assert!(
+        marked(&got) > marked(&want) / 2,
+        "{} of {}",
+        marked(&got),
+        marked(&want)
+    );
+}
+
+#[test]
+fn a_headless_body_put_together_from_a_model_carries_its_head_where_its_built() {
+    use super::bodies::Bodies;
+    use super::export::export_person_on;
+    let some: Vec<Choice> = choices()
+        .into_iter()
+        .filter(|c| c.key == "headless" || (c.key == "hair" && c.value == "long"))
+        .collect();
+    let model = read(&write(&export_person_on("male", &some, &[], &["build"], None))).unwrap();
+    let option = model.extras["options"]
+        .as_array()
+        .unwrap()
+        .iter()
+        .find(|o| o["key"] == "headless")
+        .unwrap();
+    assert_eq!(option["carries"]["bone"], "head");
+    assert_eq!(option["carries"]["hand"], "hand_l");
+    let look = Look::from_value(&json!({"hair": "long", "headless": true}));
+    let got = super::assemble::put_together(&model, &look, &Bodies::new());
+    let want = super::toon::person_mesh(&look);
+    // Its head and hair are in its hand as built: their middles meet.
+    let middle = |m: &super::body::BodyMesh| {
+        let hand = m.bones.iter().position(|b| b.name == "hand_l").unwrap() as u16;
+        let held: Vec<usize> = (0..m.positions.len() / 3)
+            .filter(|&c| m.skin_index[c * 4] == hand && m.skin_weight[c * 4] == 1.0)
+            .collect();
+        let sum = held.iter().fold([0.0f32; 3], |a, &c| {
+            [0, 1, 2].map(|k| a[k] + m.positions[c * 3 + k])
+        });
+        (sum.map(|v| v / held.len() as f32), held.len())
+    };
+    let ((g, gn), (w, wn)) = (middle(&got), middle(&want));
+    assert!(gn > 100 && wn > 100, "{gn} {wn}");
+    for k in 0..3 {
+        assert!((g[k] - w[k]).abs() < 0.05, "{g:?} {w:?}");
+    }
+}
+
+#[test]
+fn an_option_that_changes_nothing_is_kept_and_the_deads_flesh_wears_its_clothes_torn_but_not_its_face() {
+    use super::export::export_person_on;
+    let some: Vec<Choice> = choices()
+        .into_iter()
+        .filter(|c| {
+            (c.key == "hands" && c.value == "pincers")
+                || (c.key == "flesh" && ["rotting", "fur"].contains(&c.value.as_str()))
+        })
+        .collect();
+    let model = export_person_on("male", &some, &[], &["build"], None);
+    let option = |key: &str, value: &str| {
+        model.extras["options"]
+            .as_array()
+            .unwrap()
+            .iter()
+            .find(|o| o["key"] == key && o["value"] == value)
+            .cloned()
+            .unwrap_or_else(|| panic!("{key} {value}"))
+    };
+    // A person's builder draws pincers as hands, and the model says so.
+    let pincers = option("hands", "pincers");
+    assert_eq!(pincers["parts"], json!([]));
+    assert_eq!(pincers["hides"], json!([]));
+    let rotting = option("flesh", "rotting");
+    assert_eq!(rotting["wear"], Value::Null);
+    assert_eq!(rotting["bare"], json!(false));
+    assert_eq!(option("flesh", "fur")["bare"], json!(true));
+}
