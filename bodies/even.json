@@ -939,6 +939,90 @@
       },
       {
         "rgb": [
+          0.10000000149011612,
+          0.07999999821186066,
+          0.07999999821186066
+        ]
+      },
+      {
+        "rgb": [
+          0.09000000357627869,
+          0.07999999821186066,
+          0.07999999821186066
+        ]
+      },
+      {
+        "rgb": [
+          0.41999998688697815,
+          0.05999999865889549,
+          0.029999999329447746
+        ]
+      },
+      {
+        "rgb": [
+          0.8500000238418579,
+          0.35999998450279236,
+          0.059999994933605194
+        ]
+      },
+      {
+        "rgb": [
+          0.8500000238418579,
+          0.36000001430511475,
+          0.05999999865889549
+        ]
+      },
+      {
+        "rgb": [
+          0.7200000286102295,
+          0.5400000214576721,
+          0.2199999988079071
+        ]
+      },
+      {
+        "rgb": [
+          0.5,
+          0.47999998927116394,
+          0.46000000834465027
+        ]
+      },
+      {
+        "rgb": [
+          0.05999999865889549,
+          0.05000000074505806,
+          0.05000000074505806
+        ]
+      },
+      {
+        "rgb": [
+          1.0,
+          0.550000011920929,
+          0.11999999731779099
+        ]
+      },
+      {
+        "rgb": [
+          0.13500000536441803,
+          0.11999999731779099,
+          0.11999999731779099
+        ]
+      },
+      {
+        "rgb": [
+          0.25999999046325684,
+          0.1599999964237213,
+          0.09000000357627869
+        ]
+      },
+      {
+        "rgb": [
+          0.17000000178813934,
+          0.1599999964237213,
+          0.1599999964237213
+        ]
+      },
+      {
+        "rgb": [
           0.23999999463558197,
           0.23000000417232513,
           0.23999999463558197
@@ -2065,6 +2149,69 @@
           1.899999976158142,
           1.899999976158142,
           1.899999976158142
+        ]
+      },
+      {
+        "rgb": [
+          0.09785714000463486,
+          0.07952380925416946,
+          0.07880952209234238
+        ]
+      },
+      {
+        "rgb": [
+          0.17642855644226074,
+          0.07476190477609634,
+          0.06690476834774017
+        ]
+      },
+      {
+        "rgb": [
+          0.2549999952316284,
+          0.07000000029802322,
+          0.05499999597668648
+        ]
+      },
+      {
+        "rgb": [
+          0.33357149362564087,
+          0.0652380883693695,
+          0.04309523105621338
+        ]
+      },
+      {
+        "rgb": [
+          0.412142813205719,
+          0.060476191341876984,
+          0.031190481036901474
+        ]
+      },
+      {
+        "rgb": [
+          0.5812499523162842,
+          0.17249998450279236,
+          0.04124999791383743
+        ]
+      },
+      {
+        "rgb": [
+          0.7604167461395264,
+          0.29750004410743713,
+          0.05375000089406967
+        ]
+      },
+      {
+        "rgb": [
+          0.6887500286102295,
+          0.2475000023841858,
+          0.04874999821186066
+        ]
+      },
+      {
+        "rgb": [
+          0.5275000333786011,
+          0.13500002026557922,
+          0.03750000149011612
         ]
       },
       {
@@ -3826,6 +3973,125 @@
       },
       {
         "key": "trappings",
+        "value": "flame-robe",
+        "parts": [
+          "chest|trappings=flame-robe",
+          "feet|trappings=flame-robe",
+          "flame-robe|trappings=flame-robe",
+          "legs|trappings=flame-robe"
+        ],
+        "hides": [
+          "chest",
+          "feet",
+          "legs"
+        ]
+      },
+      {
+        "key": "trappings",
+        "value": "ember-sash",
+        "parts": [
+          "ember-sash|trappings=ember-sash"
+        ],
+        "hides": []
+      },
+      {
+        "key": "trappings",
+        "value": "brass-bracers",
+        "parts": [
+          "brass-bracers|trappings=brass-bracers"
+        ],
+        "hides": []
+      },
+      {
+        "key": "trappings",
+        "value": "flame-sigil",
+        "parts": [
+          "flame-sigil|trappings=flame-sigil"
+        ],
+        "hides": []
+      },
+      {
+        "key": "trappings",
+        "value": "sigil-brand",
+        "parts": [
+          "sigil-brand|trappings=sigil-brand"
+        ],
+        "hides": []
+      },
+      {
+        "key": "trappings",
+        "value": "ash-smear",
+        "parts": [
+          "ash-smear|trappings=ash-smear"
+        ],
+        "hides": []
+      },
+      {
+        "key": "trappings",
+        "value": "smouldering-hands",
+        "parts": [
+          "smouldering-hands|trappings=smouldering-hands"
+        ],
+        "hides": []
+      },
+      {
+        "key": "trappings",
+        "value": "flame-mask",
+        "parts": [
+          "flame-mask|trappings=flame-mask"
+        ],
+        "hides": []
+      },
+      {
+        "key": "trappings",
+        "value": "ember-hood",
+        "parts": [
+          "ember-hood|trappings=ember-hood"
+        ],
+        "hides": []
+      },
+      {
+        "key": "trappings",
+        "value": "flame-headdress",
+        "parts": [
+          "flame-headdress|trappings=flame-headdress"
+        ],
+        "hides": []
+      },
+      {
+        "key": "trappings",
+        "value": "burning-brand",
+        "parts": [
+          "burning-brand|trappings=burning-brand"
+        ],
+        "hides": []
+      },
+      {
+        "key": "trappings",
+        "value": "flame-sickle",
+        "parts": [
+          "flame-sickle|trappings=flame-sickle"
+        ],
+        "hides": []
+      },
+      {
+        "key": "trappings",
+        "value": "censer-flail",
+        "parts": [
+          "censer-flail|trappings=censer-flail"
+        ],
+        "hides": []
+      },
+      {
+        "key": "trappings",
+        "value": "brazier-staff",
+        "parts": [
+          "brazier-staff|trappings=brazier-staff"
+        ],
+        "hides": []
+      },
+      {
+        "key": "trappings",
         "value": "bare",
         "parts": [
           "chest|trappings=bare"
@@ -4710,6 +4976,16 @@
         ]
       },
       {
+        "key": "trappings+trappings",
+        "value": "ember-hood+flame-mask",
+        "parts": [
+          "ember-hood|trappings+trappings=ember-hood+flame-mask"
+        ],
+        "hides": [
+          "ember-hood"
+        ]
+      },
+      {
         "key": "armor:chest+trappings",
         "value": "cloth+habit",
         "parts": [
@@ -4772,6 +5048,27 @@
         ],
         "hides": [
           "trail"
+        ]
+      },
+      {
+        "key": "armor:chest+trappings",
+        "value": "cloth+flame-robe",
+        "parts": [
+          "armor:chest|armor:chest+trappings=cloth+flame-robe"
+        ],
+        "hides": [
+          "armor:chest",
+          "chest"
+        ]
+      },
+      {
+        "key": "trappings+trappings",
+        "value": "bare+sigil-brand",
+        "parts": [
+          "sigil-brand|trappings+trappings=bare+sigil-brand"
+        ],
+        "hides": [
+          "sigil-brand"
         ]
       },
       {
@@ -18337,6 +18634,152 @@
         }
       }
     },
+    "cinder-warden": {
+      "look": {
+        "eyeStyle": "glare",
+        "build": [
+          0.5,
+          0.8
+        ],
+        "limbs": [
+          0.3,
+          0.55
+        ],
+        "shoulders": [
+          0.75,
+          1.0
+        ],
+        "head": [
+          -0.251,
+          -0.125
+        ],
+        "ears": "round",
+        "hair": "bald",
+        "expression": [
+          "neutral",
+          "frown"
+        ],
+        "weapon": "none",
+        "offhand": "none",
+        "unarmed": "fist",
+        "colors": {
+          "primary": [
+            "#171414"
+          ],
+          "secondary": [
+            "#6b1008"
+          ]
+        },
+        "hands": "bare",
+        "trappings": [
+          "flame-mask",
+          "ember-hood",
+          "flame-sigil",
+          "brass-bracers",
+          "ember-sash",
+          "censer-flail"
+        ],
+        "loadouts": [
+          {
+            "weapon": "none",
+            "offhand": "none",
+            "armor": {
+              "chest": {
+                "type": "plate",
+                "style": "plain",
+                "colors": [
+                  "#2a2624",
+                  "#b08a3a"
+                ]
+              },
+              "legs": {
+                "type": "leather",
+                "style": "plain",
+                "colors": [
+                  "#221c1a",
+                  "#6b1008"
+                ]
+              }
+            }
+          }
+        ],
+        "waist": [
+          0.7,
+          0.9
+        ]
+      },
+      "colorations": [
+        {
+          "name": "sand",
+          "pattern": "standard",
+          "colors": {
+            "skin": "#c49a72",
+            "hair": "#141010",
+            "eyes": "#ff8a20"
+          },
+          "range": {
+            "skin": [
+              "#c49a72",
+              "#b08660"
+            ]
+          }
+        },
+        {
+          "name": "bronze",
+          "pattern": "standard",
+          "colors": {
+            "skin": "#a8784e",
+            "hair": "#141010",
+            "eyes": "#ff8a20"
+          },
+          "range": {
+            "skin": [
+              "#a8784e",
+              "#946a44"
+            ]
+          }
+        },
+        {
+          "name": "umber",
+          "pattern": "standard",
+          "colors": {
+            "skin": "#8c6a52",
+            "hair": "#141010",
+            "eyes": "#ff8a20"
+          },
+          "range": {
+            "skin": [
+              "#8c6a52",
+              "#7a5a44"
+            ]
+          }
+        },
+        {
+          "name": "dusk",
+          "pattern": "standard",
+          "colors": {
+            "skin": "#5e4434",
+            "hair": "#141010",
+            "eyes": "#ff8a20"
+          },
+          "range": {
+            "skin": [
+              "#5e4434",
+              "#4e382a"
+            ]
+          }
+        }
+      ],
+      "patterns": {
+        "standard": {
+          "areas": {
+            "skin": "skin",
+            "hair": "hair",
+            "eyes": "eyes"
+          }
+        }
+      }
+    },
     "cindershaug": {
       "look": {
         "unarmed": "claw",
@@ -21008,6 +21451,418 @@
             "hair": "hair",
             "eyes": "eyes",
             "horn": "horn"
+          }
+        }
+      }
+    },
+    "ember-acolyte": {
+      "look": {
+        "eyeStyle": "glare",
+        "build": [
+          0.3,
+          0.6
+        ],
+        "limbs": [
+          0.3,
+          0.55
+        ],
+        "shoulders": [
+          0.6,
+          0.85
+        ],
+        "head": [
+          -0.251,
+          -0.125
+        ],
+        "ears": "round",
+        "hair": "bald",
+        "expression": [
+          "neutral",
+          "frown"
+        ],
+        "weapon": "none",
+        "offhand": "none",
+        "unarmed": "fist",
+        "colors": {
+          "primary": [
+            "#171414"
+          ],
+          "secondary": [
+            "#6b1008"
+          ]
+        },
+        "hands": "bare",
+        "trappings": [
+          "flame-robe",
+          "ember-sash",
+          "ember-hood",
+          "flame-sigil",
+          "brass-bracers",
+          "flame-sickle"
+        ],
+        "loadouts": [
+          {
+            "weapon": "none",
+            "offhand": "none",
+            "armor": {
+              "chest": {
+                "type": "cloth",
+                "style": "plain",
+                "colors": [
+                  "#171414",
+                  "#6b1008"
+                ]
+              }
+            }
+          }
+        ],
+        "waist": [
+          0.7,
+          0.9
+        ]
+      },
+      "colorations": [
+        {
+          "name": "sand",
+          "pattern": "standard",
+          "colors": {
+            "skin": "#c49a72",
+            "hair": "#141010",
+            "eyes": "#3a2418"
+          },
+          "range": {
+            "skin": [
+              "#c49a72",
+              "#b08660"
+            ]
+          }
+        },
+        {
+          "name": "bronze",
+          "pattern": "standard",
+          "colors": {
+            "skin": "#a8784e",
+            "hair": "#141010",
+            "eyes": "#3a2418"
+          },
+          "range": {
+            "skin": [
+              "#a8784e",
+              "#946a44"
+            ]
+          }
+        },
+        {
+          "name": "umber",
+          "pattern": "standard",
+          "colors": {
+            "skin": "#8c6a52",
+            "hair": "#141010",
+            "eyes": "#3a2418"
+          },
+          "range": {
+            "skin": [
+              "#8c6a52",
+              "#7a5a44"
+            ]
+          }
+        },
+        {
+          "name": "dusk",
+          "pattern": "standard",
+          "colors": {
+            "skin": "#5e4434",
+            "hair": "#141010",
+            "eyes": "#3a2418"
+          },
+          "range": {
+            "skin": [
+              "#5e4434",
+              "#4e382a"
+            ]
+          }
+        }
+      ],
+      "patterns": {
+        "standard": {
+          "areas": {
+            "skin": "skin",
+            "hair": "hair",
+            "eyes": "eyes"
+          }
+        }
+      }
+    },
+    "ember-coal-walker": {
+      "look": {
+        "eyeStyle": "glare",
+        "build": [
+          0.6,
+          0.9
+        ],
+        "limbs": [
+          0.3,
+          0.55
+        ],
+        "shoulders": [
+          0.8,
+          1.0
+        ],
+        "head": [
+          -0.251,
+          -0.125
+        ],
+        "ears": "round",
+        "hair": "bald",
+        "expression": [
+          "neutral",
+          "frown"
+        ],
+        "weapon": "none",
+        "offhand": "none",
+        "unarmed": "fist",
+        "colors": {
+          "primary": [
+            "#171414"
+          ],
+          "secondary": [
+            "#6b1008"
+          ]
+        },
+        "hands": "bare",
+        "trappings": [
+          "bare",
+          "ember-sash",
+          "sigil-brand",
+          "ash-smear",
+          "smouldering-hands"
+        ],
+        "loadouts": [
+          {
+            "weapon": "none",
+            "offhand": "none",
+            "armor": {
+              "legs": {
+                "type": "cloth",
+                "style": "plain",
+                "colors": [
+                  "#1a1616",
+                  "#6b1008"
+                ]
+              }
+            }
+          }
+        ],
+        "waist": [
+          0.7,
+          0.9
+        ]
+      },
+      "colorations": [
+        {
+          "name": "sand",
+          "pattern": "standard",
+          "colors": {
+            "skin": "#c49a72",
+            "hair": "#141010",
+            "eyes": "#ff8a20"
+          },
+          "range": {
+            "skin": [
+              "#c49a72",
+              "#b08660"
+            ]
+          }
+        },
+        {
+          "name": "bronze",
+          "pattern": "standard",
+          "colors": {
+            "skin": "#a8784e",
+            "hair": "#141010",
+            "eyes": "#ff8a20"
+          },
+          "range": {
+            "skin": [
+              "#a8784e",
+              "#946a44"
+            ]
+          }
+        },
+        {
+          "name": "umber",
+          "pattern": "standard",
+          "colors": {
+            "skin": "#8c6a52",
+            "hair": "#141010",
+            "eyes": "#ff8a20"
+          },
+          "range": {
+            "skin": [
+              "#8c6a52",
+              "#7a5a44"
+            ]
+          }
+        },
+        {
+          "name": "dusk",
+          "pattern": "standard",
+          "colors": {
+            "skin": "#5e4434",
+            "hair": "#141010",
+            "eyes": "#ff8a20"
+          },
+          "range": {
+            "skin": [
+              "#5e4434",
+              "#4e382a"
+            ]
+          }
+        }
+      ],
+      "patterns": {
+        "standard": {
+          "areas": {
+            "skin": "skin",
+            "hair": "hair",
+            "eyes": "eyes"
+          }
+        }
+      }
+    },
+    "ember-initiate": {
+      "look": {
+        "eyeStyle": "glare",
+        "build": [
+          0.3,
+          0.6
+        ],
+        "limbs": [
+          0.3,
+          0.55
+        ],
+        "shoulders": [
+          0.6,
+          0.85
+        ],
+        "head": [
+          -0.251,
+          -0.125
+        ],
+        "ears": "round",
+        "hair": "bald",
+        "expression": [
+          "neutral",
+          "frown"
+        ],
+        "weapon": "none",
+        "offhand": "none",
+        "unarmed": "fist",
+        "colors": {
+          "primary": [
+            "#171414"
+          ],
+          "secondary": [
+            "#6b1008"
+          ]
+        },
+        "hands": "bare",
+        "trappings": [
+          "flame-robe",
+          "ember-sash",
+          "sigil-brand",
+          "ash-smear",
+          "burning-brand"
+        ],
+        "loadouts": [
+          {
+            "weapon": "none",
+            "offhand": "none",
+            "armor": {
+              "chest": {
+                "type": "cloth",
+                "style": "plain",
+                "colors": [
+                  "#171414",
+                  "#6b1008"
+                ]
+              }
+            }
+          }
+        ],
+        "waist": [
+          0.7,
+          0.9
+        ]
+      },
+      "colorations": [
+        {
+          "name": "sand",
+          "pattern": "standard",
+          "colors": {
+            "skin": "#c49a72",
+            "hair": "#141010",
+            "eyes": "#3a2418"
+          },
+          "range": {
+            "skin": [
+              "#c49a72",
+              "#b08660"
+            ]
+          }
+        },
+        {
+          "name": "bronze",
+          "pattern": "standard",
+          "colors": {
+            "skin": "#a8784e",
+            "hair": "#141010",
+            "eyes": "#3a2418"
+          },
+          "range": {
+            "skin": [
+              "#a8784e",
+              "#946a44"
+            ]
+          }
+        },
+        {
+          "name": "umber",
+          "pattern": "standard",
+          "colors": {
+            "skin": "#8c6a52",
+            "hair": "#141010",
+            "eyes": "#3a2418"
+          },
+          "range": {
+            "skin": [
+              "#8c6a52",
+              "#7a5a44"
+            ]
+          }
+        },
+        {
+          "name": "dusk",
+          "pattern": "standard",
+          "colors": {
+            "skin": "#5e4434",
+            "hair": "#141010",
+            "eyes": "#3a2418"
+          },
+          "range": {
+            "skin": [
+              "#5e4434",
+              "#4e382a"
+            ]
+          }
+        }
+      ],
+      "patterns": {
+        "standard": {
+          "areas": {
+            "skin": "skin",
+            "hair": "hair",
+            "eyes": "eyes"
           }
         }
       }
@@ -29170,6 +30025,145 @@
                 }
               ]
             },
+            "hair": "hair",
+            "eyes": "eyes"
+          }
+        }
+      }
+    },
+    "pyre-priest": {
+      "look": {
+        "eyeStyle": "glare",
+        "build": [
+          0.3,
+          0.6
+        ],
+        "limbs": [
+          0.3,
+          0.55
+        ],
+        "shoulders": [
+          0.6,
+          0.85
+        ],
+        "head": [
+          -0.251,
+          -0.125
+        ],
+        "ears": "round",
+        "hair": "bald",
+        "expression": [
+          "neutral",
+          "frown"
+        ],
+        "weapon": "none",
+        "offhand": "none",
+        "unarmed": "fist",
+        "colors": {
+          "primary": [
+            "#171414"
+          ],
+          "secondary": [
+            "#6b1008"
+          ]
+        },
+        "hands": "bare",
+        "trappings": [
+          "flame-robe",
+          "ember-sash",
+          "flame-headdress",
+          "flame-sigil",
+          "brass-bracers",
+          "smouldering-hands",
+          "brazier-staff"
+        ],
+        "loadouts": [
+          {
+            "weapon": "none",
+            "offhand": "none",
+            "armor": {
+              "chest": {
+                "type": "cloth",
+                "style": "plain",
+                "colors": [
+                  "#171414",
+                  "#6b1008"
+                ]
+              }
+            }
+          }
+        ],
+        "waist": [
+          0.7,
+          0.9
+        ]
+      },
+      "colorations": [
+        {
+          "name": "sand",
+          "pattern": "standard",
+          "colors": {
+            "skin": "#c49a72",
+            "hair": "#141010",
+            "eyes": "#ff8a20"
+          },
+          "range": {
+            "skin": [
+              "#c49a72",
+              "#b08660"
+            ]
+          }
+        },
+        {
+          "name": "bronze",
+          "pattern": "standard",
+          "colors": {
+            "skin": "#a8784e",
+            "hair": "#141010",
+            "eyes": "#ff8a20"
+          },
+          "range": {
+            "skin": [
+              "#a8784e",
+              "#946a44"
+            ]
+          }
+        },
+        {
+          "name": "umber",
+          "pattern": "standard",
+          "colors": {
+            "skin": "#8c6a52",
+            "hair": "#141010",
+            "eyes": "#ff8a20"
+          },
+          "range": {
+            "skin": [
+              "#8c6a52",
+              "#7a5a44"
+            ]
+          }
+        },
+        {
+          "name": "dusk",
+          "pattern": "standard",
+          "colors": {
+            "skin": "#5e4434",
+            "hair": "#141010",
+            "eyes": "#ff8a20"
+          },
+          "range": {
+            "skin": [
+              "#5e4434",
+              "#4e382a"
+            ]
+          }
+        }
+      ],
+      "patterns": {
+        "standard": {
+          "areas": {
+            "skin": "skin",
             "hair": "hair",
             "eyes": "eyes"
           }
