@@ -11,7 +11,7 @@
 //!   body it's worn on. A body's `.json` holds the origins as presets: each slider's range for the
 //!   origin, and the options its people have. It holds every creature on a person's skeleton as a
 //!   preset too, by its body: its look, colorations and patterns.
-//! - Clips ride in the bodies only. They're the stock person clips, retargeted.
+//! - Clips ride in the `person` people's bodies only. They're the stock person clips, retargeted.
 //! - A file for each weapon and off-hand item, `weapons/<kind>.glb`, on one bone, `weapon`, at its
 //!   grip. It's fine as it stands; crude and savage are options, `style=crude` and `style=savage`.
 //!   Its `.json` says where it rides on a body, in hand and put away, in each hand it can be held
@@ -477,41 +477,173 @@ pub fn people_with(
 ) -> Vec<Written> {
     let presets: Map<String, Value> = origins.iter().map(|o| (o.id.clone(), preset(o))).collect();
     let mut out = Vec::new();
-    let together = worn_together(bodies);
-    for (name, body_type) in BODY_TYPES {
-        let mut model = export_person_with(body_type, all, &together, baked);
-        model.extras["presets"] = creature_presets(bodies);
-        out.extend(person_files(bodies, &model, name, &presets));
+    for (people, members) in peoples(bodies) {
+        let everyone = people == "person";
+        let worn = may_wear(&members);
+        let theirs: Vec<Choice> = all.iter().filter(|c| kept(c, &worn, everyone)).cloned().collect();
+        let together = worn_together(&members);
+        let origins = if everyone { presets.clone() } else { Map::new() };
+        let pieces = pieces_worn(&members);
+        for (name, body_type) in BODY_TYPES {
+            // Clips ride in the person people's bodies only: every people plays the same.
+            let clips = if everyone { baked } else { None };
+            let mut model = export_person_with(body_type, &theirs, &together, clips);
+            model.extras["presets"] = creature_presets(&members);
+            let mut files = person_files(bodies, &model, name, &people, &origins);
+            if !everyone {
+                files[0].meta["pieces"] = json!(pieces);
+            }
+            out.extend(files);
+        }
     }
     out
 }
 
-/// Person model `model`'s files, as body type `name`: its body, with `presets` its origins, and
-/// its pieces.
+/// The features players pick from, which the `person` people's models offer whatever its bodies
+/// wear.
+const PLAYERS_PICK: [&str; 9] = [
+    "hair",
+    "beard",
+    "expression",
+    "lips",
+    "eyeStyle",
+    "ears",
+    "nose",
+    "face",
+    "jewelry",
+];
+
+/// The bodies on a person's skeleton by the people they name, `person` where they name none, the
+/// `person` people first and always there.
+fn peoples(bodies: &Bodies) -> Vec<(String, Bodies)> {
+    let mut by: std::collections::BTreeMap<String, Bodies> = Default::default();
+    by.insert("person".into(), Bodies::new());
+    for (name, body) in bodies.iter() {
+        let people = body
+            .look
+            .get("people")
+            .and_then(Value::as_str)
+            .unwrap_or("person");
+        by.entry(people.to_string())
+            .or_default()
+            .insert(name, body.clone());
+    }
+    let person = by.remove("person").unwrap_or_default();
+    std::iter::once(("person".to_string(), person))
+        .chain(by)
+        .collect()
+}
+
+/// Every feature and value bodies `bodies` may wear, by key: each their looks and loadouts name,
+/// alone or among a list's choices, and each a look takes where it names none.
+fn may_wear(bodies: &Bodies) -> std::collections::BTreeSet<(String, String)> {
+    let mut out = std::collections::BTreeSet::new();
+    let mut add = |look: &Map<String, Value>| {
+        for (key, v) in look {
+            match v {
+                Value::String(s) => {
+                    out.insert((key.clone(), s.clone()));
+                }
+                Value::Array(list) => {
+                    for s in list.iter().filter_map(Value::as_str) {
+                        out.insert((key.clone(), s.to_string()));
+                    }
+                }
+                Value::Bool(true) if key == "headless" => {
+                    out.insert((key.clone(), "carried".to_string()));
+                }
+                _ => {}
+            }
+        }
+    };
+    add(wanderdelve_models::recipe::default_look());
+    for (_, body) in bodies.iter().filter(|(_, b)| b.skeleton == "humanoid") {
+        add(&body.look);
+        for loadout in body
+            .look
+            .get("loadouts")
+            .and_then(Value::as_array)
+            .into_iter()
+            .flatten()
+        {
+            if let Some(l) = loadout.as_object() {
+                add(l);
+            }
+        }
+    }
+    out
+}
+
+/// The armor pieces bodies `bodies` may wear, each `<slot>-<type>`, from their looks' armor and
+/// their loadouts'.
+fn pieces_worn(bodies: &Bodies) -> Vec<String> {
+    let mut out = std::collections::BTreeSet::new();
+    for (_, body) in bodies.iter().filter(|(_, b)| b.skeleton == "humanoid") {
+        let loadouts = body.look.get("loadouts").and_then(Value::as_array);
+        let armors = std::iter::once(body.look.get("armor"))
+            .chain(loadouts.into_iter().flatten().map(|l| l.get("armor")))
+            .flatten()
+            .filter_map(Value::as_object);
+        for armor in armors {
+            for (slot, piece) in armor {
+                let types = match &piece["type"] {
+                    Value::String(t) => vec![t.as_str()],
+                    Value::Array(list) => list.iter().filter_map(Value::as_str).collect(),
+                    _ => Vec::new(),
+                };
+                out.extend(types.into_iter().map(|t| format!("{slot}-{t}")));
+            }
+        }
+    }
+    out.into_iter().collect()
+}
+
+/// Whether a people's models keep choice `c`, given what its bodies may wear, `worn`: armor
+/// always, a feature players pick where it's `everyone`'s, the people's every player picks
+/// from, and anything else only where its bodies may wear each feature it puts on.
+fn kept(c: &Choice, worn: &std::collections::BTreeSet<(String, String)>, everyone: bool) -> bool {
+    if c.key.starts_with("armor:") {
+        return true;
+    }
+    c.key.split('+').zip(c.value.split('+')).all(|(k, v)| {
+        (everyone && PLAYERS_PICK.contains(&k)) || worn.contains(&(k.to_string(), v.to_string()))
+    })
+}
+
+/// Person model `model`'s files, as body type `name` of people `people`: its body, with
+/// `presets` its origins, and for the `person` people, whose pieces every people wears, its
+/// pieces. Another people's body is `bodies/<people>-<name>`.
 pub(super) fn person_files(
     bodies: &Bodies,
     model: &Model,
     name: &str,
+    people: &str,
     presets: &Map<String, Value>,
 ) -> Vec<Written> {
     let mut out = Vec::new();
     let raw = json!({"body": "humanoid", "bodyType": model.extras["person"], "hair": "bald"});
     let body = body_of(model);
-    let file = format!("{name}.glb");
-    out.push(Written {
-        path: format!("bodies/{name}"),
-        glb: gltf(&body, name, &plain(raw.clone(), bodies)),
-        meta: meta(
-            name,
-            &file,
-            &body,
-            json!({
-                "kind": "body",
-                "origins": presets,
-                "presets": super::source::presets_in_files(&model.extras["presets"]),
-            }),
-        ),
+    let stem = match people {
+        "person" => name.to_string(),
+        _ => format!("{people}-{name}"),
+    };
+    let file = format!("{stem}.glb");
+    let mut what = json!({
+        "kind": "body",
+        "origins": presets,
+        "presets": super::source::presets_in_files(&model.extras["presets"]),
     });
+    if people != "person" {
+        what["people"] = json!(people);
+    }
+    out.push(Written {
+        path: format!("bodies/{stem}"),
+        glb: gltf(&body, name, &plain(raw.clone(), bodies)),
+        meta: meta(name, &file, &body, what),
+    });
+    if people != "person" {
+        return out;
+    }
     for slot in look::ARMOR_SLOTS {
         for (kind, colors) in PIECE_COLORS {
             let Some((piece, replaces, covers)) = piece_of(model, slot, kind) else {
@@ -569,7 +701,7 @@ pub fn write_these(written: Vec<Written>, out: &Path) -> anyhow::Result<usize> {
             "model": format!("{}.glb", w.path),
             "meta": format!("{}.json", w.path),
         });
-        for k in ["body", "slot", "type", "hands"] {
+        for k in ["body", "slot", "type", "hands", "people", "pieces"] {
             if let Some(v) = w.meta.get(k) {
                 entry[k] = v.clone();
             }

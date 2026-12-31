@@ -226,6 +226,7 @@ fn a_persons_files_read_back_into_a_package_model_put_together_as_their_model_do
             &bodies,
             &model,
             name,
+            "person",
             &Default::default(),
         ));
         made.push((body_type, model));
@@ -437,7 +438,7 @@ fn a_cultists_files_read_back_with_what_they_wear_together_and_the_limb_they_gav
     assert!(keys.contains(&"armor:chest+trappings"), "{keys:?}");
     let root = tempfile::tempdir().unwrap();
     super::people::write_these(
-        super::people::person_files(&bodies, &model, "broad", &Default::default()),
+        super::people::person_files(&bodies, &model, "broad", "person", &Default::default()),
         root.path(),
     )
     .unwrap();
@@ -502,7 +503,7 @@ fn a_carried_heads_move_is_written_in_meters_and_read_back_in_feet() {
     };
     let feet = carry_of(&model.extras["options"]);
     let root = tempfile::tempdir().unwrap();
-    let files = super::people::person_files(&bodies, &model, "broad", &Default::default());
+    let files = super::people::person_files(&bodies, &model, "broad", "person", &Default::default());
     let written = carry_of(&files[0].meta["game"]["options"]);
     for key in ["reach", "out", "up"] {
         let (f, m) = (feet[key].as_f64().unwrap(), written[key].as_f64().unwrap());
@@ -515,4 +516,72 @@ fn a_carried_heads_move_is_written_in_meters_and_read_back_in_feet() {
         let (f, b) = (feet[key].as_f64().unwrap(), back[key].as_f64().unwrap());
         assert!((b - f).abs() < 1e-5, "{key}: {b} back for {f} ft");
     }
+}
+
+#[test]
+fn each_people_has_bodies_of_its_own_offering_only_what_its_bodies_wear() {
+    let mut bodies = sample_bodies();
+    let grunt = wanderdelve_models::bodies::BodyDef::from_value(&json!({
+        "skeleton": "humanoid",
+        "look": {"people": "orc", "ears": "pointed", "trappings": ["muscle"],
+            "armor": {"chest": {"type": ["plate", "cloth"]}}}
+    }));
+    bodies.insert("grunt", grunt);
+    let mut all = some();
+    all.extend(super::people::trapping_choices(&["muscle", "bones"]));
+    all.extend(
+        choices()
+            .into_iter()
+            .filter(|c| (c.key.as_str(), c.value.as_str()) == ("hair", "short")),
+    );
+    let written = people_with(&bodies, None, &[], &all);
+    let paths: Vec<&str> = written.iter().map(|w| w.path.as_str()).collect();
+    // The orcs' bodies, and no pieces of their own: they wear the person's.
+    for name in ["broad", "even", "curved"] {
+        assert!(paths.contains(&format!("bodies/orc-{name}").as_str()));
+        assert!(!paths.iter().any(|p| p.starts_with("pieces/orc")));
+    }
+    let offered = |path: &str| -> Vec<String> {
+        let w = written.iter().find(|w| w.path == path).unwrap();
+        w.meta["game"]["options"]
+            .as_array()
+            .unwrap()
+            .iter()
+            .map(|o| format!("{}={}", o["key"].as_str().unwrap(), o["value"].as_str().unwrap()))
+            .collect()
+    };
+    let orc = offered("bodies/orc-broad");
+    let person = offered("bodies/broad");
+    // The orcs' have what an orc wears, and the hair a look takes where it names none.
+    for o in ["trappings=muscle", "ears=pointed", "hair=short"] {
+        assert!(orc.contains(&o.to_string()), "orcs lack {o}");
+    }
+    // But not what no orc wears, even what players pick from.
+    for o in ["trappings=bones", "hair=long"] {
+        assert!(!orc.contains(&o.to_string()), "orcs have {o}");
+    }
+    // The person's have everything players pick from, but no orc's trappings.
+    assert!(person.contains(&"hair=long".to_string()));
+    assert!(!person.contains(&"trappings=muscle".to_string()));
+    // An orc's body says its people, for import to name its models by.
+    let meta = &written
+        .iter()
+        .find(|w| w.path == "bodies/orc-broad")
+        .unwrap()
+        .meta;
+    assert_eq!(
+        (meta["name"].as_str(), meta["people"].as_str()),
+        (Some("broad"), Some("orc"))
+    );
+    // And the person's pieces it wears, for import to put on it.
+    assert_eq!(meta["pieces"], json!(["chest-cloth", "chest-plate"]));
+    assert!(
+        written
+            .iter()
+            .find(|w| w.path == "bodies/broad")
+            .unwrap()
+            .meta
+            .get("pieces")
+            .is_none()
+    );
 }
