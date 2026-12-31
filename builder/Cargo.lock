@@ -326,7 +326,7 @@ checksum = "a2c754d6c33795a1c324727428e5a7dedb5b06195f9890bdbcba760d3e246563"
 [[package]]
 name = "wanderdelve-models"
 version = "0.1.0"
-source = "git+file:///Users/delve-cluster/src/nev/delve/left?rev=1565e632#1565e632dabedc210171016d9c3cdf311a0f945d"
+source = "git+https://github.com/wanderdelve/wander_delve?rev=8e28a643#8e28a6430f04556f6a93e73fe08fa24b4d2799ca"
 dependencies = [
  "anyhow",
  "glam",
