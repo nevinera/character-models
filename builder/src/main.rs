@@ -12,7 +12,9 @@ use character_models::people;
 fn main() -> anyhow::Result<()> {
     let args: Vec<PathBuf> = std::env::args_os().skip(1).map(PathBuf::from).collect();
     let [package, origins, out] = args.as_slice() else {
-        return Err(anyhow!("usage: make-people <stock-models folder> <origins folder> <out folder>"));
+        return Err(anyhow!(
+            "usage: make-people <stock-models folder> <origins folder> <out folder>"
+        ));
     };
     let bodies = bodies_in(package)?;
     let baked = baked_in(package)?;
