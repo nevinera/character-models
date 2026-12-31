@@ -15,7 +15,7 @@ use glam::Vec3;
 
 use super::super::look::Look;
 use super::troll::Troll;
-use super::{BODY, BODY_PART, Build, Colors, Joints, Shape, Skin, bone, chain, cone, one, shade};
+use super::{BODY, BODY_PART, Build, Colors, Joints, Shape, Skin, bone, chain, cone, one, shade, two};
 
 const X: Vec3 = Vec3::X;
 const UP: Vec3 = Vec3::Y;
@@ -493,10 +493,13 @@ impl Ember<'_> {
     fn hood(&self, b: &mut Build) {
         let (j, u, hc, h) = (self.t.j, self.t.u, self.t.hc, self.t.h);
         let head = bone("head");
-        let hood = Vec3::new(h * 0.68, h * 0.7, h * 0.66);
-        let at = hc - FWD * (h * 0.26) + UP * (h * 0.08);
-        b.egg(at, hood, X, UP, 0.12, SOOT, head, 14);
-        let (rx, ry) = (h * 0.5, h * 0.56);
+        let s3 = bone("spine_03");
+        // Close over the skull, a little lighter than the robe so its folds show.
+        let cloth = shade(SOOT, 1.5);
+        let hood = Vec3::new(h * 0.58, h * 0.62, h * 0.56);
+        let at = hc - FWD * (h * 0.2) + UP * (h * 0.06);
+        b.egg(at, hood, X, UP, 0.12, cloth, head, 14);
+        let (rx, ry) = (h * 0.47, h * 0.53);
         let z = hood.z * (1.0 - (rx / hood.x).powi(2)).max(0.0).sqrt();
         let c = at + FWD * z - UP * (h * 0.06);
         let rim: Vec<Vec3> = (0..=20)
@@ -505,16 +508,40 @@ impl Ember<'_> {
                 c + X * (a.cos() * rx) + UP * (a.sin() * ry)
             })
             .collect();
-        chain(b, &rim, h * 0.055, h * 0.055, EMBER, head);
-        let crown = at + UP * (hood.y * 0.55) - FWD * (hood.z * 0.45);
-        cone(
-            b,
+        chain(b, &rim, h * 0.05, h * 0.05, EMBER, head);
+        // The cloth falls from the back of the skull to the shoulders, so the hood
+        // runs into the cape instead of sitting on it like a ball.
+        let top = Vec3::new(0.0, j.neck.y - 0.08 * u, -self.t.chest[1] * 0.1);
+        let cape = (self.t.chest[0] * 1.0, self.t.chest[1] * 1.2);
+        let nape = at - FWD * (hood.z * 0.35) - UP * (hood.y * 0.1);
+        let fall = top - FWD * (cape.1 * 0.35) + UP * (0.04 * u);
+        b.tube(
+            nape,
+            fall,
+            X,
+            14,
+            &[0.0, 0.5, 1.0],
+            move |f| {
+                let w = hood.x * 0.9 + (cape.0 * 0.85 - hood.x * 0.9) * f;
+                let d = hood.z * 0.75 + (cape.1 * 0.8 - hood.z * 0.75) * f;
+                (w, d)
+            },
+            move |_| cloth,
+            move |f| two(head, s3, 1.0 - f),
+            false,
+        );
+        // Its point hangs limp down the back.
+        let crown = at + UP * (hood.y * 0.45) - FWD * (hood.z * 0.6);
+        b.tube(
             crown,
-            crown + UP * (h * 0.22) - FWD * (h * 0.32),
-            h * 0.3,
-            0.0,
-            SOOT,
-            head,
+            crown - FWD * (h * 0.22) - UP * (h * 0.75),
+            X,
+            8,
+            &[0.0, 0.5, 1.0],
+            move |f| (h * 0.2 * (1.0 - f * 0.85), h * 0.12 * (1.0 - f * 0.85)),
+            move |f| if f > 0.85 { EMBER } else { cloth },
+            move |f| two(head, s3, 1.0 - f),
+            true,
         );
         if !self.masked {
             // The face in the hood's shadow: a dark veil just inside the rim.
@@ -546,9 +573,6 @@ impl Ember<'_> {
             b.glowing = false;
         }
         // The hood's cape over the shoulders, its edge dyed like the hem.
-        let s3 = bone("spine_03");
-        let top = Vec3::new(0.0, j.neck.y - 0.08 * u, -self.t.chest[1] * 0.1);
-        let cape = (self.t.chest[0] * 1.0, self.t.chest[1] * 1.2);
         b.tube(
             top,
             top - UP * (0.42 * u),
