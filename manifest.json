@@ -669,6 +669,327 @@
       "type": "plate"
     },
     {
+      "name": "broad",
+      "kind": "body",
+      "model": "bodies/beastfolk-broad.glb",
+      "meta": "bodies/beastfolk-broad.json",
+      "people": "beastfolk",
+      "pieces": [
+        "chest-chain",
+        "chest-cloth",
+        "chest-leather",
+        "chest-plate",
+        "head-leather",
+        "head-plate",
+        "legs-leather",
+        "shoulders-leather",
+        "shoulders-plate"
+      ]
+    },
+    {
+      "name": "even",
+      "kind": "body",
+      "model": "bodies/beastfolk-even.glb",
+      "meta": "bodies/beastfolk-even.json",
+      "people": "beastfolk",
+      "pieces": [
+        "chest-chain",
+        "chest-cloth",
+        "chest-leather",
+        "chest-plate",
+        "head-leather",
+        "head-plate",
+        "legs-leather",
+        "shoulders-leather",
+        "shoulders-plate"
+      ]
+    },
+    {
+      "name": "curved",
+      "kind": "body",
+      "model": "bodies/beastfolk-curved.glb",
+      "meta": "bodies/beastfolk-curved.json",
+      "people": "beastfolk",
+      "pieces": [
+        "chest-chain",
+        "chest-cloth",
+        "chest-leather",
+        "chest-plate",
+        "head-leather",
+        "head-plate",
+        "legs-leather",
+        "shoulders-leather",
+        "shoulders-plate"
+      ]
+    },
+    {
+      "name": "broad",
+      "kind": "body",
+      "model": "bodies/cult-broad.glb",
+      "meta": "bodies/cult-broad.json",
+      "people": "cult",
+      "pieces": [
+        "chest-cloth",
+        "chest-plate",
+        "legs-cloth",
+        "legs-leather"
+      ]
+    },
+    {
+      "name": "even",
+      "kind": "body",
+      "model": "bodies/cult-even.glb",
+      "meta": "bodies/cult-even.json",
+      "people": "cult",
+      "pieces": [
+        "chest-cloth",
+        "chest-plate",
+        "legs-cloth",
+        "legs-leather"
+      ]
+    },
+    {
+      "name": "curved",
+      "kind": "body",
+      "model": "bodies/cult-curved.glb",
+      "meta": "bodies/cult-curved.json",
+      "people": "cult",
+      "pieces": [
+        "chest-cloth",
+        "chest-plate",
+        "legs-cloth",
+        "legs-leather"
+      ]
+    },
+    {
+      "name": "broad",
+      "kind": "body",
+      "model": "bodies/goblin-broad.glb",
+      "meta": "bodies/goblin-broad.json",
+      "people": "goblin",
+      "pieces": [
+        "chest-chain",
+        "chest-cloth",
+        "chest-leather",
+        "feet-cloth",
+        "feet-leather",
+        "hands-leather",
+        "head-cloth",
+        "head-leather",
+        "legs-leather"
+      ]
+    },
+    {
+      "name": "even",
+      "kind": "body",
+      "model": "bodies/goblin-even.glb",
+      "meta": "bodies/goblin-even.json",
+      "people": "goblin",
+      "pieces": [
+        "chest-chain",
+        "chest-cloth",
+        "chest-leather",
+        "feet-cloth",
+        "feet-leather",
+        "hands-leather",
+        "head-cloth",
+        "head-leather",
+        "legs-leather"
+      ]
+    },
+    {
+      "name": "curved",
+      "kind": "body",
+      "model": "bodies/goblin-curved.glb",
+      "meta": "bodies/goblin-curved.json",
+      "people": "goblin",
+      "pieces": [
+        "chest-chain",
+        "chest-cloth",
+        "chest-leather",
+        "feet-cloth",
+        "feet-leather",
+        "hands-leather",
+        "head-cloth",
+        "head-leather",
+        "legs-leather"
+      ]
+    },
+    {
+      "name": "broad",
+      "kind": "body",
+      "model": "bodies/ogre-broad.glb",
+      "meta": "bodies/ogre-broad.json",
+      "people": "ogre",
+      "pieces": []
+    },
+    {
+      "name": "even",
+      "kind": "body",
+      "model": "bodies/ogre-even.glb",
+      "meta": "bodies/ogre-even.json",
+      "people": "ogre",
+      "pieces": []
+    },
+    {
+      "name": "curved",
+      "kind": "body",
+      "model": "bodies/ogre-curved.glb",
+      "meta": "bodies/ogre-curved.json",
+      "people": "ogre",
+      "pieces": []
+    },
+    {
+      "name": "broad",
+      "kind": "body",
+      "model": "bodies/orc-broad.glb",
+      "meta": "bodies/orc-broad.json",
+      "people": "orc",
+      "pieces": [
+        "chest-chain",
+        "chest-cloth",
+        "chest-leather",
+        "chest-plate",
+        "head-leather",
+        "legs-leather",
+        "shoulders-leather",
+        "shoulders-plate"
+      ]
+    },
+    {
+      "name": "even",
+      "kind": "body",
+      "model": "bodies/orc-even.glb",
+      "meta": "bodies/orc-even.json",
+      "people": "orc",
+      "pieces": [
+        "chest-chain",
+        "chest-cloth",
+        "chest-leather",
+        "chest-plate",
+        "head-leather",
+        "legs-leather",
+        "shoulders-leather",
+        "shoulders-plate"
+      ]
+    },
+    {
+      "name": "curved",
+      "kind": "body",
+      "model": "bodies/orc-curved.glb",
+      "meta": "bodies/orc-curved.json",
+      "people": "orc",
+      "pieces": [
+        "chest-chain",
+        "chest-cloth",
+        "chest-leather",
+        "chest-plate",
+        "head-leather",
+        "legs-leather",
+        "shoulders-leather",
+        "shoulders-plate"
+      ]
+    },
+    {
+      "name": "broad",
+      "kind": "body",
+      "model": "bodies/troll-broad.glb",
+      "meta": "bodies/troll-broad.json",
+      "people": "troll",
+      "pieces": [
+        "chest-chain",
+        "chest-plate",
+        "legs-leather",
+        "shoulders-leather",
+        "shoulders-plate"
+      ]
+    },
+    {
+      "name": "even",
+      "kind": "body",
+      "model": "bodies/troll-even.glb",
+      "meta": "bodies/troll-even.json",
+      "people": "troll",
+      "pieces": [
+        "chest-chain",
+        "chest-plate",
+        "legs-leather",
+        "shoulders-leather",
+        "shoulders-plate"
+      ]
+    },
+    {
+      "name": "curved",
+      "kind": "body",
+      "model": "bodies/troll-curved.glb",
+      "meta": "bodies/troll-curved.json",
+      "people": "troll",
+      "pieces": [
+        "chest-chain",
+        "chest-plate",
+        "legs-leather",
+        "shoulders-leather",
+        "shoulders-plate"
+      ]
+    },
+    {
+      "name": "broad",
+      "kind": "body",
+      "model": "bodies/undead-broad.glb",
+      "meta": "bodies/undead-broad.json",
+      "people": "undead",
+      "pieces": [
+        "chest-chain",
+        "chest-cloth",
+        "chest-plate",
+        "feet-plate",
+        "hands-cloth",
+        "hands-plate",
+        "head-cloth",
+        "head-plate",
+        "legs-plate",
+        "shoulders-plate"
+      ]
+    },
+    {
+      "name": "even",
+      "kind": "body",
+      "model": "bodies/undead-even.glb",
+      "meta": "bodies/undead-even.json",
+      "people": "undead",
+      "pieces": [
+        "chest-chain",
+        "chest-cloth",
+        "chest-plate",
+        "feet-plate",
+        "hands-cloth",
+        "hands-plate",
+        "head-cloth",
+        "head-plate",
+        "legs-plate",
+        "shoulders-plate"
+      ]
+    },
+    {
+      "name": "curved",
+      "kind": "body",
+      "model": "bodies/undead-curved.glb",
+      "meta": "bodies/undead-curved.json",
+      "people": "undead",
+      "pieces": [
+        "chest-chain",
+        "chest-cloth",
+        "chest-plate",
+        "feet-plate",
+        "hands-cloth",
+        "hands-plate",
+        "head-cloth",
+        "head-plate",
+        "legs-plate",
+        "shoulders-plate"
+      ]
+    },
+    {
       "name": "sword",
       "kind": "weapon",
       "model": "weapons/sword.glb",

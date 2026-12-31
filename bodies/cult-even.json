@@ -1,0 +1,9369 @@
+{
+  "name": "even",
+  "family": "person",
+  "file": "cult-even.glb",
+  "license": "CC0-1.0",
+  "credits": [
+    {
+      "what": "shape and paint",
+      "by": "WanderDelve's character builder"
+    }
+  ],
+  "height": 1.8288000226020813,
+  "colorations": [
+    "plain"
+  ],
+  "game": {
+    "sliders": {
+      "build": 0.5,
+      "limbs": 0.5,
+      "shoulders": 0.5,
+      "waist": 0.5,
+      "hips": 0.5,
+      "jaw": 0.5,
+      "arms": 0.5,
+      "legs": 0.5,
+      "head": 0.5,
+      "faceLength": 0.5,
+      "chin": 0.0,
+      "eyeSize": 0.5,
+      "feet": 0.5,
+      "hornThickness": 0.5,
+      "snout": 0.5,
+      "brow": 0.5,
+      "bust": 0.0,
+      "rear": 0.3,
+      "muscle": 0.0,
+      "fat": 0.0,
+      "young": 0.0,
+      "height": 0.7
+    },
+    "shaderMarks": true,
+    "paints": [
+      {
+        "area": "skin",
+        "tone": 1.0
+      },
+      {
+        "area": "trousers",
+        "tone": 1.0
+      },
+      {
+        "area": "primary",
+        "tone": 1.0
+      },
+      {
+        "rgb": [
+          0.5,
+          0.33000001311302185,
+          0.1899999976158142
+        ]
+      },
+      {
+        "area": "skin",
+        "tone": 0.9200000166893005
+      },
+      {
+        "rgb": [
+          0.05000000074505806,
+          0.03999999910593033,
+          0.03999999910593033
+        ]
+      },
+      {
+        "area": "eyes",
+        "tone": 0.75
+      },
+      {
+        "rgb": [
+          0.9700000286102295,
+          0.9700000286102295,
+          0.949999988079071
+        ]
+      },
+      {
+        "area": "hair",
+        "tone": 1.0
+      },
+      {
+        "area": "otherEye",
+        "tone": 0.75
+      },
+      {
+        "rgb": [
+          0.2199999988079071,
+          0.12999999523162842,
+          0.07999999821186066
+        ]
+      },
+      {
+        "area": "skin",
+        "tone": 0.3499999940395355
+      },
+      {
+        "area": "skin",
+        "tone": 0.949999988079071
+      },
+      {
+        "area": "skin",
+        "tone": 0.30000001192092896
+      },
+      {
+        "area": "eyes",
+        "tint": [
+          1.4250000715255737,
+          1.4250000715255737,
+          1.4250000715255737
+        ]
+      },
+      {
+        "area": "skin",
+        "tone": 0.8799999952316284
+      },
+      {
+        "area": "otherEye",
+        "tint": [
+          1.4250000715255737,
+          1.4250000715255737,
+          1.4250000715255737
+        ]
+      },
+      {
+        "area": "armor:head:main",
+        "tone": 1.0
+      },
+      {
+        "area": "armor:head:trim",
+        "tone": 1.0
+      },
+      {
+        "area": "armor:head:main",
+        "tone": 0.8999999761581421
+      },
+      {
+        "area": "armor:shoulders:trim",
+        "tone": 1.0
+      },
+      {
+        "area": "armor:shoulders:main",
+        "tone": 1.0
+      },
+      {
+        "area": "armor:chest:main",
+        "tone": 1.0
+      },
+      {
+        "area": "armor:chest:trim",
+        "tone": 1.0
+      },
+      {
+        "area": "armor:hands:trim",
+        "tone": 1.0
+      },
+      {
+        "area": "armor:hands:main",
+        "tone": 1.0
+      },
+      {
+        "area": "armor:legs:trim",
+        "tone": 1.0
+      },
+      {
+        "area": "armor:feet:trim",
+        "tone": 1.0
+      },
+      {
+        "area": "armor:feet:main",
+        "tone": 1.0
+      },
+      {
+        "rgb": [
+          0.8600000143051147,
+          0.8199999928474426,
+          0.699999988079071
+        ]
+      },
+      {
+        "area": "skin",
+        "tone": 0.5
+      },
+      {
+        "rgb": [
+          0.009999999776482582,
+          0.009999999776482582,
+          0.014999999664723873
+        ]
+      },
+      {
+        "rgb": [
+          0.7799999713897705,
+          0.10000000149011612,
+          0.07999999821186066
+        ]
+      },
+      {
+        "rgb": [
+          0.41999998688697815,
+          0.05000000074505806,
+          0.05000000074505806
+        ]
+      },
+      {
+        "rgb": [
+          0.9300000071525574,
+          0.8999999761581421,
+          0.8600000143051147
+        ]
+      },
+      {
+        "rgb": [
+          0.019999999552965164,
+          0.019999999552965164,
+          0.019999999552965164
+        ]
+      },
+      {
+        "area": "skin",
+        "tone": 0.800000011920929
+      },
+      {
+        "area": "skin",
+        "tone": 0.8500000238418579
+      },
+      {
+        "rgb": [
+          0.05000000074505806,
+          0.029999999329447746,
+          0.03999999910593033
+        ]
+      },
+      {
+        "area": "skin",
+        "tone": 0.4000000059604645
+      },
+      {
+        "rgb": [
+          0.9200000166893005,
+          0.8999999761581421,
+          0.8600000143051147
+        ]
+      },
+      {
+        "rgb": [
+          0.12999999523162842,
+          0.10999999940395355,
+          0.10000000149011612
+        ]
+      },
+      {
+        "rgb": [
+          0.30000001192092896,
+          0.27000001072883606,
+          0.23000000417232513
+        ]
+      },
+      {
+        "rgb": [
+          0.27727010846138,
+          0.24954308569431305,
+          0.21257373690605164
+        ]
+      },
+      {
+        "rgb": [
+          0.2540622651576996,
+          0.22865603864192963,
+          0.19478106498718262
+        ]
+      },
+      {
+        "rgb": [
+          0.3049095869064331,
+          0.2744186520576477,
+          0.23376402258872986
+        ]
+      },
+      {
+        "rgb": [
+          0.23289082944393158,
+          0.2096017450094223,
+          0.1785496324300766
+        ]
+      },
+      {
+        "rgb": [
+          0.2892289161682129,
+          0.2603060007095337,
+          0.2217421531677246
+        ]
+      },
+      {
+        "rgb": [
+          0.23168118298053741,
+          0.2085130661725998,
+          0.1776222288608551
+        ]
+      },
+      {
+        "rgb": [
+          0.23382490873336792,
+          0.2104424089193344,
+          0.17926575243473053
+        ]
+      },
+      {
+        "rgb": [
+          0.22616159915924072,
+          0.2035454362630844,
+          0.17339055240154266
+        ]
+      },
+      {
+        "rgb": [
+          0.304140567779541,
+          0.2737264931201935,
+          0.2331744283437729
+        ]
+      },
+      {
+        "rgb": [
+          0.32328200340270996,
+          0.2909538149833679,
+          0.24784953892230988
+        ]
+      },
+      {
+        "rgb": [
+          0.2673172354698181,
+          0.24058552086353302,
+          0.2049432098865509
+        ]
+      },
+      {
+        "rgb": [
+          0.2673957645893097,
+          0.24065618216991425,
+          0.20500341057777405
+        ]
+      },
+      {
+        "rgb": [
+          0.3164325952529907,
+          0.2847893238067627,
+          0.24259831011295319
+        ]
+      },
+      {
+        "rgb": [
+          0.3028459846973419,
+          0.27256137132644653,
+          0.23218190670013428
+        ]
+      },
+      {
+        "rgb": [
+          0.3400000035762787,
+          0.2800000011920929,
+          0.20000000298023224
+        ]
+      },
+      {
+        "rgb": [
+          0.24000000953674316,
+          0.2160000056028366,
+          0.18400000035762787
+        ]
+      },
+      {
+        "rgb": [
+          0.26284390687942505,
+          0.23655951023101807,
+          0.20151366293430328
+        ]
+      },
+      {
+        "rgb": [
+          0.27472418546676636,
+          0.24725177884101868,
+          0.2106218785047531
+        ]
+      },
+      {
+        "rgb": [
+          0.3174387812614441,
+          0.2856948971748352,
+          0.2433697134256363
+        ]
+      },
+      {
+        "rgb": [
+          0.27540671825408936,
+          0.24786604940891266,
+          0.21114514768123627
+        ]
+      },
+      {
+        "rgb": [
+          0.28492218255996704,
+          0.2564299702644348,
+          0.21844033896923065
+        ]
+      },
+      {
+        "rgb": [
+          0.22812588512897491,
+          0.2053132951259613,
+          0.1748965084552765
+        ]
+      },
+      {
+        "rgb": [
+          0.318143755197525,
+          0.28632938861846924,
+          0.24391020834445953
+        ]
+      },
+      {
+        "rgb": [
+          0.2498629093170166,
+          0.22487661242485046,
+          0.19156156480312347
+        ]
+      },
+      {
+        "rgb": [
+          0.2593783736228943,
+          0.23344053328037262,
+          0.19885674118995667
+        ]
+      },
+      {
+        "rgb": [
+          0.30209290981292725,
+          0.27188363671302795,
+          0.23160456120967865
+        ]
+      },
+      {
+        "rgb": [
+          0.3287374973297119,
+          0.2958637475967407,
+          0.252032071352005
+        ]
+      },
+      {
+        "rgb": [
+          0.2719411849975586,
+          0.2447470724582672,
+          0.20848824083805084
+        ]
+      },
+      {
+        "rgb": [
+          0.2814566493034363,
+          0.2533109784126282,
+          0.21578343212604523
+        ]
+      },
+      {
+        "rgb": [
+          0.244913712143898,
+          0.22042234241962433,
+          0.1877671778202057
+        ]
+      },
+      {
+        "rgb": [
+          0.29311904311180115,
+          0.26380714774131775,
+          0.22472459077835083
+        ]
+      },
+      {
+        "rgb": [
+          0.2726461589336395,
+          0.24538153409957886,
+          0.2090287059545517
+        ]
+      },
+      {
+        "rgb": [
+          0.3199999928474426,
+          0.05000000074505806,
+          0.05000000074505806
+        ]
+      },
+      {
+        "area": "skin",
+        "tone": 0.6000000238418579
+      },
+      {
+        "area": "skin",
+        "tint": [
+          1.2999999523162842,
+          1.2999999523162842,
+          1.2999999523162842
+        ]
+      },
+      {
+        "rgb": [
+          0.699999988079071,
+          0.6600000262260437,
+          0.6000000238418579
+        ]
+      },
+      {
+        "rgb": [
+          0.15000000596046448,
+          0.13500000536441803,
+          0.11500000208616257
+        ]
+      },
+      {
+        "rgb": [
+          0.12821274995803833,
+          0.11539147794246674,
+          0.09829644113779068
+        ]
+      },
+      {
+        "rgb": [
+          0.14283280074596405,
+          0.1285495162010193,
+          0.10950514674186707
+        ]
+      },
+      {
+        "rgb": [
+          0.1464081108570099,
+          0.13176730275154114,
+          0.11224621534347534
+        ]
+      },
+      {
+        "rgb": [
+          0.1610281616449356,
+          0.1449253410100937,
+          0.12345492094755173
+        ]
+      },
+      {
+        "rgb": [
+          0.07000000029802322,
+          0.05999999865889549,
+          0.05999999865889549
+        ]
+      },
+      {
+        "rgb": [
+          0.12374182045459747,
+          0.11136764287948608,
+          0.0948687270283699
+        ]
+      },
+      {
+        "rgb": [
+          0.14979755878448486,
+          0.13481779396533966,
+          0.11484479159116745
+        ]
+      },
+      {
+        "rgb": [
+          0.13137388229370117,
+          0.1182364970445633,
+          0.10071998089551926
+        ]
+      },
+      {
+        "rgb": [
+          0.1511874794960022,
+          0.13606873154640198,
+          0.11591039597988129
+        ]
+      },
+      {
+        "rgb": [
+          0.6000000238418579,
+          0.6200000047683716,
+          0.6600000262260437
+        ]
+      },
+      {
+        "rgb": [
+          0.6200000047683716,
+          0.5799999833106995,
+          0.6399999856948853
+        ]
+      },
+      {
+        "rgb": [
+          0.2199999988079071,
+          0.1599999964237213,
+          0.12999999523162842
+        ]
+      },
+      {
+        "rgb": [
+          0.18000000715255737,
+          0.05999999865889549,
+          0.11999999731779099
+        ]
+      },
+      {
+        "rgb": [
+          0.20000000298023224,
+          0.15000000596046448,
+          0.11999999731779099
+        ]
+      },
+      {
+        "rgb": [
+          0.4000000059604645,
+          0.3799999952316284,
+          0.33000001311302185
+        ]
+      },
+      {
+        "rgb": [
+          0.6000000238418579,
+          0.30000001192092896,
+          0.3499999940395355
+        ]
+      },
+      {
+        "rgb": [
+          0.009999999776482582,
+          0.009999999776482582,
+          0.019999999552965164
+        ]
+      },
+      {
+        "area": "skin",
+        "tone": 0.550000011920929
+      },
+      {
+        "rgb": [
+          0.10000000149011612,
+          0.019999999552965164,
+          0.05000000074505806
+        ]
+      },
+      {
+        "rgb": [
+          0.6600000262260437,
+          0.36000001430511475,
+          0.41999998688697815
+        ]
+      },
+      {
+        "rgb": [
+          0.5610000491142273,
+          0.3060000240802765,
+          0.3569999933242798
+        ]
+      },
+      {
+        "rgb": [
+          0.8399999737739563,
+          0.800000011920929,
+          0.699999988079071
+        ]
+      },
+      {
+        "rgb": [
+          0.10000000149011612,
+          0.07999999821186066,
+          0.07999999821186066
+        ]
+      },
+      {
+        "rgb": [
+          0.09000000357627869,
+          0.07999999821186066,
+          0.07999999821186066
+        ]
+      },
+      {
+        "rgb": [
+          0.41999998688697815,
+          0.05999999865889549,
+          0.029999999329447746
+        ]
+      },
+      {
+        "rgb": [
+          0.8500000238418579,
+          0.35999998450279236,
+          0.059999994933605194
+        ]
+      },
+      {
+        "rgb": [
+          0.8500000238418579,
+          0.36000001430511475,
+          0.05999999865889549
+        ]
+      },
+      {
+        "rgb": [
+          0.7200000286102295,
+          0.5400000214576721,
+          0.2199999988079071
+        ]
+      },
+      {
+        "area": "skin",
+        "tone": 0.44999998807907104
+      },
+      {
+        "rgb": [
+          0.5,
+          0.47999998927116394,
+          0.46000000834465027
+        ]
+      },
+      {
+        "rgb": [
+          0.05999999865889549,
+          0.05000000074505806,
+          0.05000000074505806
+        ]
+      },
+      {
+        "rgb": [
+          1.0,
+          0.550000011920929,
+          0.11999999731779099
+        ]
+      },
+      {
+        "rgb": [
+          0.13500000536441803,
+          0.11999999731779099,
+          0.11999999731779099
+        ]
+      },
+      {
+        "rgb": [
+          0.029999999329447746,
+          0.019999999552965164,
+          0.019999999552965164
+        ]
+      },
+      {
+        "rgb": [
+          0.25999999046325684,
+          0.1599999964237213,
+          0.09000000357627869
+        ]
+      },
+      {
+        "rgb": [
+          0.17000000178813934,
+          0.1599999964237213,
+          0.1599999964237213
+        ]
+      },
+      {
+        "area": "armor:chest:main",
+        "tone": 0.6200000047683716
+      },
+      {
+        "area": "armor:chest:main",
+        "tone": 0.8543869256973267
+      },
+      {
+        "area": "armor:chest:main",
+        "tone": 0.7299725413322449
+      },
+      {
+        "area": "armor:chest:main",
+        "tone": 0.8942893147468567
+      },
+      {
+        "area": "armor:chest:main",
+        "tone": 0.7829442024230957
+      },
+      {
+        "area": "armor:chest:main",
+        "tone": 0.8556382060050964
+      },
+      {
+        "area": "armor:chest:main",
+        "tone": 0.715850293636322
+      },
+      {
+        "area": "armor:chest:main",
+        "tone": 0.8351072072982788
+      },
+      {
+        "area": "armor:chest:main",
+        "tone": 0.9332379698753357
+      },
+      {
+        "area": "armor:chest:main",
+        "tone": 0.7931296229362488
+      },
+      {
+        "area": "armor:chest:main",
+        "tone": 0.783623218536377
+      },
+      {
+        "area": "armor:chest:main",
+        "tone": 0.8380368947982788
+      },
+      {
+        "area": "armor:chest:main",
+        "tone": 0.8627374768257141
+      },
+      {
+        "rgb": [
+          0.3400000035762787,
+          0.28999999165534973,
+          0.2199999988079071
+        ]
+      },
+      {
+        "area": "armor:chest:main",
+        "tone": 0.9937499761581421
+      },
+      {
+        "area": "armor:chest:main",
+        "tone": 0.9437500238418579
+      },
+      {
+        "area": "armor:chest:main",
+        "tone": 0.84375
+      },
+      {
+        "area": "armor:chest:main",
+        "tone": 0.6937500238418579
+      },
+      {
+        "area": "armor:chest:main",
+        "tone": 0.5627209544181824
+      },
+      {
+        "area": "armor:chest:main",
+        "tone": 0.5979405045509338
+      },
+      {
+        "area": "armor:chest:main",
+        "tone": 0.6511334180831909
+      },
+      {
+        "area": "armor:chest:main",
+        "tone": 0.5739684104919434
+      },
+      {
+        "area": "armor:chest:main",
+        "tone": 0.6161831021308899
+      },
+      {
+        "area": "armor:chest:main",
+        "tone": 0.5100759863853455
+      },
+      {
+        "area": "armor:chest:main",
+        "tone": 0.5373358130455017
+      },
+      {
+        "area": "armor:chest:main",
+        "tone": 0.4697839319705963
+      },
+      {
+        "area": "armor:chest:main",
+        "tone": 0.4985690116882324
+      },
+      {
+        "area": "armor:chest:main",
+        "tone": 0.5029526352882385
+      },
+      {
+        "area": "armor:chest:main",
+        "tone": 0.5869814157485962
+      },
+      {
+        "area": "armor:chest:main",
+        "tone": 0.4680022895336151
+      },
+      {
+        "area": "armor:chest:main",
+        "tone": 0.5520311594009399
+      },
+      {
+        "area": "armor:chest:main",
+        "tone": 0.5935184359550476
+      },
+      {
+        "area": "armor:chest:main",
+        "tone": 0.5362206697463989
+      },
+      {
+        "area": "armor:chest:main",
+        "tone": 0.6550588011741638
+      },
+      {
+        "area": "armor:chest:main",
+        "tone": 0.6023048162460327
+      },
+      {
+        "area": "armor:chest:main",
+        "tone": 0.4763305187225342
+      },
+      {
+        "rgb": [
+          0.15000000596046448,
+          0.12999999523162842,
+          0.11999999731779099
+        ]
+      },
+      {
+        "rgb": [
+          0.2800000011920929,
+          0.20000000298023224,
+          0.17000000178813934
+        ]
+      },
+      {
+        "rgb": [
+          0.09785714000463486,
+          0.07952380925416946,
+          0.07880952209234238
+        ]
+      },
+      {
+        "rgb": [
+          0.17642855644226074,
+          0.07476190477609634,
+          0.06690476834774017
+        ]
+      },
+      {
+        "rgb": [
+          0.2549999952316284,
+          0.07000000029802322,
+          0.05499999597668648
+        ]
+      },
+      {
+        "rgb": [
+          0.33357149362564087,
+          0.0652380883693695,
+          0.04309523105621338
+        ]
+      },
+      {
+        "rgb": [
+          0.412142813205719,
+          0.060476191341876984,
+          0.031190481036901474
+        ]
+      },
+      {
+        "rgb": [
+          0.5812499523162842,
+          0.17249998450279236,
+          0.04124999791383743
+        ]
+      },
+      {
+        "rgb": [
+          0.7604167461395264,
+          0.29750004410743713,
+          0.05375000089406967
+        ]
+      },
+      {
+        "rgb": [
+          0.6887500286102295,
+          0.2475000023841858,
+          0.04874999821186066
+        ]
+      },
+      {
+        "rgb": [
+          0.5275000333786011,
+          0.13500002026557922,
+          0.03750000149011612
+        ]
+      }
+    ],
+    "wears": [
+      {
+        "style": "tattered",
+        "seed": 15855,
+        "jitter": 0.005,
+        "holes": 0.08,
+        "spikes": 0.0,
+        "only": null
+      },
+      {
+        "style": "savage",
+        "seed": 15855,
+        "jitter": 0.015,
+        "holes": 0.0,
+        "spikes": 0.0,
+        "only": null
+      },
+      {
+        "style": "tattered",
+        "seed": 23774,
+        "jitter": 0.005,
+        "holes": 0.08,
+        "spikes": 0.0,
+        "only": null
+      },
+      {
+        "style": "savage",
+        "seed": 23774,
+        "jitter": 0.015,
+        "holes": 0.0,
+        "spikes": 0.0,
+        "only": null
+      },
+      {
+        "style": "tattered",
+        "seed": 31693,
+        "jitter": 0.005,
+        "holes": 0.08,
+        "spikes": 0.0,
+        "only": null
+      },
+      {
+        "style": "savage",
+        "seed": 31693,
+        "jitter": 0.015,
+        "holes": 0.0,
+        "spikes": 0.0,
+        "only": null
+      },
+      {
+        "style": "tattered",
+        "seed": 39612,
+        "jitter": 0.005,
+        "holes": 0.08,
+        "spikes": 0.0,
+        "only": null
+      },
+      {
+        "style": "savage",
+        "seed": 39612,
+        "jitter": 0.015,
+        "holes": 0.0,
+        "spikes": 0.0,
+        "only": null
+      },
+      {
+        "style": "tattered",
+        "seed": 47531,
+        "jitter": 0.005,
+        "holes": 0.08,
+        "spikes": 0.0,
+        "only": null
+      },
+      {
+        "style": "savage",
+        "seed": 47531,
+        "jitter": 0.015,
+        "holes": 0.0,
+        "spikes": 0.0,
+        "only": null
+      },
+      {
+        "style": "tattered",
+        "seed": 55450,
+        "jitter": 0.005,
+        "holes": 0.08,
+        "spikes": 0.0,
+        "only": null
+      },
+      {
+        "style": "savage",
+        "seed": 55450,
+        "jitter": 0.015,
+        "holes": 0.0,
+        "spikes": 0.0,
+        "only": null
+      }
+    ],
+    "options": [
+      {
+        "key": "hair",
+        "value": "short",
+        "parts": [
+          "hair|hair=short"
+        ],
+        "hides": []
+      },
+      {
+        "key": "expression",
+        "value": "frown",
+        "parts": [
+          "mouth|expression=frown"
+        ],
+        "hides": [
+          "mouth"
+        ]
+      },
+      {
+        "key": "eyeStyle",
+        "value": "glare",
+        "parts": [
+          "eyes|eyeStyle=glare"
+        ],
+        "hides": [
+          "eyes"
+        ]
+      },
+      {
+        "key": "hands",
+        "value": "bare",
+        "parts": [
+          "hands|hands=bare"
+        ],
+        "hides": [
+          "hands"
+        ]
+      },
+      {
+        "key": "trappings",
+        "value": "void-eye",
+        "parts": [
+          "eyes|trappings=void-eye"
+        ],
+        "hides": [
+          "eyes"
+        ]
+      },
+      {
+        "key": "trappings",
+        "value": "lidless",
+        "parts": [
+          "eyes|trappings=lidless"
+        ],
+        "hides": [
+          "eyes"
+        ]
+      },
+      {
+        "key": "trappings",
+        "value": "no-ears",
+        "parts": [
+          "ears|trappings=no-ears"
+        ],
+        "hides": [
+          "ears"
+        ]
+      },
+      {
+        "key": "trappings",
+        "value": "one-ear",
+        "parts": [
+          "ears|trappings=one-ear"
+        ],
+        "hides": [
+          "ears"
+        ]
+      },
+      {
+        "key": "trappings",
+        "value": "no-nose",
+        "parts": [
+          "nose|trappings=no-nose"
+        ],
+        "hides": [
+          "nose"
+        ]
+      },
+      {
+        "key": "trappings",
+        "value": "face-eyes",
+        "parts": [
+          "face-eyes|trappings=face-eyes"
+        ],
+        "hides": []
+      },
+      {
+        "key": "trappings",
+        "value": "carved-eye",
+        "parts": [
+          "carved-eye|trappings=carved-eye"
+        ],
+        "hides": []
+      },
+      {
+        "key": "trappings",
+        "value": "habit",
+        "parts": [
+          "chest|trappings=habit",
+          "feet|trappings=habit",
+          "habit|trappings=habit",
+          "legs|trappings=habit"
+        ],
+        "hides": [
+          "chest",
+          "feet",
+          "legs"
+        ]
+      },
+      {
+        "key": "trappings",
+        "value": "cowl",
+        "parts": [
+          "cowl|trappings=cowl"
+        ],
+        "hides": []
+      },
+      {
+        "key": "trappings",
+        "value": "tall-hood",
+        "parts": [
+          "tall-hood|trappings=tall-hood"
+        ],
+        "hides": []
+      },
+      {
+        "key": "trappings",
+        "value": "sewn-eyes",
+        "parts": [
+          "eyes|trappings=sewn-eyes"
+        ],
+        "hides": [
+          "eyes"
+        ]
+      },
+      {
+        "key": "trappings",
+        "value": "brow-eye",
+        "parts": [
+          "brow-eye|trappings=brow-eye"
+        ],
+        "hides": []
+      },
+      {
+        "key": "trappings",
+        "value": "sewn-mouth",
+        "parts": [
+          "mouth|trappings=sewn-mouth"
+        ],
+        "hides": [
+          "mouth"
+        ]
+      },
+      {
+        "key": "trappings",
+        "value": "cut-scars",
+        "parts": [
+          "cut-scars|trappings=cut-scars"
+        ],
+        "hides": []
+      },
+      {
+        "key": "trappings",
+        "value": "eye-sigil",
+        "parts": [
+          "eye-sigil|trappings=eye-sigil"
+        ],
+        "hides": []
+      },
+      {
+        "key": "trappings",
+        "value": "bandage",
+        "parts": [
+          "bandage|trappings=bandage"
+        ],
+        "hides": []
+      },
+      {
+        "key": "trappings",
+        "value": "stained-hands",
+        "parts": [
+          "stained-hands|trappings=stained-hands"
+        ],
+        "hides": []
+      },
+      {
+        "key": "trappings",
+        "value": "stole",
+        "parts": [
+          "stole|trappings=stole"
+        ],
+        "hides": []
+      },
+      {
+        "key": "trappings",
+        "value": "finger-chain",
+        "parts": [
+          "finger-chain|trappings=finger-chain"
+        ],
+        "hides": []
+      },
+      {
+        "key": "trappings",
+        "value": "cutter-apron",
+        "parts": [
+          "cutter-apron|trappings=cutter-apron"
+        ],
+        "hides": []
+      },
+      {
+        "key": "trappings",
+        "value": "jars",
+        "parts": [
+          "jars|trappings=jars"
+        ],
+        "hides": []
+      },
+      {
+        "key": "trappings",
+        "value": "reliquary",
+        "parts": [
+          "reliquary|trappings=reliquary"
+        ],
+        "hides": []
+      },
+      {
+        "key": "trappings",
+        "value": "void-orb",
+        "parts": [
+          "void-orb|trappings=void-orb"
+        ],
+        "hides": []
+      },
+      {
+        "key": "trappings",
+        "value": "palm-eye",
+        "parts": [
+          "palm-eye|trappings=palm-eye"
+        ],
+        "hides": []
+      },
+      {
+        "key": "trappings",
+        "value": "palm-mouth",
+        "parts": [
+          "palm-mouth|trappings=palm-mouth"
+        ],
+        "hides": []
+      },
+      {
+        "key": "trappings",
+        "value": "finger-hand",
+        "parts": [
+          "finger-hand|trappings=finger-hand"
+        ],
+        "hides": []
+      },
+      {
+        "key": "trappings",
+        "value": "tongue-arm",
+        "parts": [
+          "tongue-arm|trappings=tongue-arm"
+        ],
+        "hides": [],
+        "cuts": [
+          "upperarm_l"
+        ]
+      },
+      {
+        "key": "trappings",
+        "value": "wrong-arm",
+        "parts": [
+          "wrong-arm|trappings=wrong-arm"
+        ],
+        "hides": [],
+        "cuts": [
+          "upperarm_l"
+        ]
+      },
+      {
+        "key": "trappings",
+        "value": "stilt-leg",
+        "parts": [
+          "stilt-leg|trappings=stilt-leg"
+        ],
+        "hides": [],
+        "cuts": [
+          "thigh_r"
+        ]
+      },
+      {
+        "key": "trappings",
+        "value": "eye-staff",
+        "parts": [
+          "eye-staff|trappings=eye-staff"
+        ],
+        "hides": []
+      },
+      {
+        "key": "trappings",
+        "value": "scourge",
+        "parts": [
+          "scourge|trappings=scourge"
+        ],
+        "hides": []
+      },
+      {
+        "key": "trappings",
+        "value": "bone-saw",
+        "parts": [
+          "bone-saw|trappings=bone-saw"
+        ],
+        "hides": []
+      },
+      {
+        "key": "trappings",
+        "value": "ritual-knife",
+        "parts": [
+          "ritual-knife|trappings=ritual-knife"
+        ],
+        "hides": []
+      },
+      {
+        "key": "trappings",
+        "value": "flame-robe",
+        "parts": [
+          "chest|trappings=flame-robe",
+          "feet|trappings=flame-robe",
+          "flame-robe|trappings=flame-robe",
+          "legs|trappings=flame-robe"
+        ],
+        "hides": [
+          "chest",
+          "feet",
+          "legs"
+        ]
+      },
+      {
+        "key": "trappings",
+        "value": "ember-sash",
+        "parts": [
+          "ember-sash|trappings=ember-sash"
+        ],
+        "hides": []
+      },
+      {
+        "key": "trappings",
+        "value": "brass-bracers",
+        "parts": [
+          "brass-bracers|trappings=brass-bracers"
+        ],
+        "hides": []
+      },
+      {
+        "key": "trappings",
+        "value": "flame-sigil",
+        "parts": [
+          "flame-sigil|trappings=flame-sigil"
+        ],
+        "hides": []
+      },
+      {
+        "key": "trappings",
+        "value": "sigil-brand",
+        "parts": [
+          "sigil-brand|trappings=sigil-brand"
+        ],
+        "hides": []
+      },
+      {
+        "key": "trappings",
+        "value": "ash-smear",
+        "parts": [
+          "ash-smear|trappings=ash-smear"
+        ],
+        "hides": []
+      },
+      {
+        "key": "trappings",
+        "value": "smouldering-hands",
+        "parts": [
+          "smouldering-hands|trappings=smouldering-hands"
+        ],
+        "hides": []
+      },
+      {
+        "key": "trappings",
+        "value": "flame-mask",
+        "parts": [
+          "flame-mask|trappings=flame-mask"
+        ],
+        "hides": []
+      },
+      {
+        "key": "trappings",
+        "value": "ember-hood",
+        "parts": [
+          "ember-hood|trappings=ember-hood"
+        ],
+        "hides": []
+      },
+      {
+        "key": "trappings",
+        "value": "flame-headdress",
+        "parts": [
+          "flame-headdress|trappings=flame-headdress"
+        ],
+        "hides": []
+      },
+      {
+        "key": "trappings",
+        "value": "burning-brand",
+        "parts": [
+          "burning-brand|trappings=burning-brand"
+        ],
+        "hides": []
+      },
+      {
+        "key": "trappings",
+        "value": "flame-sickle",
+        "parts": [
+          "flame-sickle|trappings=flame-sickle"
+        ],
+        "hides": []
+      },
+      {
+        "key": "trappings",
+        "value": "censer-flail",
+        "parts": [
+          "censer-flail|trappings=censer-flail"
+        ],
+        "hides": []
+      },
+      {
+        "key": "trappings",
+        "value": "brazier-staff",
+        "parts": [
+          "brazier-staff|trappings=brazier-staff"
+        ],
+        "hides": []
+      },
+      {
+        "key": "trappings",
+        "value": "bare",
+        "parts": [
+          "chest|trappings=bare"
+        ],
+        "hides": [
+          "chest"
+        ]
+      },
+      {
+        "key": "trappings+trappings",
+        "value": "ember-hood+flame-mask",
+        "parts": [
+          "ember-hood|trappings+trappings=ember-hood+flame-mask"
+        ],
+        "hides": [
+          "ember-hood"
+        ]
+      },
+      {
+        "key": "armor:chest+trappings",
+        "value": "cloth+habit",
+        "parts": [
+          "armor:chest|armor:chest+trappings=cloth+habit"
+        ],
+        "hides": [
+          "armor:chest",
+          "chest"
+        ]
+      },
+      {
+        "key": "armor:chest+trappings",
+        "value": "cloth+stilt-leg",
+        "parts": [],
+        "hides": [],
+        "keeps": [
+          "armor:chest"
+        ],
+        "cuts": [
+          "thigh_r"
+        ]
+      },
+      {
+        "key": "trappings+trappings",
+        "value": "bare+habit",
+        "parts": [
+          "chest|trappings+trappings=bare+habit",
+          "habit|trappings+trappings=bare+habit"
+        ],
+        "hides": [
+          "chest",
+          "habit"
+        ]
+      },
+      {
+        "key": "trappings+trappings",
+        "value": "bare+cut-scars",
+        "parts": [
+          "cut-scars|trappings+trappings=bare+cut-scars"
+        ],
+        "hides": [
+          "cut-scars"
+        ]
+      },
+      {
+        "key": "eyeStyle+trappings",
+        "value": "glare+void-eye",
+        "parts": [
+          "eyes|eyeStyle+trappings=glare+void-eye"
+        ],
+        "hides": [
+          "eyes"
+        ]
+      },
+      {
+        "key": "armor:chest+trappings",
+        "value": "cloth+flame-robe",
+        "parts": [
+          "armor:chest|armor:chest+trappings=cloth+flame-robe"
+        ],
+        "hides": [
+          "armor:chest",
+          "chest"
+        ]
+      },
+      {
+        "key": "trappings+trappings",
+        "value": "bare+sigil-brand",
+        "parts": [
+          "sigil-brand|trappings+trappings=bare+sigil-brand"
+        ],
+        "hides": [
+          "sigil-brand"
+        ]
+      }
+    ],
+    "joints": {
+      "build_lo": [
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ]
+      ],
+      "build_hi": [
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ]
+      ],
+      "limbs_lo": [
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ]
+      ],
+      "limbs_hi": [
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ]
+      ],
+      "shoulders_lo": [
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          -0.02261577100094314,
+          0.0
+        ],
+        [
+          -0.035756175483108166,
+          -0.02261577100094314,
+          0.0
+        ],
+        [
+          -0.035756175483108166,
+          -0.02261577100094314,
+          0.0
+        ],
+        [
+          -0.035756175483108166,
+          -0.02261577100094314,
+          0.0
+        ],
+        [
+          0.0,
+          -0.02261577100094314,
+          0.0
+        ],
+        [
+          0.035756175483108166,
+          -0.02261577100094314,
+          0.0
+        ],
+        [
+          0.035756175483108166,
+          -0.02261577100094314,
+          0.0
+        ],
+        [
+          0.035756175483108166,
+          -0.02261577100094314,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ]
+      ],
+      "shoulders_hi": [
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.02261584367092695,
+          0.0
+        ],
+        [
+          0.03575619365060412,
+          0.02261584367092695,
+          0.0
+        ],
+        [
+          0.03575619365060412,
+          0.022615916340910758,
+          0.0
+        ],
+        [
+          0.03575619365060412,
+          0.022615916340910758,
+          0.0
+        ],
+        [
+          0.0,
+          0.02261584367092695,
+          0.0
+        ],
+        [
+          -0.03575619365060412,
+          0.02261584367092695,
+          0.0
+        ],
+        [
+          -0.03575619365060412,
+          0.022615916340910758,
+          0.0
+        ],
+        [
+          -0.03575619365060412,
+          0.022615916340910758,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ]
+      ],
+      "waist_lo": [
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ]
+      ],
+      "waist_hi": [
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ]
+      ],
+      "hips_lo": [
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.00975020439754104,
+          0.0
+        ],
+        [
+          0.0,
+          0.00975020439754104,
+          0.0
+        ],
+        [
+          0.0,
+          0.009750277067524848,
+          0.0
+        ],
+        [
+          0.0,
+          0.00975020439754104,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.00975020439754104,
+          0.0
+        ],
+        [
+          0.0,
+          0.00975020439754104,
+          0.0
+        ],
+        [
+          0.0,
+          0.009750277067524848,
+          0.0
+        ],
+        [
+          0.0,
+          0.009750277067524848,
+          0.0
+        ],
+        [
+          0.0,
+          0.00975020439754104,
+          0.0
+        ],
+        [
+          0.0,
+          0.00975020439754104,
+          0.0
+        ],
+        [
+          0.0,
+          0.009750277067524848,
+          0.0
+        ],
+        [
+          0.0,
+          0.009750277067524848,
+          0.0
+        ],
+        [
+          -0.014661932268150935,
+          0.0,
+          0.0
+        ],
+        [
+          -0.014661932268150935,
+          0.0,
+          0.0
+        ],
+        [
+          -0.014661932268150935,
+          0.0,
+          0.0
+        ],
+        [
+          -0.014661932268150935,
+          0.0,
+          0.0
+        ],
+        [
+          0.014661932268150935,
+          0.0,
+          0.0
+        ],
+        [
+          0.014661932268150935,
+          0.0,
+          0.0
+        ],
+        [
+          0.014661932268150935,
+          0.0,
+          0.0
+        ],
+        [
+          0.014661932268150935,
+          0.0,
+          0.0
+        ]
+      ],
+      "hips_hi": [
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          -0.011700158073068678,
+          0.0
+        ],
+        [
+          0.0,
+          -0.011700158073068678,
+          0.0
+        ],
+        [
+          0.0,
+          -0.011700158073068678,
+          0.0
+        ],
+        [
+          0.0,
+          -0.011700158073068678,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          -0.011700158073068678,
+          0.0
+        ],
+        [
+          0.0,
+          -0.011700158073068678,
+          0.0
+        ],
+        [
+          0.0,
+          -0.011700158073068678,
+          0.0
+        ],
+        [
+          0.0,
+          -0.011700158073068678,
+          0.0
+        ],
+        [
+          0.0,
+          -0.011700158073068678,
+          0.0
+        ],
+        [
+          0.0,
+          -0.011700158073068678,
+          0.0
+        ],
+        [
+          0.0,
+          -0.011700158073068678,
+          0.0
+        ],
+        [
+          0.0,
+          -0.011700158073068678,
+          0.0
+        ],
+        [
+          0.01759431145478274,
+          0.0,
+          0.0
+        ],
+        [
+          0.01759431145478274,
+          0.0,
+          0.0
+        ],
+        [
+          0.01759431145478274,
+          0.0,
+          0.0
+        ],
+        [
+          0.01759431145478274,
+          0.0,
+          0.0
+        ],
+        [
+          -0.01759431145478274,
+          0.0,
+          0.0
+        ],
+        [
+          -0.01759431145478274,
+          0.0,
+          0.0
+        ],
+        [
+          -0.01759431145478274,
+          0.0,
+          0.0
+        ],
+        [
+          -0.01759431145478274,
+          0.0,
+          0.0
+        ]
+      ],
+      "jaw_lo": [
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ]
+      ],
+      "jaw_hi": [
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ]
+      ],
+      "arms_lo": [
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          -0.0020308717024981604,
+          0.028458001679226186,
+          0.0005450447492608146
+        ],
+        [
+          -0.0031162524131627123,
+          0.05362252702227721,
+          -0.0008187187728143086
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0020308717024981604,
+          0.028458001679226186,
+          0.0005450447492608146
+        ],
+        [
+          0.0031162524131627123,
+          0.05362252702227721,
+          -0.0008187187728143086
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ]
+      ],
+      "arms_hi": [
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0020308898699941125,
+          -0.028458001679226186,
+          -0.0005450441815265661
+        ],
+        [
+          0.0031162887481546164,
+          -0.05362252702227721,
+          0.0008187204760170541
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          -0.0020308898699941125,
+          -0.028458001679226186,
+          -0.0005450441815265661
+        ],
+        [
+          -0.0031162887481546164,
+          -0.05362252702227721,
+          0.0008187204760170541
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ]
+      ],
+      "legs_lo": [
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          -0.11565587797052501,
+          0.0
+        ],
+        [
+          0.0,
+          -0.11565587797052501,
+          0.0
+        ],
+        [
+          0.0,
+          -0.11565587797052501,
+          0.0
+        ],
+        [
+          0.0,
+          -0.11565587797052501,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          -0.11565587797052501,
+          0.0
+        ],
+        [
+          0.0,
+          -0.11565587797052501,
+          0.0
+        ],
+        [
+          0.0,
+          -0.11565587797052501,
+          0.0
+        ],
+        [
+          0.0,
+          -0.11565587797052501,
+          0.0
+        ],
+        [
+          0.0,
+          -0.11565587797052501,
+          0.0
+        ],
+        [
+          0.0,
+          -0.11565587797052501,
+          0.0
+        ],
+        [
+          0.0,
+          -0.11565587797052501,
+          0.0
+        ],
+        [
+          0.0,
+          -0.11565587797052501,
+          0.0
+        ],
+        [
+          0.0,
+          -0.11565587797052501,
+          0.0
+        ],
+        [
+          0.0,
+          -0.05473786593376673,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          -0.11565587797052501,
+          0.0
+        ],
+        [
+          0.0,
+          -0.05473786593376673,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ]
+      ],
+      "legs_hi": [
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.1156557326305574,
+          0.0
+        ],
+        [
+          0.0,
+          0.1156557326305574,
+          0.0
+        ],
+        [
+          0.0,
+          0.1156557326305574,
+          0.0
+        ],
+        [
+          0.0,
+          0.1156557326305574,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.1156558053005412,
+          0.0
+        ],
+        [
+          0.0,
+          0.1156558053005412,
+          0.0
+        ],
+        [
+          0.0,
+          0.11565587797052501,
+          0.0
+        ],
+        [
+          0.0,
+          0.11565587797052501,
+          0.0
+        ],
+        [
+          0.0,
+          0.1156558053005412,
+          0.0
+        ],
+        [
+          0.0,
+          0.1156558053005412,
+          0.0
+        ],
+        [
+          0.0,
+          0.11565587797052501,
+          0.0
+        ],
+        [
+          0.0,
+          0.11565587797052501,
+          0.0
+        ],
+        [
+          0.0,
+          0.1156557326305574,
+          0.0
+        ],
+        [
+          0.0,
+          0.05473786593376673,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.1156557326305574,
+          0.0
+        ],
+        [
+          0.0,
+          0.05473786593376673,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ]
+      ],
+      "head_lo": [
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.05650992348893169,
+          0.0
+        ],
+        [
+          0.0,
+          0.05650992348893169,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ]
+      ],
+      "head_hi": [
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          -0.05650992348893169,
+          0.0
+        ],
+        [
+          0.0,
+          -0.05650992348893169,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ]
+      ],
+      "faceLength_lo": [
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ]
+      ],
+      "faceLength_hi": [
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ]
+      ],
+      "chin_lo": [
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ]
+      ],
+      "chin_hi": [
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ]
+      ],
+      "eyeSize_lo": [
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ]
+      ],
+      "eyeSize_hi": [
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ]
+      ],
+      "feet_lo": [
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          -0.01357410802928083
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          -0.01357410802928083
+        ]
+      ],
+      "feet_hi": [
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.013574098945532853
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.013574098945532853
+        ]
+      ],
+      "hornThickness_lo": [
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ]
+      ],
+      "hornThickness_hi": [
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ]
+      ],
+      "snout_lo": [
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ]
+      ],
+      "snout_hi": [
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ]
+      ],
+      "brow_lo": [
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ]
+      ],
+      "brow_hi": [
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ]
+      ],
+      "bust_lo": [
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ]
+      ],
+      "bust_hi": [
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ]
+      ],
+      "rear_lo": [
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ]
+      ],
+      "rear_hi": [
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ]
+      ],
+      "muscle_lo": [
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ]
+      ],
+      "muscle_hi": [
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.004061761572492273,
+          -0.05691600335845237,
+          -0.0010900900662558777
+        ],
+        [
+          0.007317940039477833,
+          -0.13240957938760545,
+          0.0030011965258297524
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          -0.004061761572492273,
+          -0.05691600335845237,
+          -0.0010900900662558777
+        ],
+        [
+          -0.007317940039477833,
+          -0.13240957938760545,
+          0.0030011965258297524
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ]
+      ],
+      "fat_lo": [
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ]
+      ],
+      "fat_hi": [
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.037692975891566505,
+          0.0
+        ],
+        [
+          0.059593637916844244,
+          0.037692975891566505,
+          0.0
+        ],
+        [
+          0.12783654814403,
+          0.05105938402337529,
+          -5.677342485022052e-10
+        ],
+        [
+          0.18839266366142304,
+          0.06116007575282367,
+          5.677342485022052e-10
+        ],
+        [
+          0.0,
+          0.037692975891566505,
+          0.0
+        ],
+        [
+          -0.059593637916844244,
+          0.037692975891566505,
+          0.0
+        ],
+        [
+          -0.12783654814403,
+          0.05105938402337529,
+          -5.677342485022052e-10
+        ],
+        [
+          -0.18839266366142304,
+          0.06116007575282367,
+          5.677342485022052e-10
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ]
+      ],
+      "young_lo": [
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ]
+      ],
+      "young_hi": [
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          -0.33044527738794827,
+          0.0
+        ],
+        [
+          0.0,
+          -0.34873326017317297,
+          0.0
+        ],
+        [
+          0.0,
+          -0.3587837006088179,
+          0.0
+        ],
+        [
+          0.0,
+          -0.3688342500494386,
+          0.0
+        ],
+        [
+          0.0,
+          -0.47091595640444694,
+          0.0
+        ],
+        [
+          0.0,
+          -0.47091595640444694,
+          0.0
+        ],
+        [
+          0.0,
+          -0.3688342500494386,
+          0.0
+        ],
+        [
+          0.0,
+          -0.3688342500494386,
+          0.0
+        ],
+        [
+          -0.004061761572492273,
+          -0.3119181740210024,
+          0.0010900900662558777
+        ],
+        [
+          -0.006232541161317329,
+          -0.26158912333490036,
+          -0.0016374358424258717
+        ],
+        [
+          0.0,
+          -0.3688342500494386,
+          0.0
+        ],
+        [
+          0.0,
+          -0.3688342500494386,
+          0.0
+        ],
+        [
+          0.004061761572492273,
+          -0.3119181740210024,
+          0.0010900900662558777
+        ],
+        [
+          0.006232541161317329,
+          -0.26158912333490036,
+          -0.0016374358424258717
+        ],
+        [
+          0.0,
+          -0.33044531372294017,
+          0.0
+        ],
+        [
+          0.0,
+          -0.15639394419360997,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          -0.33044531372294017,
+          0.0
+        ],
+        [
+          0.0,
+          -0.15639394419360997,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ]
+      ],
+      "height_lo": [
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          8.469342153683505e-9,
+          0.0
+        ],
+        [
+          0.0,
+          1.543354879092827e-8,
+          0.0
+        ],
+        [
+          0.0,
+          3.4266663683996595e-8,
+          0.0
+        ],
+        [
+          0.0,
+          2.2820619378858737e-8,
+          0.0
+        ],
+        [
+          0.0,
+          -0.026559412949864487,
+          0.0
+        ],
+        [
+          0.0,
+          3.771269344949483e-8,
+          0.0
+        ],
+        [
+          0.02133600015014409,
+          -0.003555954476971694,
+          0.005334000037536022
+        ],
+        [
+          8.029197809134892e-9,
+          4.223626914853544e-8,
+          0.0
+        ],
+        [
+          6.7169896928712895e-9,
+          4.546505194213462e-8,
+          4.0477032359863625e-11
+        ],
+        [
+          1.2880645645937324e-8,
+          3.085351626215303e-8,
+          4.598218340298414e-10
+        ],
+        [
+          -0.02133600015014409,
+          -0.003555954476971694,
+          0.005334000037536022
+        ],
+        [
+          -8.029197809134892e-9,
+          4.223626914853544e-8,
+          0.0
+        ],
+        [
+          -6.7169896928712895e-9,
+          4.546505194213462e-8,
+          4.0477032359863625e-11
+        ],
+        [
+          -1.2880645645937324e-8,
+          3.085351626215303e-8,
+          4.598218340298414e-10
+        ],
+        [
+          3.2419583088409743e-9,
+          -2.9965922551311273e-9,
+          0.0
+        ],
+        [
+          3.2419583088409743e-9,
+          4.792460273505571e-9,
+          0.005334000037536022
+        ],
+        [
+          3.2419583088409743e-9,
+          -6.055831623067808e-10,
+          0.0
+        ],
+        [
+          3.2419583088409743e-9,
+          0.01422400010009606,
+          1.4199880487089787e-10
+        ],
+        [
+          -3.2419583088409743e-9,
+          -2.9965922551311273e-9,
+          0.0
+        ],
+        [
+          -3.2419583088409743e-9,
+          4.792460273505571e-9,
+          0.005334000037536022
+        ],
+        [
+          -3.2419583088409743e-9,
+          -6.055831623067808e-10,
+          0.0
+        ],
+        [
+          -3.2419583088409743e-9,
+          0.01422400010009606,
+          1.4199880487089787e-10
+        ]
+      ],
+      "height_hi": [
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          -3.6334991904141134e-8,
+          0.0
+        ],
+        [
+          0.0,
+          -1.8167495952070567e-8,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.019050145575405963,
+          0.0
+        ],
+        [
+          0.0,
+          1.4533996761656454e-7,
+          0.0
+        ],
+        [
+          -0.009143999908626077,
+          0.0015239803979394395,
+          -0.0022859999771565193
+        ],
+        [
+          1.8167495952070567e-8,
+          -1.8167495952070567e-8,
+          0.0
+        ],
+        [
+          3.179311791612349e-8,
+          0.0,
+          -5.677342485022052e-10
+        ],
+        [
+          3.179311791612349e-8,
+          -1.8167495952070567e-8,
+          1.419335621255513e-9
+        ],
+        [
+          0.009143999908626077,
+          0.0015239803979394395,
+          -0.0022859999771565193
+        ],
+        [
+          -1.8167495952070567e-8,
+          -1.8167495952070567e-8,
+          0.0
+        ],
+        [
+          -3.179311791612349e-8,
+          0.0,
+          -5.677342485022052e-10
+        ],
+        [
+          -3.179311791612349e-8,
+          -1.8167495952070567e-8,
+          1.419335621255513e-9
+        ],
+        [
+          2.270936994008821e-9,
+          -1.090049757124234e-7,
+          0.0
+        ],
+        [
+          2.270936994008821e-9,
+          -1.8167495952070567e-8,
+          -0.0022859999771565193
+        ],
+        [
+          2.270936994008821e-9,
+          4.541873988017642e-9,
+          0.0
+        ],
+        [
+          2.270936994008821e-9,
+          -0.006095999939084051,
+          2.270936994008821e-9
+        ],
+        [
+          -2.270936994008821e-9,
+          -1.090049757124234e-7,
+          0.0
+        ],
+        [
+          -2.270936994008821e-9,
+          -1.8167495952070567e-8,
+          -0.0022859999771565193
+        ],
+        [
+          -2.270936994008821e-9,
+          4.541873988017642e-9,
+          0.0
+        ],
+        [
+          -2.270936994008821e-9,
+          -0.006095999939084051,
+          2.270936994008821e-9
+        ]
+      ]
+    },
+    "clips": {},
+    "heights": [
+      0.762,
+      2.286
+    ]
+  },
+  "kind": "body",
+  "origins": {},
+  "presets": {
+    "cinder-warden": {
+      "look": {
+        "people": "cult",
+        "eyeStyle": "glare",
+        "build": [
+          0.5,
+          0.8
+        ],
+        "limbs": [
+          0.3,
+          0.55
+        ],
+        "shoulders": [
+          0.75,
+          1.0
+        ],
+        "head": [
+          -0.251,
+          -0.125
+        ],
+        "ears": "round",
+        "hair": "bald",
+        "expression": [
+          "neutral",
+          "frown"
+        ],
+        "weapon": "none",
+        "offhand": "none",
+        "unarmed": "fist",
+        "colors": {
+          "primary": [
+            "#171414"
+          ],
+          "secondary": [
+            "#6b1008"
+          ]
+        },
+        "hands": "bare",
+        "trappings": [
+          "flame-mask",
+          "ember-hood",
+          "flame-sigil",
+          "brass-bracers",
+          "ember-sash",
+          "censer-flail"
+        ],
+        "loadouts": [
+          {
+            "weapon": "none",
+            "offhand": "none",
+            "armor": {
+              "chest": {
+                "type": "plate",
+                "style": "plain",
+                "colors": [
+                  "#2a2624",
+                  "#b08a3a"
+                ]
+              },
+              "legs": {
+                "type": "leather",
+                "style": "plain",
+                "colors": [
+                  "#221c1a",
+                  "#6b1008"
+                ]
+              }
+            }
+          }
+        ],
+        "waist": [
+          0.7,
+          0.9
+        ]
+      },
+      "colorations": [
+        {
+          "name": "sand",
+          "pattern": "standard",
+          "colors": {
+            "skin": "#c49a72",
+            "hair": "#141010",
+            "eyes": "#ff8a20"
+          },
+          "range": {
+            "skin": [
+              "#c49a72",
+              "#b08660"
+            ]
+          }
+        },
+        {
+          "name": "bronze",
+          "pattern": "standard",
+          "colors": {
+            "skin": "#a8784e",
+            "hair": "#141010",
+            "eyes": "#ff8a20"
+          },
+          "range": {
+            "skin": [
+              "#a8784e",
+              "#946a44"
+            ]
+          }
+        },
+        {
+          "name": "umber",
+          "pattern": "standard",
+          "colors": {
+            "skin": "#8c6a52",
+            "hair": "#141010",
+            "eyes": "#ff8a20"
+          },
+          "range": {
+            "skin": [
+              "#8c6a52",
+              "#7a5a44"
+            ]
+          }
+        },
+        {
+          "name": "dusk",
+          "pattern": "standard",
+          "colors": {
+            "skin": "#5e4434",
+            "hair": "#141010",
+            "eyes": "#ff8a20"
+          },
+          "range": {
+            "skin": [
+              "#5e4434",
+              "#4e382a"
+            ]
+          }
+        }
+      ],
+      "patterns": {
+        "standard": {
+          "areas": {
+            "skin": "skin",
+            "hair": "hair",
+            "eyes": "eyes"
+          }
+        }
+      }
+    },
+    "cult-acolyte": {
+      "look": {
+        "people": "cult",
+        "eyeStyle": "glare",
+        "build": [
+          0.3,
+          0.6
+        ],
+        "limbs": [
+          0.3,
+          0.55
+        ],
+        "shoulders": [
+          0.6,
+          0.85
+        ],
+        "head": [
+          -0.251,
+          -0.125
+        ],
+        "ears": "round",
+        "hair": "bald",
+        "expression": [
+          "neutral",
+          "frown"
+        ],
+        "weapon": "none",
+        "offhand": "none",
+        "unarmed": "fist",
+        "colors": {
+          "primary": [
+            "#241f1c"
+          ],
+          "secondary": [
+            "#2a2420"
+          ]
+        },
+        "hands": "bare",
+        "trappings": [
+          "habit",
+          "cowl",
+          "eye-sigil",
+          "bandage",
+          "ritual-knife",
+          "no-ears",
+          "carved-eye"
+        ],
+        "loadouts": [
+          {
+            "weapon": "none",
+            "offhand": "none",
+            "armor": {
+              "chest": {
+                "type": "cloth",
+                "style": "plain",
+                "colors": [
+                  "#4d453b",
+                  "#4a3e30"
+                ]
+              }
+            }
+          }
+        ],
+        "waist": [
+          0.7,
+          0.9
+        ]
+      },
+      "colorations": [
+        {
+          "name": "pallid",
+          "pattern": "standard",
+          "colors": {
+            "skin": "#d8c4b4",
+            "hair": "#141016",
+            "eyes": "#3a2a4a"
+          },
+          "range": {
+            "skin": [
+              "#d8c4b4",
+              "#c8b0a0"
+            ]
+          }
+        },
+        {
+          "name": "sallow",
+          "pattern": "standard",
+          "colors": {
+            "skin": "#c0a080",
+            "hair": "#141016",
+            "eyes": "#3a2a4a"
+          },
+          "range": {
+            "skin": [
+              "#c0a080",
+              "#a88a6c"
+            ]
+          }
+        },
+        {
+          "name": "umber",
+          "pattern": "standard",
+          "colors": {
+            "skin": "#8c6a52",
+            "hair": "#141016",
+            "eyes": "#3a2a4a"
+          },
+          "range": {
+            "skin": [
+              "#8c6a52",
+              "#7a5a44"
+            ]
+          }
+        },
+        {
+          "name": "dusk",
+          "pattern": "standard",
+          "colors": {
+            "skin": "#5e4434",
+            "hair": "#141016",
+            "eyes": "#3a2a4a"
+          },
+          "range": {
+            "skin": [
+              "#5e4434",
+              "#4e382a"
+            ]
+          }
+        }
+      ],
+      "patterns": {
+        "standard": {
+          "areas": {
+            "skin": "skin",
+            "hair": "hair",
+            "eyes": "eyes"
+          }
+        }
+      }
+    },
+    "cult-cutter": {
+      "look": {
+        "people": "cult",
+        "eyeStyle": "glare",
+        "build": [
+          0.6,
+          0.85
+        ],
+        "limbs": [
+          0.3,
+          0.55
+        ],
+        "shoulders": [
+          0.6,
+          0.85
+        ],
+        "head": [
+          -0.251,
+          -0.125
+        ],
+        "ears": "round",
+        "hair": "bald",
+        "expression": [
+          "neutral",
+          "frown"
+        ],
+        "weapon": "none",
+        "offhand": "none",
+        "unarmed": "fist",
+        "colors": {
+          "primary": [
+            "#241f1c"
+          ],
+          "secondary": [
+            "#2a2420"
+          ]
+        },
+        "hands": "bare",
+        "trappings": [
+          "habit",
+          "cowl",
+          "cutter-apron",
+          "jars",
+          "cut-scars",
+          "bone-saw",
+          "no-nose"
+        ],
+        "loadouts": [
+          {
+            "weapon": "none",
+            "offhand": "none",
+            "armor": {
+              "chest": {
+                "type": "cloth",
+                "style": "plain",
+                "colors": [
+                  "#4d453b",
+                  "#4a3e30"
+                ]
+              }
+            }
+          }
+        ],
+        "waist": [
+          0.7,
+          0.9
+        ]
+      },
+      "colorations": [
+        {
+          "name": "pallid",
+          "pattern": "standard",
+          "colors": {
+            "skin": "#d8c4b4",
+            "hair": "#141016",
+            "eyes": "#3a2a4a",
+            "thread": "#6b0d0d"
+          },
+          "range": {
+            "skin": [
+              "#d8c4b4",
+              "#c8b0a0"
+            ]
+          }
+        },
+        {
+          "name": "sallow",
+          "pattern": "standard",
+          "colors": {
+            "skin": "#c0a080",
+            "hair": "#141016",
+            "eyes": "#3a2a4a",
+            "thread": "#6b0d0d"
+          },
+          "range": {
+            "skin": [
+              "#c0a080",
+              "#a88a6c"
+            ]
+          }
+        },
+        {
+          "name": "umber",
+          "pattern": "standard",
+          "colors": {
+            "skin": "#8c6a52",
+            "hair": "#141016",
+            "eyes": "#3a2a4a",
+            "thread": "#6b0d0d"
+          },
+          "range": {
+            "skin": [
+              "#8c6a52",
+              "#7a5a44"
+            ]
+          }
+        },
+        {
+          "name": "dusk",
+          "pattern": "standard",
+          "colors": {
+            "skin": "#5e4434",
+            "hair": "#141016",
+            "eyes": "#3a2a4a",
+            "thread": "#6b0d0d"
+          },
+          "range": {
+            "skin": [
+              "#5e4434",
+              "#4e382a"
+            ]
+          }
+        }
+      ],
+      "patterns": {
+        "standard": {
+          "areas": {
+            "skin": {
+              "color": "skin",
+              "marks": [
+                {
+                  "kind": "seams",
+                  "color": "thread",
+                  "width": 0.012,
+                  "gap": 0.088
+                }
+              ]
+            },
+            "hair": "hair",
+            "eyes": "eyes"
+          }
+        }
+      }
+    },
+    "cult-hollowed": {
+      "look": {
+        "people": "cult",
+        "eyeStyle": "glare",
+        "build": [
+          0.1,
+          0.25
+        ],
+        "limbs": [
+          0.3,
+          0.55
+        ],
+        "shoulders": [
+          0.6,
+          0.85
+        ],
+        "head": [
+          -0.251,
+          -0.125
+        ],
+        "ears": "round",
+        "hair": "bald",
+        "expression": [
+          "neutral",
+          "frown"
+        ],
+        "weapon": "none",
+        "offhand": "none",
+        "unarmed": "fist",
+        "colors": {
+          "primary": [
+            "#241f1c"
+          ],
+          "secondary": [
+            "#2a2420"
+          ]
+        },
+        "hands": "bare",
+        "trappings": [
+          "habit",
+          "cowl",
+          "wrong-arm",
+          "stilt-leg",
+          "cut-scars",
+          "no-ears",
+          "no-nose"
+        ],
+        "loadouts": [
+          {
+            "weapon": "none",
+            "offhand": "none",
+            "armor": {
+              "chest": {
+                "type": "cloth",
+                "style": "plain",
+                "colors": [
+                  "#4d453b",
+                  "#4a3e30"
+                ]
+              }
+            }
+          }
+        ],
+        "waist": [
+          0.55,
+          0.7
+        ]
+      },
+      "colorations": [
+        {
+          "name": "pallid",
+          "pattern": "standard",
+          "colors": {
+            "skin": "#d8c4b4",
+            "hair": "#141016",
+            "eyes": "#3a2a4a",
+            "glow": "#c81a14"
+          },
+          "range": {
+            "skin": [
+              "#d8c4b4",
+              "#c8b0a0"
+            ]
+          }
+        },
+        {
+          "name": "sallow",
+          "pattern": "standard",
+          "colors": {
+            "skin": "#c0a080",
+            "hair": "#141016",
+            "eyes": "#3a2a4a",
+            "glow": "#c81a14"
+          },
+          "range": {
+            "skin": [
+              "#c0a080",
+              "#a88a6c"
+            ]
+          }
+        },
+        {
+          "name": "umber",
+          "pattern": "standard",
+          "colors": {
+            "skin": "#8c6a52",
+            "hair": "#141016",
+            "eyes": "#3a2a4a",
+            "glow": "#c81a14"
+          },
+          "range": {
+            "skin": [
+              "#8c6a52",
+              "#7a5a44"
+            ]
+          }
+        },
+        {
+          "name": "dusk",
+          "pattern": "standard",
+          "colors": {
+            "skin": "#5e4434",
+            "hair": "#141016",
+            "eyes": "#3a2a4a",
+            "glow": "#c81a14"
+          },
+          "range": {
+            "skin": [
+              "#5e4434",
+              "#4e382a"
+            ]
+          }
+        }
+      ],
+      "patterns": {
+        "standard": {
+          "areas": {
+            "skin": {
+              "color": "skin",
+              "marks": [
+                {
+                  "kind": "cracks",
+                  "color": "glow",
+                  "width": 0.006,
+                  "gap": 0.054,
+                  "break": 0.3
+                }
+              ]
+            },
+            "hair": "hair",
+            "eyes": "eyes"
+          }
+        }
+      }
+    },
+    "cult-initiate": {
+      "look": {
+        "people": "cult",
+        "eyeStyle": "glare",
+        "build": [
+          0.3,
+          0.6
+        ],
+        "limbs": [
+          0.3,
+          0.55
+        ],
+        "shoulders": [
+          0.6,
+          0.85
+        ],
+        "head": [
+          -0.251,
+          -0.125
+        ],
+        "ears": "round",
+        "hair": "bald",
+        "expression": [
+          "neutral",
+          "frown"
+        ],
+        "weapon": "none",
+        "offhand": "none",
+        "unarmed": "fist",
+        "colors": {
+          "primary": [
+            "#241f1c"
+          ],
+          "secondary": [
+            "#2a2420"
+          ]
+        },
+        "hands": "bare",
+        "trappings": [
+          "habit",
+          "cowl",
+          "cut-scars",
+          "bandage",
+          "ritual-knife",
+          "one-ear"
+        ],
+        "loadouts": [
+          {
+            "weapon": "none",
+            "offhand": "none",
+            "armor": {
+              "chest": {
+                "type": "cloth",
+                "style": "plain",
+                "colors": [
+                  "#4d453b",
+                  "#4a3e30"
+                ]
+              }
+            }
+          }
+        ],
+        "waist": [
+          0.7,
+          0.9
+        ]
+      },
+      "colorations": [
+        {
+          "name": "pallid",
+          "pattern": "standard",
+          "colors": {
+            "skin": "#d8c4b4",
+            "hair": "#141016",
+            "eyes": "#3a2a4a"
+          },
+          "range": {
+            "skin": [
+              "#d8c4b4",
+              "#c8b0a0"
+            ]
+          }
+        },
+        {
+          "name": "sallow",
+          "pattern": "standard",
+          "colors": {
+            "skin": "#c0a080",
+            "hair": "#141016",
+            "eyes": "#3a2a4a"
+          },
+          "range": {
+            "skin": [
+              "#c0a080",
+              "#a88a6c"
+            ]
+          }
+        },
+        {
+          "name": "umber",
+          "pattern": "standard",
+          "colors": {
+            "skin": "#8c6a52",
+            "hair": "#141016",
+            "eyes": "#3a2a4a"
+          },
+          "range": {
+            "skin": [
+              "#8c6a52",
+              "#7a5a44"
+            ]
+          }
+        },
+        {
+          "name": "dusk",
+          "pattern": "standard",
+          "colors": {
+            "skin": "#5e4434",
+            "hair": "#141016",
+            "eyes": "#3a2a4a"
+          },
+          "range": {
+            "skin": [
+              "#5e4434",
+              "#4e382a"
+            ]
+          }
+        }
+      ],
+      "patterns": {
+        "standard": {
+          "areas": {
+            "skin": "skin",
+            "hair": "hair",
+            "eyes": "eyes"
+          }
+        }
+      }
+    },
+    "cult-many-fingered": {
+      "look": {
+        "people": "cult",
+        "eyeStyle": "glare",
+        "build": [
+          0.3,
+          0.6
+        ],
+        "limbs": [
+          0.3,
+          0.55
+        ],
+        "shoulders": [
+          0.6,
+          0.85
+        ],
+        "head": [
+          -0.251,
+          -0.125
+        ],
+        "ears": "round",
+        "hair": "bald",
+        "expression": [
+          "neutral",
+          "frown"
+        ],
+        "weapon": "none",
+        "offhand": "none",
+        "unarmed": "fist",
+        "colors": {
+          "primary": [
+            "#241f1c"
+          ],
+          "secondary": [
+            "#2a2420"
+          ]
+        },
+        "hands": "bare",
+        "trappings": [
+          "habit",
+          "cowl",
+          "finger-hand",
+          "eye-sigil"
+        ],
+        "loadouts": [
+          {
+            "weapon": "none",
+            "offhand": "none",
+            "armor": {
+              "chest": {
+                "type": "cloth",
+                "style": "plain",
+                "colors": [
+                  "#4d453b",
+                  "#4a3e30"
+                ]
+              }
+            }
+          }
+        ],
+        "waist": [
+          0.7,
+          0.9
+        ]
+      },
+      "colorations": [
+        {
+          "name": "pallid",
+          "pattern": "standard",
+          "colors": {
+            "skin": "#d8c4b4",
+            "hair": "#141016",
+            "eyes": "#3a2a4a",
+            "thread": "#6b0d0d"
+          },
+          "range": {
+            "skin": [
+              "#d8c4b4",
+              "#c8b0a0"
+            ]
+          }
+        },
+        {
+          "name": "sallow",
+          "pattern": "standard",
+          "colors": {
+            "skin": "#c0a080",
+            "hair": "#141016",
+            "eyes": "#3a2a4a",
+            "thread": "#6b0d0d"
+          },
+          "range": {
+            "skin": [
+              "#c0a080",
+              "#a88a6c"
+            ]
+          }
+        },
+        {
+          "name": "umber",
+          "pattern": "standard",
+          "colors": {
+            "skin": "#8c6a52",
+            "hair": "#141016",
+            "eyes": "#3a2a4a",
+            "thread": "#6b0d0d"
+          },
+          "range": {
+            "skin": [
+              "#8c6a52",
+              "#7a5a44"
+            ]
+          }
+        },
+        {
+          "name": "dusk",
+          "pattern": "standard",
+          "colors": {
+            "skin": "#5e4434",
+            "hair": "#141016",
+            "eyes": "#3a2a4a",
+            "thread": "#6b0d0d"
+          },
+          "range": {
+            "skin": [
+              "#5e4434",
+              "#4e382a"
+            ]
+          }
+        }
+      ],
+      "patterns": {
+        "standard": {
+          "areas": {
+            "skin": {
+              "color": "skin",
+              "marks": [
+                {
+                  "kind": "seams",
+                  "color": "thread",
+                  "width": 0.012,
+                  "gap": 0.088
+                }
+              ]
+            },
+            "hair": "hair",
+            "eyes": "eyes"
+          }
+        }
+      }
+    },
+    "cult-penitent": {
+      "look": {
+        "people": "cult",
+        "eyeStyle": "glare",
+        "build": [
+          0.3,
+          0.6
+        ],
+        "limbs": [
+          0.3,
+          0.55
+        ],
+        "shoulders": [
+          0.6,
+          0.85
+        ],
+        "head": [
+          -0.251,
+          -0.125
+        ],
+        "ears": "round",
+        "hair": "bald",
+        "expression": [
+          "neutral",
+          "frown"
+        ],
+        "weapon": "none",
+        "offhand": "none",
+        "unarmed": "fist",
+        "colors": {
+          "primary": [
+            "#241f1c"
+          ],
+          "secondary": [
+            "#2a2420"
+          ]
+        },
+        "hands": "bare",
+        "trappings": [
+          "habit",
+          "bare",
+          "cut-scars",
+          "scourge",
+          "carved-eye",
+          "lidless"
+        ],
+        "loadouts": [
+          {
+            "weapon": "none",
+            "offhand": "none",
+            "armor": {}
+          }
+        ],
+        "waist": [
+          0.7,
+          0.9
+        ]
+      },
+      "colorations": [
+        {
+          "name": "pallid",
+          "pattern": "standard",
+          "colors": {
+            "skin": "#d8c4b4",
+            "hair": "#141016",
+            "eyes": "#3a2a4a"
+          },
+          "range": {
+            "skin": [
+              "#d8c4b4",
+              "#c8b0a0"
+            ]
+          }
+        },
+        {
+          "name": "sallow",
+          "pattern": "standard",
+          "colors": {
+            "skin": "#c0a080",
+            "hair": "#141016",
+            "eyes": "#3a2a4a"
+          },
+          "range": {
+            "skin": [
+              "#c0a080",
+              "#a88a6c"
+            ]
+          }
+        },
+        {
+          "name": "umber",
+          "pattern": "standard",
+          "colors": {
+            "skin": "#8c6a52",
+            "hair": "#141016",
+            "eyes": "#3a2a4a"
+          },
+          "range": {
+            "skin": [
+              "#8c6a52",
+              "#7a5a44"
+            ]
+          }
+        },
+        {
+          "name": "dusk",
+          "pattern": "standard",
+          "colors": {
+            "skin": "#5e4434",
+            "hair": "#141016",
+            "eyes": "#3a2a4a"
+          },
+          "range": {
+            "skin": [
+              "#5e4434",
+              "#4e382a"
+            ]
+          }
+        }
+      ],
+      "patterns": {
+        "standard": {
+          "areas": {
+            "skin": "skin",
+            "hair": "hair",
+            "eyes": "eyes"
+          }
+        }
+      }
+    },
+    "cult-reliquary": {
+      "look": {
+        "people": "cult",
+        "eyeStyle": "glare",
+        "build": [
+          0.3,
+          0.6
+        ],
+        "limbs": [
+          0.3,
+          0.55
+        ],
+        "shoulders": [
+          0.6,
+          0.85
+        ],
+        "head": [
+          -0.251,
+          -0.125
+        ],
+        "ears": "round",
+        "hair": "bald",
+        "expression": [
+          "neutral",
+          "frown"
+        ],
+        "weapon": "none",
+        "offhand": "none",
+        "unarmed": "fist",
+        "colors": {
+          "primary": [
+            "#241f1c"
+          ],
+          "secondary": [
+            "#2a2420"
+          ]
+        },
+        "hands": "bare",
+        "trappings": [
+          "habit",
+          "cowl",
+          "reliquary",
+          "void-eye",
+          "one-ear"
+        ],
+        "loadouts": [
+          {
+            "weapon": "none",
+            "offhand": "none",
+            "armor": {
+              "chest": {
+                "type": "cloth",
+                "style": "plain",
+                "colors": [
+                  "#4d453b",
+                  "#4a3e30"
+                ]
+              }
+            }
+          }
+        ],
+        "waist": [
+          0.7,
+          0.9
+        ]
+      },
+      "colorations": [
+        {
+          "name": "pallid",
+          "pattern": "standard",
+          "colors": {
+            "skin": "#d8c4b4",
+            "hair": "#141016",
+            "eyes": "#3a2a4a"
+          },
+          "range": {
+            "skin": [
+              "#d8c4b4",
+              "#c8b0a0"
+            ]
+          }
+        },
+        {
+          "name": "sallow",
+          "pattern": "standard",
+          "colors": {
+            "skin": "#c0a080",
+            "hair": "#141016",
+            "eyes": "#3a2a4a"
+          },
+          "range": {
+            "skin": [
+              "#c0a080",
+              "#a88a6c"
+            ]
+          }
+        },
+        {
+          "name": "umber",
+          "pattern": "standard",
+          "colors": {
+            "skin": "#8c6a52",
+            "hair": "#141016",
+            "eyes": "#3a2a4a"
+          },
+          "range": {
+            "skin": [
+              "#8c6a52",
+              "#7a5a44"
+            ]
+          }
+        },
+        {
+          "name": "dusk",
+          "pattern": "standard",
+          "colors": {
+            "skin": "#5e4434",
+            "hair": "#141016",
+            "eyes": "#3a2a4a"
+          },
+          "range": {
+            "skin": [
+              "#5e4434",
+              "#4e382a"
+            ]
+          }
+        }
+      ],
+      "patterns": {
+        "standard": {
+          "areas": {
+            "skin": "skin",
+            "hair": "hair",
+            "eyes": "eyes"
+          }
+        }
+      }
+    },
+    "cult-seer": {
+      "look": {
+        "people": "cult",
+        "eyeStyle": "glare",
+        "build": [
+          0.3,
+          0.6
+        ],
+        "limbs": [
+          0.3,
+          0.55
+        ],
+        "shoulders": [
+          0.6,
+          0.85
+        ],
+        "head": [
+          -0.251,
+          -0.125
+        ],
+        "ears": "round",
+        "hair": "bald",
+        "expression": [
+          "neutral",
+          "frown"
+        ],
+        "weapon": "none",
+        "offhand": "none",
+        "unarmed": "fist",
+        "colors": {
+          "primary": [
+            "#241f1c"
+          ],
+          "secondary": [
+            "#2a2420"
+          ]
+        },
+        "hands": "bare",
+        "trappings": [
+          "habit",
+          "cowl",
+          "sewn-eyes",
+          "brow-eye",
+          "palm-eye",
+          "eye-sigil"
+        ],
+        "loadouts": [
+          {
+            "weapon": "none",
+            "offhand": "none",
+            "armor": {
+              "chest": {
+                "type": "cloth",
+                "style": "plain",
+                "colors": [
+                  "#4d453b",
+                  "#4a3e30"
+                ]
+              }
+            }
+          }
+        ],
+        "waist": [
+          0.7,
+          0.9
+        ]
+      },
+      "colorations": [
+        {
+          "name": "pallid",
+          "pattern": "standard",
+          "colors": {
+            "skin": "#d8c4b4",
+            "hair": "#141016",
+            "eyes": "#3a2a4a"
+          },
+          "range": {
+            "skin": [
+              "#d8c4b4",
+              "#c8b0a0"
+            ]
+          }
+        },
+        {
+          "name": "sallow",
+          "pattern": "standard",
+          "colors": {
+            "skin": "#c0a080",
+            "hair": "#141016",
+            "eyes": "#3a2a4a"
+          },
+          "range": {
+            "skin": [
+              "#c0a080",
+              "#a88a6c"
+            ]
+          }
+        },
+        {
+          "name": "umber",
+          "pattern": "standard",
+          "colors": {
+            "skin": "#8c6a52",
+            "hair": "#141016",
+            "eyes": "#3a2a4a"
+          },
+          "range": {
+            "skin": [
+              "#8c6a52",
+              "#7a5a44"
+            ]
+          }
+        },
+        {
+          "name": "dusk",
+          "pattern": "standard",
+          "colors": {
+            "skin": "#5e4434",
+            "hair": "#141016",
+            "eyes": "#3a2a4a"
+          },
+          "range": {
+            "skin": [
+              "#5e4434",
+              "#4e382a"
+            ]
+          }
+        }
+      ],
+      "patterns": {
+        "standard": {
+          "areas": {
+            "skin": "skin",
+            "hair": "hair",
+            "eyes": "eyes"
+          }
+        }
+      }
+    },
+    "cult-silent": {
+      "look": {
+        "people": "cult",
+        "eyeStyle": "glare",
+        "build": [
+          0.3,
+          0.6
+        ],
+        "limbs": [
+          0.3,
+          0.55
+        ],
+        "shoulders": [
+          0.6,
+          0.85
+        ],
+        "head": [
+          -0.251,
+          -0.125
+        ],
+        "ears": "round",
+        "hair": "bald",
+        "expression": [
+          "neutral",
+          "frown"
+        ],
+        "weapon": "none",
+        "offhand": "none",
+        "unarmed": "fist",
+        "colors": {
+          "primary": [
+            "#241f1c"
+          ],
+          "secondary": [
+            "#2a2420"
+          ]
+        },
+        "hands": "bare",
+        "trappings": [
+          "habit",
+          "cowl",
+          "sewn-mouth",
+          "palm-mouth",
+          "cut-scars",
+          "ritual-knife",
+          "no-ears"
+        ],
+        "loadouts": [
+          {
+            "weapon": "none",
+            "offhand": "none",
+            "armor": {
+              "chest": {
+                "type": "cloth",
+                "style": "plain",
+                "colors": [
+                  "#4d453b",
+                  "#4a3e30"
+                ]
+              }
+            }
+          }
+        ],
+        "waist": [
+          0.7,
+          0.9
+        ]
+      },
+      "colorations": [
+        {
+          "name": "pallid",
+          "pattern": "standard",
+          "colors": {
+            "skin": "#d8c4b4",
+            "hair": "#141016",
+            "eyes": "#3a2a4a"
+          },
+          "range": {
+            "skin": [
+              "#d8c4b4",
+              "#c8b0a0"
+            ]
+          }
+        },
+        {
+          "name": "sallow",
+          "pattern": "standard",
+          "colors": {
+            "skin": "#c0a080",
+            "hair": "#141016",
+            "eyes": "#3a2a4a"
+          },
+          "range": {
+            "skin": [
+              "#c0a080",
+              "#a88a6c"
+            ]
+          }
+        },
+        {
+          "name": "umber",
+          "pattern": "standard",
+          "colors": {
+            "skin": "#8c6a52",
+            "hair": "#141016",
+            "eyes": "#3a2a4a"
+          },
+          "range": {
+            "skin": [
+              "#8c6a52",
+              "#7a5a44"
+            ]
+          }
+        },
+        {
+          "name": "dusk",
+          "pattern": "standard",
+          "colors": {
+            "skin": "#5e4434",
+            "hair": "#141016",
+            "eyes": "#3a2a4a"
+          },
+          "range": {
+            "skin": [
+              "#5e4434",
+              "#4e382a"
+            ]
+          }
+        }
+      ],
+      "patterns": {
+        "standard": {
+          "areas": {
+            "skin": "skin",
+            "hair": "hair",
+            "eyes": "eyes"
+          }
+        }
+      }
+    },
+    "cult-summoner": {
+      "look": {
+        "people": "cult",
+        "eyeStyle": "glare",
+        "build": [
+          0.3,
+          0.6
+        ],
+        "limbs": [
+          0.3,
+          0.55
+        ],
+        "shoulders": [
+          0.6,
+          0.85
+        ],
+        "head": [
+          -0.251,
+          -0.125
+        ],
+        "ears": "round",
+        "hair": "bald",
+        "expression": [
+          "neutral",
+          "frown"
+        ],
+        "weapon": "none",
+        "offhand": "none",
+        "unarmed": "fist",
+        "colors": {
+          "primary": [
+            "#241f1c"
+          ],
+          "secondary": [
+            "#2a2420"
+          ]
+        },
+        "hands": "bare",
+        "trappings": [
+          "habit",
+          "tall-hood",
+          "stained-hands",
+          "void-orb",
+          "eye-sigil",
+          "eye-staff",
+          "lidless",
+          "carved-eye"
+        ],
+        "loadouts": [
+          {
+            "weapon": "none",
+            "offhand": "none",
+            "armor": {
+              "chest": {
+                "type": "cloth",
+                "style": "plain",
+                "colors": [
+                  "#4d453b",
+                  "#4a3e30"
+                ]
+              }
+            }
+          }
+        ],
+        "waist": [
+          0.7,
+          0.9
+        ]
+      },
+      "colorations": [
+        {
+          "name": "pallid",
+          "pattern": "standard",
+          "colors": {
+            "skin": "#d8c4b4",
+            "hair": "#141016",
+            "eyes": "#3a2a4a"
+          },
+          "range": {
+            "skin": [
+              "#d8c4b4",
+              "#c8b0a0"
+            ]
+          }
+        },
+        {
+          "name": "sallow",
+          "pattern": "standard",
+          "colors": {
+            "skin": "#c0a080",
+            "hair": "#141016",
+            "eyes": "#3a2a4a"
+          },
+          "range": {
+            "skin": [
+              "#c0a080",
+              "#a88a6c"
+            ]
+          }
+        },
+        {
+          "name": "umber",
+          "pattern": "standard",
+          "colors": {
+            "skin": "#8c6a52",
+            "hair": "#141016",
+            "eyes": "#3a2a4a"
+          },
+          "range": {
+            "skin": [
+              "#8c6a52",
+              "#7a5a44"
+            ]
+          }
+        },
+        {
+          "name": "dusk",
+          "pattern": "standard",
+          "colors": {
+            "skin": "#5e4434",
+            "hair": "#141016",
+            "eyes": "#3a2a4a"
+          },
+          "range": {
+            "skin": [
+              "#5e4434",
+              "#4e382a"
+            ]
+          }
+        }
+      ],
+      "patterns": {
+        "standard": {
+          "areas": {
+            "skin": "skin",
+            "hair": "hair",
+            "eyes": "eyes"
+          }
+        }
+      }
+    },
+    "cult-tongue-armed": {
+      "look": {
+        "people": "cult",
+        "eyeStyle": "glare",
+        "build": [
+          0.3,
+          0.6
+        ],
+        "limbs": [
+          0.3,
+          0.55
+        ],
+        "shoulders": [
+          0.6,
+          0.85
+        ],
+        "head": [
+          -0.251,
+          -0.125
+        ],
+        "ears": "round",
+        "hair": "bald",
+        "expression": [
+          "neutral",
+          "frown"
+        ],
+        "weapon": "none",
+        "offhand": "none",
+        "unarmed": "fist",
+        "colors": {
+          "primary": [
+            "#241f1c"
+          ],
+          "secondary": [
+            "#2a2420"
+          ]
+        },
+        "hands": "bare",
+        "trappings": [
+          "habit",
+          "cowl",
+          "tongue-arm",
+          "cut-scars",
+          "ritual-knife",
+          "no-nose",
+          "one-ear"
+        ],
+        "loadouts": [
+          {
+            "weapon": "none",
+            "offhand": "none",
+            "armor": {
+              "chest": {
+                "type": "cloth",
+                "style": "plain",
+                "colors": [
+                  "#4d453b",
+                  "#4a3e30"
+                ]
+              }
+            }
+          }
+        ],
+        "waist": [
+          0.7,
+          0.9
+        ]
+      },
+      "colorations": [
+        {
+          "name": "pallid",
+          "pattern": "standard",
+          "colors": {
+            "skin": "#d8c4b4",
+            "hair": "#141016",
+            "eyes": "#3a2a4a"
+          },
+          "range": {
+            "skin": [
+              "#d8c4b4",
+              "#c8b0a0"
+            ]
+          }
+        },
+        {
+          "name": "sallow",
+          "pattern": "standard",
+          "colors": {
+            "skin": "#c0a080",
+            "hair": "#141016",
+            "eyes": "#3a2a4a"
+          },
+          "range": {
+            "skin": [
+              "#c0a080",
+              "#a88a6c"
+            ]
+          }
+        },
+        {
+          "name": "umber",
+          "pattern": "standard",
+          "colors": {
+            "skin": "#8c6a52",
+            "hair": "#141016",
+            "eyes": "#3a2a4a"
+          },
+          "range": {
+            "skin": [
+              "#8c6a52",
+              "#7a5a44"
+            ]
+          }
+        },
+        {
+          "name": "dusk",
+          "pattern": "standard",
+          "colors": {
+            "skin": "#5e4434",
+            "hair": "#141016",
+            "eyes": "#3a2a4a"
+          },
+          "range": {
+            "skin": [
+              "#5e4434",
+              "#4e382a"
+            ]
+          }
+        }
+      ],
+      "patterns": {
+        "standard": {
+          "areas": {
+            "skin": "skin",
+            "hair": "hair",
+            "eyes": "eyes"
+          }
+        }
+      }
+    },
+    "cult-void-priest": {
+      "look": {
+        "people": "cult",
+        "eyeStyle": "glare",
+        "build": [
+          0.3,
+          0.6
+        ],
+        "limbs": [
+          0.3,
+          0.55
+        ],
+        "shoulders": [
+          0.6,
+          0.85
+        ],
+        "head": [
+          -0.251,
+          -0.125
+        ],
+        "ears": "round",
+        "hair": "bald",
+        "expression": [
+          "neutral",
+          "frown"
+        ],
+        "weapon": "none",
+        "offhand": "none",
+        "unarmed": "fist",
+        "colors": {
+          "primary": [
+            "#241f1c"
+          ],
+          "secondary": [
+            "#2a2420"
+          ]
+        },
+        "hands": "bare",
+        "trappings": [
+          "habit",
+          "tall-hood",
+          "stole",
+          "finger-chain",
+          "eye-staff",
+          "void-eye",
+          "no-nose",
+          "no-ears"
+        ],
+        "loadouts": [
+          {
+            "weapon": "none",
+            "offhand": "none",
+            "armor": {
+              "chest": {
+                "type": "cloth",
+                "style": "plain",
+                "colors": [
+                  "#4d453b",
+                  "#4a3e30"
+                ]
+              }
+            }
+          }
+        ],
+        "waist": [
+          0.7,
+          0.9
+        ]
+      },
+      "colorations": [
+        {
+          "name": "pallid",
+          "pattern": "standard",
+          "colors": {
+            "skin": "#d8c4b4",
+            "hair": "#141016",
+            "eyes": "#3a2a4a",
+            "thread": "#6b0d0d"
+          },
+          "range": {
+            "skin": [
+              "#d8c4b4",
+              "#c8b0a0"
+            ]
+          }
+        },
+        {
+          "name": "sallow",
+          "pattern": "standard",
+          "colors": {
+            "skin": "#c0a080",
+            "hair": "#141016",
+            "eyes": "#3a2a4a",
+            "thread": "#6b0d0d"
+          },
+          "range": {
+            "skin": [
+              "#c0a080",
+              "#a88a6c"
+            ]
+          }
+        },
+        {
+          "name": "umber",
+          "pattern": "standard",
+          "colors": {
+            "skin": "#8c6a52",
+            "hair": "#141016",
+            "eyes": "#3a2a4a",
+            "thread": "#6b0d0d"
+          },
+          "range": {
+            "skin": [
+              "#8c6a52",
+              "#7a5a44"
+            ]
+          }
+        },
+        {
+          "name": "dusk",
+          "pattern": "standard",
+          "colors": {
+            "skin": "#5e4434",
+            "hair": "#141016",
+            "eyes": "#3a2a4a",
+            "thread": "#6b0d0d"
+          },
+          "range": {
+            "skin": [
+              "#5e4434",
+              "#4e382a"
+            ]
+          }
+        }
+      ],
+      "patterns": {
+        "standard": {
+          "areas": {
+            "skin": {
+              "color": "skin",
+              "marks": [
+                {
+                  "kind": "seams",
+                  "color": "thread",
+                  "width": 0.012,
+                  "gap": 0.088
+                }
+              ]
+            },
+            "hair": "hair",
+            "eyes": "eyes"
+          }
+        }
+      }
+    },
+    "cult-watcher": {
+      "look": {
+        "people": "cult",
+        "eyeStyle": "glare",
+        "build": [
+          0.3,
+          0.6
+        ],
+        "limbs": [
+          0.3,
+          0.55
+        ],
+        "shoulders": [
+          0.6,
+          0.85
+        ],
+        "head": [
+          -0.251,
+          -0.125
+        ],
+        "ears": "round",
+        "hair": "bald",
+        "expression": [
+          "neutral",
+          "frown"
+        ],
+        "weapon": "none",
+        "offhand": "none",
+        "unarmed": "fist",
+        "colors": {
+          "primary": [
+            "#241f1c"
+          ],
+          "secondary": [
+            "#2a2420"
+          ]
+        },
+        "hands": "bare",
+        "trappings": [
+          "habit",
+          "cowl",
+          "ritual-knife",
+          "face-eyes",
+          "sewn-eyes"
+        ],
+        "loadouts": [
+          {
+            "weapon": "none",
+            "offhand": "none",
+            "armor": {
+              "chest": {
+                "type": "cloth",
+                "style": "plain",
+                "colors": [
+                  "#4d453b",
+                  "#4a3e30"
+                ]
+              }
+            }
+          }
+        ],
+        "waist": [
+          0.7,
+          0.9
+        ]
+      },
+      "colorations": [
+        {
+          "name": "pallid",
+          "pattern": "standard",
+          "colors": {
+            "skin": "#d8c4b4",
+            "hair": "#141016",
+            "eyes": "#3a2a4a"
+          },
+          "range": {
+            "skin": [
+              "#d8c4b4",
+              "#c8b0a0"
+            ]
+          }
+        },
+        {
+          "name": "sallow",
+          "pattern": "standard",
+          "colors": {
+            "skin": "#c0a080",
+            "hair": "#141016",
+            "eyes": "#3a2a4a"
+          },
+          "range": {
+            "skin": [
+              "#c0a080",
+              "#a88a6c"
+            ]
+          }
+        },
+        {
+          "name": "umber",
+          "pattern": "standard",
+          "colors": {
+            "skin": "#8c6a52",
+            "hair": "#141016",
+            "eyes": "#3a2a4a"
+          },
+          "range": {
+            "skin": [
+              "#8c6a52",
+              "#7a5a44"
+            ]
+          }
+        },
+        {
+          "name": "dusk",
+          "pattern": "standard",
+          "colors": {
+            "skin": "#5e4434",
+            "hair": "#141016",
+            "eyes": "#3a2a4a"
+          },
+          "range": {
+            "skin": [
+              "#5e4434",
+              "#4e382a"
+            ]
+          }
+        }
+      ],
+      "patterns": {
+        "standard": {
+          "areas": {
+            "skin": "skin",
+            "hair": "hair",
+            "eyes": "eyes"
+          }
+        }
+      }
+    },
+    "ember-acolyte": {
+      "look": {
+        "people": "cult",
+        "eyeStyle": "glare",
+        "build": [
+          0.3,
+          0.6
+        ],
+        "limbs": [
+          0.3,
+          0.55
+        ],
+        "shoulders": [
+          0.6,
+          0.85
+        ],
+        "head": [
+          -0.251,
+          -0.125
+        ],
+        "ears": "round",
+        "hair": "bald",
+        "expression": [
+          "neutral",
+          "frown"
+        ],
+        "weapon": "none",
+        "offhand": "none",
+        "unarmed": "fist",
+        "colors": {
+          "primary": [
+            "#171414"
+          ],
+          "secondary": [
+            "#6b1008"
+          ]
+        },
+        "hands": "bare",
+        "trappings": [
+          "flame-robe",
+          "ember-sash",
+          "ember-hood",
+          "flame-sigil",
+          "brass-bracers",
+          "flame-sickle"
+        ],
+        "loadouts": [
+          {
+            "weapon": "none",
+            "offhand": "none",
+            "armor": {
+              "chest": {
+                "type": "cloth",
+                "style": "plain",
+                "colors": [
+                  "#171414",
+                  "#6b1008"
+                ]
+              }
+            }
+          }
+        ],
+        "waist": [
+          0.7,
+          0.9
+        ]
+      },
+      "colorations": [
+        {
+          "name": "sand",
+          "pattern": "standard",
+          "colors": {
+            "skin": "#c49a72",
+            "hair": "#141010",
+            "eyes": "#3a2418"
+          },
+          "range": {
+            "skin": [
+              "#c49a72",
+              "#b08660"
+            ]
+          }
+        },
+        {
+          "name": "bronze",
+          "pattern": "standard",
+          "colors": {
+            "skin": "#a8784e",
+            "hair": "#141010",
+            "eyes": "#3a2418"
+          },
+          "range": {
+            "skin": [
+              "#a8784e",
+              "#946a44"
+            ]
+          }
+        },
+        {
+          "name": "umber",
+          "pattern": "standard",
+          "colors": {
+            "skin": "#8c6a52",
+            "hair": "#141010",
+            "eyes": "#3a2418"
+          },
+          "range": {
+            "skin": [
+              "#8c6a52",
+              "#7a5a44"
+            ]
+          }
+        },
+        {
+          "name": "dusk",
+          "pattern": "standard",
+          "colors": {
+            "skin": "#5e4434",
+            "hair": "#141010",
+            "eyes": "#3a2418"
+          },
+          "range": {
+            "skin": [
+              "#5e4434",
+              "#4e382a"
+            ]
+          }
+        }
+      ],
+      "patterns": {
+        "standard": {
+          "areas": {
+            "skin": "skin",
+            "hair": "hair",
+            "eyes": "eyes"
+          }
+        }
+      }
+    },
+    "ember-coal-walker": {
+      "look": {
+        "people": "cult",
+        "eyeStyle": "glare",
+        "build": [
+          0.6,
+          0.9
+        ],
+        "limbs": [
+          0.3,
+          0.55
+        ],
+        "shoulders": [
+          0.8,
+          1.0
+        ],
+        "head": [
+          -0.251,
+          -0.125
+        ],
+        "ears": "round",
+        "hair": "bald",
+        "expression": [
+          "neutral",
+          "frown"
+        ],
+        "weapon": "none",
+        "offhand": "none",
+        "unarmed": "fist",
+        "colors": {
+          "primary": [
+            "#171414"
+          ],
+          "secondary": [
+            "#6b1008"
+          ]
+        },
+        "hands": "bare",
+        "trappings": [
+          "bare",
+          "ember-sash",
+          "sigil-brand",
+          "ash-smear",
+          "smouldering-hands"
+        ],
+        "loadouts": [
+          {
+            "weapon": "none",
+            "offhand": "none",
+            "armor": {
+              "legs": {
+                "type": "cloth",
+                "style": "plain",
+                "colors": [
+                  "#1a1616",
+                  "#6b1008"
+                ]
+              }
+            }
+          }
+        ],
+        "waist": [
+          0.7,
+          0.9
+        ]
+      },
+      "colorations": [
+        {
+          "name": "sand",
+          "pattern": "standard",
+          "colors": {
+            "skin": "#c49a72",
+            "hair": "#141010",
+            "eyes": "#ff8a20"
+          },
+          "range": {
+            "skin": [
+              "#c49a72",
+              "#b08660"
+            ]
+          }
+        },
+        {
+          "name": "bronze",
+          "pattern": "standard",
+          "colors": {
+            "skin": "#a8784e",
+            "hair": "#141010",
+            "eyes": "#ff8a20"
+          },
+          "range": {
+            "skin": [
+              "#a8784e",
+              "#946a44"
+            ]
+          }
+        },
+        {
+          "name": "umber",
+          "pattern": "standard",
+          "colors": {
+            "skin": "#8c6a52",
+            "hair": "#141010",
+            "eyes": "#ff8a20"
+          },
+          "range": {
+            "skin": [
+              "#8c6a52",
+              "#7a5a44"
+            ]
+          }
+        },
+        {
+          "name": "dusk",
+          "pattern": "standard",
+          "colors": {
+            "skin": "#5e4434",
+            "hair": "#141010",
+            "eyes": "#ff8a20"
+          },
+          "range": {
+            "skin": [
+              "#5e4434",
+              "#4e382a"
+            ]
+          }
+        }
+      ],
+      "patterns": {
+        "standard": {
+          "areas": {
+            "skin": "skin",
+            "hair": "hair",
+            "eyes": "eyes"
+          }
+        }
+      }
+    },
+    "ember-initiate": {
+      "look": {
+        "people": "cult",
+        "eyeStyle": "glare",
+        "build": [
+          0.3,
+          0.6
+        ],
+        "limbs": [
+          0.3,
+          0.55
+        ],
+        "shoulders": [
+          0.6,
+          0.85
+        ],
+        "head": [
+          -0.251,
+          -0.125
+        ],
+        "ears": "round",
+        "hair": "bald",
+        "expression": [
+          "neutral",
+          "frown"
+        ],
+        "weapon": "none",
+        "offhand": "none",
+        "unarmed": "fist",
+        "colors": {
+          "primary": [
+            "#171414"
+          ],
+          "secondary": [
+            "#6b1008"
+          ]
+        },
+        "hands": "bare",
+        "trappings": [
+          "flame-robe",
+          "ember-sash",
+          "sigil-brand",
+          "ash-smear",
+          "burning-brand"
+        ],
+        "loadouts": [
+          {
+            "weapon": "none",
+            "offhand": "none",
+            "armor": {
+              "chest": {
+                "type": "cloth",
+                "style": "plain",
+                "colors": [
+                  "#171414",
+                  "#6b1008"
+                ]
+              }
+            }
+          }
+        ],
+        "waist": [
+          0.7,
+          0.9
+        ]
+      },
+      "colorations": [
+        {
+          "name": "sand",
+          "pattern": "standard",
+          "colors": {
+            "skin": "#c49a72",
+            "hair": "#141010",
+            "eyes": "#3a2418"
+          },
+          "range": {
+            "skin": [
+              "#c49a72",
+              "#b08660"
+            ]
+          }
+        },
+        {
+          "name": "bronze",
+          "pattern": "standard",
+          "colors": {
+            "skin": "#a8784e",
+            "hair": "#141010",
+            "eyes": "#3a2418"
+          },
+          "range": {
+            "skin": [
+              "#a8784e",
+              "#946a44"
+            ]
+          }
+        },
+        {
+          "name": "umber",
+          "pattern": "standard",
+          "colors": {
+            "skin": "#8c6a52",
+            "hair": "#141010",
+            "eyes": "#3a2418"
+          },
+          "range": {
+            "skin": [
+              "#8c6a52",
+              "#7a5a44"
+            ]
+          }
+        },
+        {
+          "name": "dusk",
+          "pattern": "standard",
+          "colors": {
+            "skin": "#5e4434",
+            "hair": "#141010",
+            "eyes": "#3a2418"
+          },
+          "range": {
+            "skin": [
+              "#5e4434",
+              "#4e382a"
+            ]
+          }
+        }
+      ],
+      "patterns": {
+        "standard": {
+          "areas": {
+            "skin": "skin",
+            "hair": "hair",
+            "eyes": "eyes"
+          }
+        }
+      }
+    },
+    "pyre-priest": {
+      "look": {
+        "people": "cult",
+        "eyeStyle": "glare",
+        "build": [
+          0.3,
+          0.6
+        ],
+        "limbs": [
+          0.3,
+          0.55
+        ],
+        "shoulders": [
+          0.6,
+          0.85
+        ],
+        "head": [
+          -0.251,
+          -0.125
+        ],
+        "ears": "round",
+        "hair": "bald",
+        "expression": [
+          "neutral",
+          "frown"
+        ],
+        "weapon": "none",
+        "offhand": "none",
+        "unarmed": "fist",
+        "colors": {
+          "primary": [
+            "#171414"
+          ],
+          "secondary": [
+            "#6b1008"
+          ]
+        },
+        "hands": "bare",
+        "trappings": [
+          "flame-robe",
+          "ember-sash",
+          "flame-headdress",
+          "flame-sigil",
+          "brass-bracers",
+          "smouldering-hands",
+          "brazier-staff"
+        ],
+        "loadouts": [
+          {
+            "weapon": "none",
+            "offhand": "none",
+            "armor": {
+              "chest": {
+                "type": "cloth",
+                "style": "plain",
+                "colors": [
+                  "#171414",
+                  "#6b1008"
+                ]
+              }
+            }
+          }
+        ],
+        "waist": [
+          0.7,
+          0.9
+        ]
+      },
+      "colorations": [
+        {
+          "name": "sand",
+          "pattern": "standard",
+          "colors": {
+            "skin": "#c49a72",
+            "hair": "#141010",
+            "eyes": "#ff8a20"
+          },
+          "range": {
+            "skin": [
+              "#c49a72",
+              "#b08660"
+            ]
+          }
+        },
+        {
+          "name": "bronze",
+          "pattern": "standard",
+          "colors": {
+            "skin": "#a8784e",
+            "hair": "#141010",
+            "eyes": "#ff8a20"
+          },
+          "range": {
+            "skin": [
+              "#a8784e",
+              "#946a44"
+            ]
+          }
+        },
+        {
+          "name": "umber",
+          "pattern": "standard",
+          "colors": {
+            "skin": "#8c6a52",
+            "hair": "#141010",
+            "eyes": "#ff8a20"
+          },
+          "range": {
+            "skin": [
+              "#8c6a52",
+              "#7a5a44"
+            ]
+          }
+        },
+        {
+          "name": "dusk",
+          "pattern": "standard",
+          "colors": {
+            "skin": "#5e4434",
+            "hair": "#141010",
+            "eyes": "#ff8a20"
+          },
+          "range": {
+            "skin": [
+              "#5e4434",
+              "#4e382a"
+            ]
+          }
+        }
+      ],
+      "patterns": {
+        "standard": {
+          "areas": {
+            "skin": "skin",
+            "hair": "hair",
+            "eyes": "eyes"
+          }
+        }
+      }
+    }
+  },
+  "people": "cult",
+  "pieces": [
+    "chest-cloth",
+    "chest-plate",
+    "legs-cloth",
+    "legs-leather"
+  ]
+}
