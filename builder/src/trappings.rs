@@ -167,7 +167,7 @@ pub const CULT_TRAPPINGS: [&str; 38] = [
 ];
 
 /// What a cultist of the flame wears (toon/ember.rs).
-pub const EMBER_TRAPPINGS: [&str; 10] = [
+pub const EMBER_TRAPPINGS: [&str; 14] = [
     "flame-robe",
     "ember-sash",
     "brass-bracers",
@@ -178,4 +178,8 @@ pub const EMBER_TRAPPINGS: [&str; 10] = [
     "flame-mask",
     "ember-hood",
     "flame-headdress",
+    "burning-brand",
+    "flame-sickle",
+    "censer-flail",
+    "brazier-staff",
 ];

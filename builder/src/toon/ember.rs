@@ -9,7 +9,7 @@
 //! with glowing cracks. The look's `trappings` lists them, as it does a void cultist's
 //! (toon/cult.rs).
 
-use std::f32::consts::TAU;
+use std::f32::consts::{PI, TAU};
 
 use glam::Vec3;
 
@@ -32,6 +32,13 @@ const BLAZE: [f32; 3] = [1.0, 0.55, 0.12];
 const BRASS: [f32; 3] = [0.72, 0.54, 0.22];
 const ASH: [f32; 3] = [0.5, 0.48, 0.46];
 const CHAR: [f32; 3] = [0.06, 0.05, 0.05];
+/// Old wood, darkened by smoke.
+const WOOD: [f32; 3] = [0.26, 0.16, 0.09];
+/// Blackened iron.
+const IRON: [f32; 3] = [0.17, 0.16, 0.16];
+
+/// What a cultist of the flame holds in the right hand, the first listed it has.
+pub(super) const HELD: [&str; 4] = ["burning-brand", "flame-sickle", "censer-flail", "brazier-staff"];
 
 /// Whether a look wears the flame cult's robe.
 pub(super) fn robed(look: &Look) -> bool {
@@ -105,6 +112,26 @@ pub(super) fn flame_hem(b: &mut Build, low: Vec3, r: (f32, f32), len: f32, [pelv
 }
 
 /// A steady scatter in 0..1 for `k` of a set marked `seed`, so the same look builds the same.
+/// A fire burning up from `at` along `up`, `r` wide: tongues of orange round a bright core.
+fn fire(b: &mut Build, at: Vec3, up: Vec3, r: f32, seed: u32, on: u16) {
+    let across = if up.y.abs() < 0.9 {
+        UP.cross(up).normalize()
+    } else {
+        X
+    };
+    let other = up.cross(across).normalize();
+    b.glowing = true;
+    for k in 0..7u32 {
+        let a = TAU * k as f32 / 7.0 + jit(seed, k);
+        let foot = at + (across * a.cos() + other * a.sin()) * (r * 0.55);
+        let lean = (across * a.cos() + other * a.sin()) * (r * 0.35);
+        let tall = r * (1.2 + 0.9 * jit(seed + 1, k));
+        cone(b, foot, foot + up * tall + lean, r * 0.32, r * 0.32, FLAME, on);
+    }
+    cone(b, at, at + up * (r * 2.4), r * 0.45, r * 0.45, BLAZE, on);
+    b.glowing = false;
+}
+
 fn jit(seed: u32, k: u32) -> f32 {
     let v = (seed.wrapping_mul(2_654_435_761) ^ k.wrapping_mul(40_503).wrapping_add(0x9e37))
         .wrapping_mul(2_246_822_519);
@@ -139,6 +166,9 @@ pub(super) fn dress(b: &mut Build, shape: &Shape, look: &Look, j: &Joints, c: &C
             k.wear(b, name);
         }
     }
+    if let Some(name) = HELD.into_iter().find(|n| has(n)) {
+        k.wear(b, name);
+    }
     b.glowing = false;
     b.region = BODY;
     b.part = BODY_PART;
@@ -168,6 +198,10 @@ impl Ember<'_> {
             "flame-mask" => self.mask(b),
             "ember-hood" => self.hood(b),
             "flame-headdress" => self.headdress(b),
+            "burning-brand" => self.burning_brand(b),
+            "flame-sickle" => self.flame_sickle(b),
+            "censer-flail" => self.censer_flail(b),
+            "brazier-staff" => self.brazier_staff(b),
             _ => {}
         }
         b.part = BODY_PART;
@@ -632,4 +666,164 @@ impl Ember<'_> {
             );
         }
     }
+
+    /// The right hand and its bone.
+    fn hand(&self) -> (Vec3, u16) {
+        (self.t.grip(-1.0), bone("hand_r"))
+    }
+
+    /// A burning brand: a smoke-dark club bound in brass, pitch-wrapped and alight at its head.
+    fn burning_brand(&self, b: &mut Build) {
+        let u = self.t.u * 1.35;
+        let (grip, hand) = self.hand();
+        let way = (FWD * 0.9 + UP * 0.45).normalize();
+        let head = grip + way * (0.75 * u);
+        chain(
+            b,
+            &[grip - way * (0.15 * u), head],
+            0.05 * u,
+            0.075 * u,
+            WOOD,
+            hand,
+        );
+        for f in [0.25f32, 0.55] {
+            let at = grip + way * (0.9 * u * f);
+            chain(
+                b,
+                &ring(at, X, way.cross(X).normalize(), 0.07 * u, 10),
+                0.018 * u,
+                0.018 * u,
+                BRASS,
+                hand,
+            );
+        }
+        b.egg(head, Vec3::new(0.11, 0.16, 0.11) * u, X, way, 0.1, CHAR, hand, 10);
+        fire(b, head + UP * (0.08 * u), UP, 0.16 * u, 3, hand);
+    }
+
+    /// A sickle with a blackened blade whose edge glows like iron fresh from the forge.
+    fn flame_sickle(&self, b: &mut Build) {
+        let u = self.t.u * 1.45;
+        let (grip, hand) = self.hand();
+        let way = Troll::ahead();
+        let top = grip + way * (0.3 * u);
+        chain(b, &[grip - way * (0.12 * u), top], 0.04 * u, 0.04 * u, WOOD, hand);
+        b.ball(top, Vec3::splat(0.05 * u), 0.0, BRASS, hand, 8);
+        // The blade curls up and over from the handle's top.
+        let side = way.cross(X).normalize();
+        let arc: Vec<Vec3> = (0..=8)
+            .map(|k| {
+                let a = 0.2 + 2.6 * k as f32 / 8.0;
+                top + way * (0.4 * u * a.sin()) + side * (0.4 * u * (1.0 - a.cos()))
+            })
+            .collect();
+        chain(b, &arc, 0.06 * u, 0.014 * u, IRON, hand);
+        let edge: Vec<Vec3> = arc
+            .iter()
+            .map(|p| *p + (*p - top).normalize() * (0.03 * u))
+            .collect();
+        b.glowing = true;
+        chain(b, &edge[1..], 0.015 * u, 0.006 * u, FLAME, hand);
+        b.glowing = false;
+    }
+
+    /// A censer on a chain: a brass cage of coals swung from a short handle, glowing through
+    /// its slots.
+    fn censer_flail(&self, b: &mut Build) {
+        let u = self.t.u * 1.45;
+        let (grip, hand) = self.hand();
+        let way = Troll::ahead();
+        let top = grip + way * (0.25 * u);
+        chain(b, &[grip - way * (0.1 * u), top], 0.04 * u, 0.04 * u, WOOD, hand);
+        let pot = top + way * (0.25 * u) - UP * (0.55 * u);
+        let links: Vec<Vec3> = (0..=6)
+            .map(|k| {
+                let f = k as f32 / 6.0;
+                top + (pot + UP * (0.14 * u) - top) * f - way * (0.06 * u * (f * PI).sin())
+            })
+            .collect();
+        chain(b, &links, 0.015 * u, 0.015 * u, IRON, hand);
+        b.glowing = true;
+        b.ball(pot, Vec3::splat(0.11 * u), 0.0, BLAZE, hand, 10);
+        b.glowing = false;
+        // The cage's ribs, and its lid.
+        for k in 0..6 {
+            let a = TAU * k as f32 / 6.0;
+            let out = X * a.cos() + FWD * a.sin();
+            let rib: Vec<Vec3> = (0..=6)
+                .map(|i| {
+                    let t = PI * i as f32 / 6.0;
+                    pot + UP * (0.14 * u * t.cos()) + out * (0.14 * u * t.sin())
+                })
+                .collect();
+            chain(b, &rib, 0.02 * u, 0.02 * u, BRASS, hand);
+        }
+        cone(
+            b,
+            pot + UP * (0.12 * u),
+            pot + UP * (0.24 * u),
+            0.07 * u,
+            0.07 * u,
+            BRASS,
+            hand,
+        );
+        fire(b, pot + UP * (0.15 * u), UP, 0.04 * u, 9, hand);
+    }
+
+    /// A tall staff of dark wood topped with a brass brazier, burning.
+    fn brazier_staff(&self, b: &mut Build) {
+        let u = self.t.u;
+        let (grip, hand) = self.hand();
+        let low = Vec3::new(grip.x, 0.0, grip.z + 0.1 * u);
+        let top = grip + UP * (2.4 * u) + FWD * (0.1 * u);
+        chain(b, &[low, top], 0.055 * u, 0.05 * u, WOOD, hand);
+        // Three brass arms hold up the bowl.
+        let u = u * 1.4;
+        let bowl = top + UP * (0.3 * u);
+        for k in 0..3 {
+            let a = TAU * k as f32 / 3.0 + 0.5;
+            let out = X * a.cos() + FWD * a.sin();
+            chain(
+                b,
+                &[
+                    top - UP * (0.1 * u),
+                    top + out * (0.12 * u) + UP * (0.1 * u),
+                    bowl + out * (0.2 * u),
+                ],
+                0.025 * u,
+                0.025 * u,
+                BRASS,
+                hand,
+            );
+        }
+        b.egg(
+            bowl,
+            Vec3::new(0.24, 0.18, 0.24) * u,
+            X,
+            UP,
+            -0.4,
+            BRASS,
+            hand,
+            12,
+        );
+        chain(
+            b,
+            &ring(bowl + UP * (0.1 * u), X, FWD, 0.24 * u, 14),
+            0.025 * u,
+            0.025 * u,
+            IRON,
+            hand,
+        );
+        fire(b, bowl + UP * (0.1 * u), UP, 0.22 * u, 5, hand);
+    }
+}
+
+/// A ring of `n` points round `c`, `r` out along `x` and `y`.
+fn ring(c: Vec3, x: Vec3, y: Vec3, r: f32, n: usize) -> Vec<Vec3> {
+    (0..=n)
+        .map(|k| {
+            let a = TAU * k as f32 / n as f32;
+            c + x * (a.cos() * r) + y * (a.sin() * r)
+        })
+        .collect()
 }
