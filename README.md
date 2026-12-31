@@ -38,6 +38,7 @@ hand it something, and change its features, colors and shape.
 - `bodies/<body>.glb` is a body, `pieces/<body>/<slot>-<type>.glb` an armor piece made for it,
   and `weapons/<kind>.glb` a weapon. The `.json` beside each holds what glTF has no place for.
   [FORMAT.md](FORMAT.md) says how they're laid out and how they go together.
+- `builder/` is the builder that makes them.
 - `index.html` is the viewer.
 
 Any tool that reads glTF opens the models: Blender, three.js, Babylon.js, Godot and others. To
@@ -48,3 +49,17 @@ dress a body, load a piece beside it and bind the piece's meshes to the body's b
 The models are the authority. Edit one in any tool, keeping the conventions in
 [FORMAT.md](FORMAT.md), and the game's import reads it back. WanderDelve builds its packages
 from these files with `wanderdelve-render import <this folder> --out <assets folder>`.
+
+## Making them again
+
+The models are made by the builder in [`builder/`](builder), a Rust crate used only to make
+them: a game reads the models, not the builder. It builds on `wanderdelve-models`, the reader
+WanderDelve draws them with. To write them again, over any changes made by hand:
+
+```sh
+cd builder
+cargo run --release -- <stock-models folder> <origins folder> ..
+```
+
+The stock-models package gives the bodies and clips, and the origins folder the origin records,
+stock-gameplay's `records/origins`.

@@ -85,6 +85,15 @@ A body's `.json` holds the origins under `origins`, each a `name` and a `look`: 
 `[least, most]` for each slider it sets, its height in meters, and for a feature the values its
 people have. A person of that origin has settings in those ranges.
 
+## Creature presets
+
+A body's `.json` also holds every creature drawn on a person's body under `presets`, by name,
+the same in each body: an orc, a cultist, a lich. Each has a `look`, like an origin's, and the
+`colorations` and `patterns` that paint it, as WanderDelve's body files have them
+([body.schema.json](https://github.com/wanderdelve/wander_delve/blob/main/schema/body.schema.json)).
+Heights are in meters, and a `bodyType` names the bodies it's drawn on: `broad`, `even` or
+`curved`.
+
 ## Clips
 
 Each body carries the clips as glTF animations, sampled 30 times a second. They turn bones and
@@ -104,6 +113,7 @@ hands; the game turns the hands to hold things.
   "height": 1.8288,
   "colorations": ["plain"],
   "origins": {"dwarf": {"name": "Dwarf", "look": {"height": [1.2192, 1.4021], "build": [0.6, 1]}}},
+  "presets": {"orc": {"look": {"build": [0.65, 0.9], "jaw": [0.7, 1]}, "colorations": [], "patterns": {}}},
   "game": {}
 }
 ```
