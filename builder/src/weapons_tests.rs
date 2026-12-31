@@ -112,3 +112,54 @@ fn items_are_sized_partly_to_whoever_carries_them() {
     assert!((item_size(3.4) - 0.75).abs() < 0.01, "{}", item_size(3.4));
     assert!(item_size(7.0) > 1.0);
 }
+
+#[test]
+fn items_made_from_their_models_are_the_items_built() {
+    use super::export::export_weapon;
+    use super::held::{from_model, items_with};
+    let models: std::collections::HashMap<String, super::gltf::Model> =
+        [("axe", "crude"), ("shield", "fine")]
+            .into_iter()
+            .map(|(k, s)| {
+                let file = super::gltf::write(&export_weapon(k, s).unwrap());
+                (format!("{k}-{s}"), super::gltf::read(&file).unwrap())
+            })
+            .collect();
+    let look = Look::from_value(&serde_json::json!({
+        "weapon": "axe", "weaponStyle": "crude", "offhand": "shield",
+        "colors": {"steel": "#9098a0", "wood": "#704828", "metal": "#b09040", "primary": "#2050a0"},
+    }));
+    // Each item made from its model, as a game holds it.
+    let from_files = |kind: &str, colors, style: &str| {
+        models
+            .get(&format!("{kind}-{style}"))
+            .map(|m| from_model(m, colors))
+    };
+    let (built, made) = (items(&look), items_with(&look, &from_files));
+    assert_eq!(built.len(), 2);
+    for (a, b) in built.iter().zip(&made) {
+        assert_eq!((&a.in_hand, &a.away), (&b.in_hand, &b.away));
+        assert_eq!(a.positions.len(), b.positions.len());
+        // A file keeps corners to a float's precision, so a rare corner hashes to another dent;
+        // and a face seen edge-on from inside can be wound either way once dented, so faces are
+        // held as sets of corners.
+        let faces = |p: &[f64], c: &[f64]| -> Vec<Vec<[i64; 6]>> {
+            (0..p.len() / 9)
+                .map(|f| {
+                    let mut corners: Vec<[i64; 6]> = (0..3)
+                        .map(|k| {
+                            let i = (f * 3 + k) * 3;
+                            [p[i], p[i + 1], p[i + 2], c[i], c[i + 1], c[i + 2]]
+                                .map(|v| (v * 1e4).round() as i64)
+                        })
+                        .collect();
+                    corners.sort();
+                    corners
+                })
+                .collect()
+        };
+        let (fa, fb) = (faces(&a.positions, &a.colors), faces(&b.positions, &b.colors));
+        let apart = fa.iter().zip(&fb).filter(|(x, y)| x != y).count();
+        assert!(apart * 50 <= fa.len(), "{apart} of {} faces apart", fa.len());
+    }
+}
