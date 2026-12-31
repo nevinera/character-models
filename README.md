@@ -35,7 +35,8 @@ hand it something, and change its features, colors and shape.
 
 - `manifest.json` lists every file, with its kind (`body`, `piece` or `weapon`) and, for a
   piece, its body, slot and type.
-- `bodies/<body>.glb` is a body, `pieces/<body>/<slot>-<type>.glb` an armor piece made for it,
+- `bodies/<body>.glb` is a body, and `bodies/<people>-<body>.glb` one of a people such as orcs,
+  offering only what they wear. `pieces/<body>/<slot>-<type>.glb` is an armor piece made for it,
   and `weapons/<kind>.glb` a weapon. The `.json` beside each holds what glTF has no place for.
   [FORMAT.md](FORMAT.md) says how they're laid out and how they go together.
 - `builder/` is the builder that makes them.

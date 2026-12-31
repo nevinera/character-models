@@ -94,9 +94,17 @@ the same in each body: an orc, a cultist, a lich. Each has a `look`, like an ori
 Heights are in meters, and a `bodyType` names the bodies it's drawn on: `broad`, `even` or
 `curved`.
 
+## Peoples
+
+Each people has bodies of its own, offering only what its creatures wear, so no file carries every
+people's options. The plain people's are `bodies/<body>.glb`, and they offer every option players
+pick from. Another people's are `bodies/<people>-<body>.glb`, its `.json` naming its `people` and
+the `pieces` it wears, `<slot>-<type>`. Every people wears the plain people's pieces: a people's
+skeleton is the plain one, with any tail or wing bones after it.
+
 ## Clips
 
-Each body carries the clips as glTF animations, sampled 30 times a second. They turn bones and
+The plain people's bodies carry the clips as glTF animations, sampled 30 times a second. They turn bones and
 move the pelvis. A piece has none: it follows the body's bones. The clips are made for empty
 hands; the game turns the hands to hold things.
 
@@ -119,6 +127,7 @@ hands; the game turns the hands to hold things.
 ```
 
 - `height` is in meters.
+- Another people's body names its `people` and the `pieces` it wears.
 - A piece's names its `body`, `slot`, `type`, `styles`, `replaces` and `covers`. A weapon's
   names its `type`, `styles` and the `hands` it can be held in.
 - `game` holds what WanderDelve needs besides: the sliders, paints, options, bone moves, and each
