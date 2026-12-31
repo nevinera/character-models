@@ -882,7 +882,7 @@ fn a_headless_body_carries_its_head_in_its_left_hand() {
 
 #[test]
 fn every_trolls_trapping_is_built_on_a_persons_bones() {
-    use super::look::TRAPPINGS;
+    use crate::trappings::TRAPPINGS;
     let mesh = |v: serde_json::Value| person_mesh(&look(v));
     let plain = mesh(json!({"body": "troll"}));
     for t in TRAPPINGS {
@@ -910,7 +910,7 @@ fn every_trolls_trapping_is_built_on_a_persons_bones() {
 
 #[test]
 fn every_orcs_trapping_is_built_on_a_persons_bones() {
-    use super::look::ORC_TRAPPINGS;
+    use crate::trappings::ORC_TRAPPINGS;
     let mesh = |v: serde_json::Value| person_mesh(&look(v));
     let plain = mesh(json!({}));
     for t in ORC_TRAPPINGS.iter().filter(|t| **t != "bare") {
@@ -948,7 +948,7 @@ fn every_orcs_trapping_is_built_on_a_persons_bones() {
 
 #[test]
 fn every_ogres_trapping_is_built_on_a_persons_bones() {
-    use super::look::OGRE_TRAPPINGS;
+    use crate::trappings::OGRE_TRAPPINGS;
     let mesh = |v: serde_json::Value| person_mesh(&look(v));
     let plain = mesh(json!({}));
     for t in OGRE_TRAPPINGS.iter().filter(|t| **t != "fat") {
@@ -1054,7 +1054,7 @@ fn a_built_bodys_skin_carries_its_colorations_shader_marks_and_nothing_else_does
 
 #[test]
 fn every_goblins_trapping_is_built_on_a_persons_bones() {
-    use super::look::GOBLIN_TRAPPINGS;
+    use crate::trappings::GOBLIN_TRAPPINGS;
     let mesh = |v: serde_json::Value| person_mesh(&look(v));
     let plain = mesh(json!({"body": "goblin"}));
     for t in GOBLIN_TRAPPINGS {
@@ -1126,7 +1126,7 @@ fn a_trolls_nose_ears_hands_and_youth_change_its_shape() {
 
 #[test]
 fn every_cult_trapping_is_built_on_a_persons_bones() {
-    use super::look::CULT_TRAPPINGS;
+    use crate::trappings::CULT_TRAPPINGS;
     let mesh = |v: serde_json::Value| person_mesh(&look(v));
     let plain = mesh(json!({}));
     for t in CULT_TRAPPINGS {
@@ -1337,3 +1337,4 @@ fn a_skeleton_trailing_away_below_the_hips_has_no_leg_bones_and_its_trail_is_a_p
     assert!(has(&standing, "leg-bones") && !has(&standing, "trail"));
     assert!(has(&trailing, "trail") && !has(&trailing, "leg-bones"));
 }
+

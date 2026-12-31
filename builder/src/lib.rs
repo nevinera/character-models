@@ -14,6 +14,7 @@ pub mod head;
 pub mod people;
 pub mod source;
 pub mod toon;
+pub mod trappings;
 pub mod weapon_builder;
 
 #[cfg(test)]

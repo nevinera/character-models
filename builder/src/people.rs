@@ -30,6 +30,7 @@ use super::look::{self, Look};
 use super::paint::Painter;
 use super::rules::HEIGHTS;
 use super::source::{Coloration, LICENSE, METERS, gltf};
+use super::trappings;
 
 pub use wanderdelve_models::files::BODY_TYPES;
 
@@ -224,11 +225,11 @@ pub fn people(bodies: &Bodies, baked: Option<&Baked>, origins: &[Origin]) -> Vec
     let mut all: Vec<Choice> = choices();
     all.extend(armor_choices(&["tattered", "savage"]));
     for set in [
-        &look::CULT_TRAPPINGS[..],
-        &look::ORC_TRAPPINGS,
-        &look::GOBLIN_TRAPPINGS,
-        &look::OGRE_TRAPPINGS,
-        &look::TRAPPINGS,
+        &trappings::CULT_TRAPPINGS[..],
+        &trappings::ORC_TRAPPINGS,
+        &trappings::GOBLIN_TRAPPINGS,
+        &trappings::OGRE_TRAPPINGS,
+        &trappings::TRAPPINGS,
     ] {
         all.extend(trapping_choices(set));
     }
