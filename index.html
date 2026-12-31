@@ -39,6 +39,7 @@
   <h2>Body</h2>
   <label>Body type <select id="body"></select></label>
   <label>Origin <select id="origin"></select></label>
+  <label>Creature <select id="creature"></select></label>
   <h2>Outfit</h2>
   <div id="outfit"></div>
   <h2>Held</h2>
@@ -183,14 +184,16 @@ async function build() {
   const on = new Map();
   for (const [name, m] of body.meshes) if (!name.includes("|")) on.set(name, m);
   const base = (n) => n.split("|")[0];
-  const picks = (key, value) => key.includes("+")
-    ? key.split("+").every((k, i) => state.picks[k] === value.split("+")[i])
-    : state.picks[key] === value;
+  // A list's features, such as trappings, are all picked at once.
+  const has = (k, v) => [state.picks[k]].flat().includes(v);
+  const picks = (key, value) => key.split("+").every((k, i) => has(k, value.split("+")[i]));
   const covered = [];
+  let carried = null;
   for (const o of body.meta.game.options) {
     if (!picks(o.key, o.value)) continue;
     o.hides.forEach((h) => on.delete(h));
     o.parts.forEach((p) => on.set(base(p), body.meshes.get(p)));
+    if (o.carries) carried = o.carries;
   }
   for (const [slot, piece] of Object.entries(worn)) {
     const name = `${slot}-${state.armor[slot].type}`;
@@ -206,6 +209,7 @@ async function build() {
   covered.forEach((c) => on.delete(c));
   const shown = new Set(on.values());
   root.children.forEach((c) => { if (!c.isBone) c.visible = shown.has(c); });
+  root.children.forEach((c) => { if (!c.isBone) carry(c, carried); });
 
   for (const [hand, item] of Object.entries(held)) {
     const kind = item.meta.type;
@@ -235,11 +239,50 @@ async function build() {
     options($("clip"), [["", "(rest pose)"], ...named(clips)], state.clip);
   }
   play();
-  $("name").textContent = `${state.body}${state.origin ? ` (${body.meta.origins[state.origin].name})` : ""}`;
+  const what = state.origin ? body.meta.origins[state.origin].name : $("creature").value;
+  $("name").textContent = `${state.body}${what ? ` (${what})` : ""}`;
   $("download").href = bodyEntry.model;
   shape();
   paint();
   shading();
+}
+
+// A part carried in a hand, as a headless body carries its head, put there as the game puts it:
+// each corner its bone or one below it moves most, moved so the bone's place, `up` above it,
+// sits `reach` past the hand along its forearm and `out` ahead, and held to the hand alone.
+function carry(part, c) {
+  part?.traverse((m) => {
+    if (!m.isSkinnedMesh) return;
+    m.userData.plain ??= m.geometry;
+    m.geometry = m.userData.plain;
+    if (!c) return;
+    const bones = m.skeleton.bones;
+    const find = (name) => bones.findIndex((b) => b.name === name);
+    const bone = find(c.bone), hand = find(c.hand);
+    const arm = bones.indexOf(bones[hand]?.parent);
+    if (bone < 0 || hand < 0 || arm < 0) return;
+    // Where each bone rests, from the skin's bind.
+    const rest = (i) => new THREE.Vector3().setFromMatrixPosition(m.skeleton.boneInverses[i].clone().invert());
+    const [h, a, b] = [rest(hand), rest(arm), rest(bone)];
+    const fore = h.clone().sub(a).normalize();
+    const by = h.clone().addScaledVector(fore, c.reach).add(new THREE.Vector3(0, 0, c.out))
+      .sub(b.add(new THREE.Vector3(0, c.up, 0)));
+    const below = (i) => { for (let x = bones[i]; x; x = x.parent) if (x === bones[bone]) return true; return false; };
+    const g = m.geometry = (m.userData.moved ??= m.geometry.clone());
+    if (g.userData.carried) return;
+    g.userData.carried = true;
+    const at = g.attributes.position, joints = g.attributes.skinIndex, weights = g.attributes.skinWeight;
+    for (let i = 0; i < at.count; i++) {
+      let most = 0;
+      for (let k = 1; k < 4; k++) if (weights.getComponent(i, k) > weights.getComponent(i, most)) most = k;
+      if (!below(joints.getComponent(i, most))) continue;
+      at.setXYZ(i, at.getX(i) + by.x, at.getY(i) + by.y, at.getZ(i) + by.z);
+      joints.setXYZW(i, hand, 0, 0, 0);
+      weights.setXYZW(i, 1, 0, 0, 0);
+    }
+    at.needsUpdate = joints.needsUpdate = weights.needsUpdate = true;
+    g.computeBoundingSphere();
+  });
 }
 
 // Faceted draws every face flat, as the game's option does; else the files' own normals shade
@@ -403,6 +446,70 @@ $("origin").addEventListener("change", () => {
   }
   for (const [k, s] of Object.entries(featureInputs)) s.value = state.picks[k] ?? "";
   build();
+});
+// A creature drawn on a person's body: a preset, the same in each body. Picking one sets what
+// the controls here can show, close to the game's own look: each range at its middle, each
+// choice its first, its first coloration and loadout.
+const LISTS = ["face", "jewelry", "trappings"];
+const presets = firstBody.meta.presets ?? {};
+options($("creature"), [["", "(none)"], ...Object.keys(presets).sort().map((n) => [n, n])], "");
+const first = (v) => (Array.isArray(v) && !(v.length && Array.isArray(v[0])) ? v[0] : v);
+$("creature").addEventListener("change", () => {
+  const name = $("creature").value;
+  const preset = presets[name];
+  state.origin = "";
+  $("origin").value = "";
+  state.sliders = {};
+  state.height = null;
+  state.picks = {};
+  state.colors = { ...COLORS };
+  for (const slot of SLOTS) state.armor[slot] = { type: "", style: "fine" };
+  state.main = state.off = "";
+  state.make = "fine";
+  if (preset) {
+    const look = preset.look;
+    for (const [k, v] of Object.entries(look)) {
+      const middle = Array.isArray(v) && typeof v[0] === "number" ? (v[0] + v[1]) / 2 : null;
+      if (k === "height" && middle !== null) state.height = middle;
+      else if (k in firstBody.meta.game.sliders && middle !== null) state.sliders[k] = middle;
+      // A yes for a slider is all of it, and for a feature its one value, as headless is carried.
+      else if (k in firstBody.meta.game.sliders && v === true) state.sliders[k] = 1;
+      else if (v === true && valuesOf(k).length === 1) state.picks[k] = valuesOf(k)[0];
+      else if (LISTS.includes(k)) state.picks[k] = [v].flat();
+      else if (keys.includes(k)) state.picks[k] = first(v);
+    }
+    if (look.bodyType) state.body = first(look.bodyType);
+    const colors = { ...(preset.colorations?.[0]?.colors ?? {}) };
+    for (const [k, v] of Object.entries(look.colors ?? {})) colors[k] ??= first(v);
+    for (const [k, v] of Object.entries(colors)) if (k in state.colors && typeof v === "string") state.colors[k] = v;
+    const gear = look.loadouts?.[0] ?? look;
+    const weapon = first(gear.weapon), offhand = first(gear.offhand);
+    const holds = (hand, type) => listed.some((e) => e.kind === "weapon" && e.type === type && e.hands.includes(hand));
+    if (weapon && holds("main", weapon)) state.main = weapon;
+    if (offhand && holds("off", offhand)) state.off = offhand;
+    state.make = first(gear.weaponStyle) ?? "fine";
+    for (const [slot, piece] of Object.entries(gear.armor ?? {})) {
+      if (!SLOTS.includes(slot)) continue;
+      state.armor[slot] = { type: first(piece.type), style: first(piece.style) ?? "fine" };
+      if (piece.colors) [state.colors["armor main"], state.colors["armor trim"]] = piece.colors;
+    }
+  }
+  for (const [n, input] of Object.entries(sliderInputs)) {
+    input.value = n === "height" ? (state.height ?? firstBody.meta.height) : (state.sliders[n] ?? firstBody.meta.game.sliders[n]);
+  }
+  for (const [k, sel] of Object.entries(featureInputs)) sel.value = [state.picks[k]].flat()[0] ?? "";
+  for (const slot of SLOTS) {
+    $(`${slot}-type`).value = state.armor[slot].type;
+    $(`${slot}-style`).value = state.armor[slot].style;
+  }
+  for (const id of ["main", "off", "make", "body"]) $(id).value = state[id];
+  for (const input of $("colors").querySelectorAll("input")) {
+    const n = input.parentElement.firstChild.textContent;
+    input.value = state.colors[n] ?? ARMOR[n];
+  }
+  mixer = null;
+  build();
+  state.creature = name;
 });
 $("body").addEventListener("change", () => { state.body = $("body").value; mixer = null; build(); });
 $("clip").addEventListener("change", () => { state.clip = $("clip").value; play(); });
