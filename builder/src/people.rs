@@ -226,6 +226,7 @@ pub fn people(bodies: &Bodies, baked: Option<&Baked>, origins: &[Origin]) -> Vec
     all.extend(armor_choices(&["tattered", "savage"]));
     for set in [
         &trappings::CULT_TRAPPINGS[..],
+        &trappings::EMBER_TRAPPINGS,
         &trappings::ORC_TRAPPINGS,
         &trappings::GOBLIN_TRAPPINGS,
         &trappings::OGRE_TRAPPINGS,

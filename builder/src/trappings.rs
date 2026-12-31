@@ -165,3 +165,17 @@ pub const CULT_TRAPPINGS: [&str; 38] = [
     "bone-saw",
     "ritual-knife",
 ];
+
+/// What a cultist of the flame wears (toon/ember.rs).
+pub const EMBER_TRAPPINGS: [&str; 10] = [
+    "flame-robe",
+    "ember-sash",
+    "brass-bracers",
+    "flame-sigil",
+    "sigil-brand",
+    "ash-smear",
+    "smouldering-hands",
+    "flame-mask",
+    "ember-hood",
+    "flame-headdress",
+];

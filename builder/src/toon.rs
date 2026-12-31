@@ -15,6 +15,7 @@ use super::mesh::{Paint, Wear, dent, worn};
 use super::rules::{eye_style_of, head_size, slide};
 
 pub mod cult;
+pub mod ember;
 mod extras;
 pub mod goblin;
 pub mod ogre;
@@ -1064,6 +1065,7 @@ pub fn person_regions(look: &Look) -> (BodyMesh, Vec<u8>) {
         horn: color("horn", [0.85, 0.8, 0.69]),
         bare_feet: false,
         long_robe: false,
+        flame_robe: false,
         reptile: false,
     };
     // A wraith shows no flesh: what would be bare is the dark of its robe.
@@ -1090,6 +1092,18 @@ pub fn person_regions(look: &Look) -> (BodyMesh, Vec<u8>) {
             shirt: colors.skin,
             trousers: [0.13, 0.11, 0.1],
             long_robe: true,
+            bare_feet: true,
+            ..colors
+        }
+    } else {
+        colors
+    };
+    // A flame cultist's robe goes over bare forearms, dark trousers and bare feet.
+    let colors = if ember::robed(look) {
+        Colors {
+            shirt: colors.skin,
+            trousers: [0.1, 0.08, 0.08],
+            flame_robe: true,
             bare_feet: true,
             ..colors
         }
@@ -1289,6 +1303,9 @@ struct Colors {
     /// A cultist's habit: a straight sack of a robe to mid-shin, grimed toward its hem and torn
     /// to strips there, over bare arms and legs bound in rags.
     long_robe: bool,
+    /// A flame cultist's robe: soot black to the knee, dyed red then orange to a hem cut into
+    /// tongues of flame, over bare forearms and feet.
+    flame_robe: bool,
     /// A reptile's legs: heavy thighs, slim shins and clawed feet, never in boots.
     reptile: bool,
 }
@@ -1435,6 +1452,7 @@ fn parts(shape: &Shape, look: &Look, armor: &Armor, c: &Colors) -> Build {
     orc::dress(&mut b, shape, look, &j, c);
     ogre::dress(&mut b, shape, look, &j, c);
     cult::dress(&mut b, shape, look, &j, c);
+    ember::dress(&mut b, shape, look, &j, c);
     scaled::dress(&mut b, shape, look, &j, c);
     b
 }
@@ -1627,6 +1645,7 @@ fn torso(b: &mut Build, shape: &Shape, j: &Joints, armor: &Armor, c: &Colors, ne
     if let Some(p) = chest {
         let (to, flare, hem) = match p.kind {
             Kind::Cloth if c.long_robe => (j.knee.y - shape.shin * 0.45, 0.15, 0.0),
+            Kind::Cloth if c.flame_robe => (j.knee.y - shape.shin * 0.38, 0.3, 0.0),
             Kind::Cloth => (j.knee.y - shape.shin * 0.5, 0.5, 0.08),
             Kind::Chain => (j.hip.y - shape.thigh * 0.45, 0.18, 0.0),
             Kind::Plate => (j.hip.y - shape.thigh * 0.25, 0.25, 0.3),
@@ -1651,7 +1670,12 @@ fn torso(b: &mut Build, shape: &Shape, j: &Joints, armor: &Armor, c: &Colors, ne
             )
         }));
         let ragged = p.kind == Kind::Cloth && c.long_robe;
-        let mut rings: Vec<f32> = vec![0.0, 0.25, 0.5, 0.75, 1.0 - hem, 1.0];
+        let flaming = p.kind == Kind::Cloth && c.flame_robe;
+        let mut rings: Vec<f32> = if flaming {
+            (0..=12).map(|k| k as f32 / 12.0).collect()
+        } else {
+            vec![0.0, 0.25, 0.5, 0.75, 1.0 - hem, 1.0]
+        };
         rings.dedup_by(|a, b| (*a - *b).abs() < 1e-3);
         b.tube(
             start,
@@ -1663,6 +1687,7 @@ fn torso(b: &mut Build, shape: &Shape, j: &Joints, armor: &Armor, c: &Colors, ne
             move |f| match () {
                 _ if f > 1.0 - hem => p.trim,
                 _ if ragged => shade(p.main, 1.0 - 0.4 * f * f),
+                _ if flaming => ember::dyed(f),
                 _ => p.main,
             },
             move |_| one(pelvis),
@@ -1672,6 +1697,11 @@ fn torso(b: &mut Build, shape: &Shape, j: &Joints, armor: &Armor, c: &Colors, ne
         if ragged {
             let low = Vec3::new(start.x, to, start.z);
             cult::ragged_skirt(b, start, low, (rx, rz), flare, p.main, [pelvis, tl, tr]);
+        }
+        if flaming {
+            let low = Vec3::new(start.x, to, start.z);
+            let hem = (rx * (1.0 + flare), rz * (1.0 + flare));
+            ember::flame_hem(b, low, hem, (start.y - to) * 0.28, [pelvis, tl, tr]);
         }
     }
     b.part = BODY_PART;

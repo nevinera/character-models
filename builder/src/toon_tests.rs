@@ -1338,3 +1338,38 @@ fn a_skeleton_trailing_away_below_the_hips_has_no_leg_bones_and_its_trail_is_a_p
     assert!(has(&trailing, "trail") && !has(&trailing, "leg-bones"));
 }
 
+#[test]
+fn every_flame_cult_trapping_is_built_on_a_persons_bones() {
+    use crate::trappings::EMBER_TRAPPINGS;
+    let mesh = |v: serde_json::Value| person_mesh(&look(v));
+    let plain = mesh(json!({}));
+    for t in EMBER_TRAPPINGS {
+        let m = mesh(json!({"trappings": [t]}));
+        assert_ne!(m.positions, plain.positions, "{t} changes nothing");
+        assert!(m.positions.iter().all(|v| v.is_finite()), "{t}: not finite");
+        assert!(
+            m.skin_index.iter().all(|&b| (b as usize) < m.bones.len()),
+            "{t}: off its bones"
+        );
+    }
+}
+
+#[test]
+fn a_flame_robe_is_dyed_to_its_hem_and_its_hem_burns() {
+    let robe = json!({"chest": {"type": "cloth", "colors": ["#171414", "#6b1008"]}});
+    let mesh = |t: &[&str]| person_mesh(&look(json!({"armor": robe, "trappings": t})));
+    let (plain, flame) = (mesh(&[]), mesh(&["flame-robe"]));
+    let glowing = |m: &BodyMesh| m.glows.iter().filter(|g| **g).count();
+    // The tongues of its hem glow at their tips.
+    assert!(glowing(&flame) > glowing(&plain));
+    // It's dyed orange at the hem, which a plain robe isn't.
+    let orange = |m: &BodyMesh| {
+        m.colors
+            .chunks(3)
+            .any(|c| (c[0] - 0.85).abs() < 0.02 && c[2] < 0.1)
+    };
+    assert!(orange(&flame) && !orange(&plain));
+    // And its hem hangs lower than a plain robe's, in tongues.
+    let lowest = |m: &BodyMesh| m.positions.chunks(3).map(|p| p[1]).fold(f32::MAX, f32::min);
+    assert!(lowest(&flame) <= lowest(&plain));
+}
