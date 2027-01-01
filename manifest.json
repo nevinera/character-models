@@ -893,6 +893,66 @@
     {
       "name": "broad",
       "kind": "body",
+      "model": "bodies/outlaw-broad.glb",
+      "meta": "bodies/outlaw-broad.json",
+      "people": "outlaw",
+      "pieces": [
+        "chest-chain",
+        "chest-cloth",
+        "chest-leather",
+        "chest-plate",
+        "hands-leather",
+        "head-chain",
+        "legs-chain",
+        "legs-cloth",
+        "legs-leather",
+        "shoulders-leather",
+        "shoulders-plate"
+      ]
+    },
+    {
+      "name": "even",
+      "kind": "body",
+      "model": "bodies/outlaw-even.glb",
+      "meta": "bodies/outlaw-even.json",
+      "people": "outlaw",
+      "pieces": [
+        "chest-chain",
+        "chest-cloth",
+        "chest-leather",
+        "chest-plate",
+        "hands-leather",
+        "head-chain",
+        "legs-chain",
+        "legs-cloth",
+        "legs-leather",
+        "shoulders-leather",
+        "shoulders-plate"
+      ]
+    },
+    {
+      "name": "curved",
+      "kind": "body",
+      "model": "bodies/outlaw-curved.glb",
+      "meta": "bodies/outlaw-curved.json",
+      "people": "outlaw",
+      "pieces": [
+        "chest-chain",
+        "chest-cloth",
+        "chest-leather",
+        "chest-plate",
+        "hands-leather",
+        "head-chain",
+        "legs-chain",
+        "legs-cloth",
+        "legs-leather",
+        "shoulders-leather",
+        "shoulders-plate"
+      ]
+    },
+    {
+      "name": "broad",
+      "kind": "body",
       "model": "bodies/troll-broad.glb",
       "meta": "bodies/troll-broad.json",
       "people": "troll",
