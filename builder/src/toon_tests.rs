@@ -1373,3 +1373,33 @@ fn a_flame_robe_is_dyed_to_its_hem_and_its_hem_burns() {
     let lowest = |m: &BodyMesh| m.positions.chunks(3).map(|p| p[1]).fold(f32::MAX, f32::min);
     assert!(lowest(&flame) <= lowest(&plain));
 }
+
+#[test]
+fn every_outlaw_trapping_is_built_on_a_persons_bones() {
+    use crate::trappings::OUTLAW_TRAPPINGS;
+    let mesh = |v: serde_json::Value| person_mesh(&look(v));
+    let plain = mesh(json!({}));
+    for t in OUTLAW_TRAPPINGS {
+        let m = mesh(json!({"trappings": [t]}));
+        assert_ne!(m.positions, plain.positions, "{t} changes nothing");
+        assert!(m.positions.iter().all(|v| v.is_finite()), "{t}: not finite");
+        assert!(
+            m.skin_index.iter().all(|&b| (b as usize) < m.bones.len()),
+            "{t}: off its bones"
+        );
+    }
+}
+
+#[test]
+fn a_peg_leg_and_a_hook_cut_away_what_they_replace() {
+    let cuts = |t: &str| crate::toon::cut_bones(&look(json!({"trappings": [t]})));
+    assert_eq!(cuts("peg-leg"), vec!["calf_r".to_string()]);
+    assert_eq!(cuts("hook-hand"), vec!["hand_l".to_string()]);
+    assert!(cuts("tricorn").is_empty());
+}
+
+#[test]
+fn an_outlaws_band_colour_is_its_paint() {
+    let mesh = |c: &str| person_mesh(&look(json!({"trappings": ["tabard"], "colors": {"paint": c}})));
+    assert_ne!(mesh("#808080").colors, mesh("#a02020").colors);
+}

@@ -20,6 +20,7 @@ mod extras;
 pub mod goblin;
 pub mod ogre;
 pub mod orc;
+pub mod outlaw;
 pub mod scaled;
 mod taur;
 pub mod troll;
@@ -1184,6 +1185,12 @@ pub fn cut_bones(look: &Look) -> Vec<String> {
         if cult::lost_leg(look, side) {
             out.push(format!("thigh_{side}"));
         }
+        if outlaw::peg_leg(look, side) {
+            out.push(format!("calf_{side}"));
+        }
+        if outlaw::hook_hand(look, side) {
+            out.push(format!("hand_{side}"));
+        }
     }
     out
 }
@@ -1429,14 +1436,23 @@ fn parts(shape: &Shape, look: &Look, armor: &Armor, c: &Colors) -> Build {
     b.part = BODY_PART;
     for side in ["l", "r"] {
         if !cult::lost_arm(look, side) {
-            arm(&mut b, shape, &j, armor, c, side, troll::bare_handed(look));
+            arm(
+                &mut b,
+                shape,
+                &j,
+                armor,
+                c,
+                side,
+                troll::bare_handed(look),
+                outlaw::hook_hand(look, side),
+            );
         }
         if !undead::trails(look)
             && !scaled::slithers(look)
             && !taur::four_legged(look)
             && !cult::lost_leg(look, side)
         {
-            leg(&mut b, shape, &j, armor, c, side);
+            leg(&mut b, shape, &j, armor, c, side, outlaw::peg_leg(look, side));
         }
     }
     if undead::trails(look) {
@@ -1453,6 +1469,7 @@ fn parts(shape: &Shape, look: &Look, armor: &Armor, c: &Colors) -> Build {
     ogre::dress(&mut b, shape, look, &j, c);
     cult::dress(&mut b, shape, look, &j, c);
     ember::dress(&mut b, shape, look, &j, c);
+    outlaw::dress(&mut b, shape, look, &j, c);
     scaled::dress(&mut b, shape, look, &j, c);
     b
 }
@@ -1791,7 +1808,18 @@ fn torso(b: &mut Build, shape: &Shape, j: &Joints, armor: &Armor, c: &Colors, ne
 }
 
 /// An arm: its sleeve and shoulder armor, a bare forearm, its glove's cuff and its hand.
-fn arm(b: &mut Build, shape: &Shape, j: &Joints, armor: &Armor, c: &Colors, side: &str, bare: bool) {
+/// `hooked` leaves the hand off, for an iron hook in its place (toon/outlaw.rs).
+#[allow(clippy::too_many_arguments)]
+fn arm(
+    b: &mut Build,
+    shape: &Shape,
+    j: &Joints,
+    armor: &Armor,
+    c: &Colors,
+    side: &str,
+    bare: bool,
+    hooked: bool,
+) {
     let (x, up, fwd) = (Vec3::X, Vec3::Y, Vec3::Z);
     let s = if side == "l" { 1.0 } else { -1.0 };
     let m = |v: Vec3| Vec3::new(v.x * s, v.y, v.z);
@@ -1887,22 +1915,24 @@ fn arm(b: &mut Build, shape: &Shape, j: &Joints, armor: &Armor, c: &Colors, side
     let dir = m(j.fore);
     let hr = shape.hand * if is(hands, Kind::Plate) { 1.12 } else { 1.0 };
     b.mail = is(hands, Kind::Chain);
-    b.egg(
-        wri + dir * (hr * 0.55),
-        Vec3::new(hr * 0.42, hr * 0.55, hr * 0.32),
-        fwd.cross(dir).normalize(),
-        dir,
-        0.0,
-        glove,
-        jh,
-        10,
-    );
-    b.mail = false;
-    // Savage gloves have bone spikes out of the back of the hand.
-    if hands.is_some_and(|p| p.style == Style::Savage) {
-        for k in [0.2f32, 0.6] {
-            let base = wri + dir * (hr * k) + x * (s * hr * 0.35);
-            b.spike(base, x * s + dir * 0.3, hr * 0.8, hr * 0.17, jh);
+    if !hooked {
+        b.egg(
+            wri + dir * (hr * 0.55),
+            Vec3::new(hr * 0.42, hr * 0.55, hr * 0.32),
+            fwd.cross(dir).normalize(),
+            dir,
+            0.0,
+            glove,
+            jh,
+            10,
+        );
+        b.mail = false;
+        // Savage gloves have bone spikes out of the back of the hand.
+        if hands.is_some_and(|p| p.style == Style::Savage) {
+            for k in [0.2f32, 0.6] {
+                let base = wri + dir * (hr * k) + x * (s * hr * 0.35);
+                b.spike(base, x * s + dir * 0.3, hr * 0.8, hr * 0.17, jh);
+            }
         }
     }
     b.part = BODY_PART;
@@ -1978,7 +2008,8 @@ fn arm(b: &mut Build, shape: &Shape, j: &Joints, armor: &Armor, c: &Colors, side
 }
 
 /// A leg: trousers or leg armor to a boot top at mid-shin, then the boot and its foot.
-fn leg(b: &mut Build, shape: &Shape, j: &Joints, armor: &Armor, c: &Colors, side: &str) {
+/// `stump` ends it at the knee, for a peg below (toon/outlaw.rs).
+fn leg(b: &mut Build, shape: &Shape, j: &Joints, armor: &Armor, c: &Colors, side: &str, stump: bool) {
     let (x, up, fwd) = (Vec3::X, Vec3::Y, Vec3::Z);
     let s = if side == "l" { 1.0 } else { -1.0 };
     let m = |v: Vec3| Vec3::new(v.x * s, v.y, v.z);
@@ -2028,6 +2059,10 @@ fn leg(b: &mut Build, shape: &Shape, j: &Joints, armor: &Armor, c: &Colors, side
         );
     }
     b.part = BODY_PART;
+    if stump {
+        b.region = BODY;
+        return;
+    }
     // The boot: soft shoes, leather boots, mail over boots, or greaves and sabatons.
     let (boot, cuff) = match feet {
         None if c.bare_feet => (c.skin, c.skin),

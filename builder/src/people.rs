@@ -227,6 +227,7 @@ pub fn people(bodies: &Bodies, baked: Option<&Baked>, origins: &[Origin]) -> Vec
     for set in [
         &trappings::CULT_TRAPPINGS[..],
         &trappings::EMBER_TRAPPINGS,
+        &trappings::OUTLAW_TRAPPINGS,
         &trappings::ORC_TRAPPINGS,
         &trappings::GOBLIN_TRAPPINGS,
         &trappings::OGRE_TRAPPINGS,

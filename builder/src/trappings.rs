@@ -183,3 +183,28 @@ pub const EMBER_TRAPPINGS: [&str; 14] = [
     "censer-flail",
     "brazier-staff",
 ];
+
+/// What outlaws, bandits and pirates both, wear and carry (toon/outlaw.rs).
+pub const OUTLAW_TRAPPINGS: [&str; 21] = [
+    "long-coat",
+    "cook-apron",
+    "tabard",
+    "sash",
+    "bandolier",
+    "belt-kit",
+    "shell-charms",
+    "outlaw-hood",
+    "face-scarf",
+    "bandana",
+    "knit-cap",
+    "tricorn",
+    "captain-hat",
+    "peg-leg",
+    "hook-hand",
+    "parrot",
+    "signal-horn",
+    "grenade-bag",
+    "grapple",
+    "crutch",
+    "bottle",
+];
